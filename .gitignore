@@ -1,0 +1,4 @@
+﻿# Exclude oversized (>100MB) walkthrough videos for GitHub push limit
+*.mp4
+.DS_Store
+Thumbs.db
