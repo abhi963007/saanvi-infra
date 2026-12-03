@@ -1,0 +1,103 @@
+import './page-banner-hero.css';
+
+interface PageBannerSectionProps {
+  title: string;
+  subtitle?: string;
+  eyebrow?: string;
+  image?: string;
+  singleLine?: boolean;
+}
+
+const DEFAULT_SUBTITLES: Record<string, string> = {
+  'About Us': 'Trust, It’s What We Build — 13+ Years Across West Hyderabad',
+  Properties: 'Explore TG-RERA & HMDA registered luxury residences across Kokapet, Narsingi & Manchirevula.',
+  'Projects by Saanvi Infra Properties':
+    'Explore ongoing, upcoming, and 15+ completed residential communities across Kokapet, Narsingi & Manchirevula.',
+  Gallery: 'Explore architectural elevations, amenity decks, and completed landmarks across Kokapet & Narsingi.',
+  Insights: 'Market perspectives, TG-RERA checklists, and architectural notes across Kokapet & Narsingi.',
+  Blogs: 'Insights, Real Estate Trends & Kokapet–Narsingi Market Analysis.',
+  'Contact Us': 'Visit our Kokapet headquarters or connect directly with our advisory team.',
+  Disclaimer: 'Important legal disclosures, project representation terms, and TG-RERA compliance notices.',
+  'Privacy Policy': 'How Saanvi Infra Properties collects, safeguards, and uses your inquiry information.',
+};
+
+const PAGE_HERO_IMAGES: Record<string, string> = {
+  'About Us': '/images/heroes/about-hero.webp',
+  Properties: '/images/heroes/projects-hero.webp',
+  'Projects by Saanvi Infra Properties': '/images/heroes/projects-hero.webp',
+  Gallery: '/images/heroes/gallery-hero.webp',
+  Insights: '/images/heroes/blogs-hero.webp',
+  Blogs: '/images/heroes/blogs-hero.webp',
+  'Contact Us': '/images/heroes/contact-hero.webp',
+  Disclaimer: '/images/heroes/about-hero.webp',
+  'Privacy Policy': '/images/heroes/contact-hero.webp',
+};
+
+const FALLBACK_POSTER = '/images/heroes/projects-hero.webp';
+
+export function PageBannerSection({
+  title,
+  subtitle,
+  eyebrow,
+  image,
+  singleLine = false,
+}: PageBannerSectionProps) {
+  const resolvedSubtitle = subtitle ?? DEFAULT_SUBTITLES[title] ?? '';
+  const resolvedImage = image || PAGE_HERO_IMAGES[title] || FALLBACK_POSTER;
+  const isWideWrap = singleLine || title.length > 18;
+  const titleModifierClass = singleLine
+    ? ' page-hero__title--single'
+    : title.length > 38
+      ? ' page-hero__title--article'
+      : title.length > 18
+        ? ' page-hero__title--project'
+        : '';
+
+  return (
+    <section className="page-hero">
+      <div key={title} className="page-hero__box">
+        <img
+          className="page-hero__video"
+          src={resolvedImage}
+          alt={title}
+          loading="eager"
+        />
+        <div className="page-hero__shade" />
+        <div className="page-hero__content">
+          <div
+            className={`page-hero__text-wrap${
+              singleLine
+                ? ' page-hero__text-wrap--single'
+                : isWideWrap
+                  ? ' page-hero__text-wrap--wide'
+                  : ''
+            }`}
+          >
+            {eyebrow && (
+              <span className={`page-hero__eyebrow${singleLine ? ' page-hero__eyebrow--single' : ''}`}>
+                {eyebrow}
+              </span>
+            )}
+            {resolvedSubtitle && (
+              <p className={`page-hero__subtitle${singleLine ? ' page-hero__subtitle--single' : ''}`}>
+                {resolvedSubtitle}
+              </p>
+            )}
+            <div className="page-hero__title-mask">
+              <h1
+                className={`page-hero__title${titleModifierClass}`}
+                style={
+                  singleLine
+                    ? ({ '--hero-title-chars': Math.max(16, title.length) } as React.CSSProperties)
+                    : undefined
+                }
+              >
+                {title}
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
