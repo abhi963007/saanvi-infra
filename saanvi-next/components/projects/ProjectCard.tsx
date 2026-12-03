@@ -4,12 +4,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, BadgeCheck, Building2, MapPin, MessageSquare } from "lucide-react";
 import type { Project } from "@/data/types";
+import { clientConfirmation } from "@/data/site";
 import { formatSqftRange } from "@/lib/links";
 import { useEnquiry } from "@/components/layout/EnquiryContext";
 
 export function ProjectCard({ project }: { project: Project }) {
   const { openDrawer } = useEnquiry();
   const isOngoing = project.status === "ongoing";
+  const showStatus = clientConfirmation.projectStatusConfirmed;
+  const showRera =
+    clientConfirmation.reraNumbersConfirmed && project.reraNumbers.length > 0;
 
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border-subtle bg-surface-card transition-all duration-300 hover:border-brass/60 hover:shadow-lg">
@@ -26,16 +30,18 @@ export function ProjectCard({ project }: { project: Project }) {
         />
         <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-navy/75 to-transparent" />
         <div className="absolute top-3 left-3 flex flex-wrap gap-2">
-          <span
-            className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase backdrop-blur-sm ${
-              isOngoing
-                ? "bg-brass text-navy"
-                : "bg-navy/85 text-alabaster border border-alabaster/20"
-            }`}
-          >
-            {isOngoing ? "Ongoing" : "Completed"}
-          </span>
-          {project.reraNumbers.length > 0 && (
+          {showStatus && (
+            <span
+              className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase backdrop-blur-sm ${
+                isOngoing
+                  ? "bg-brass text-navy"
+                  : "bg-navy/85 text-alabaster border border-alabaster/20"
+              }`}
+            >
+              {isOngoing ? "Ongoing" : "Completed"}
+            </span>
+          )}
+          {showRera && (
             <span className="inline-flex items-center gap-1 rounded-full bg-navy/85 px-2.5 py-1 text-[11px] font-medium text-alabaster backdrop-blur-sm">
               <BadgeCheck className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
               RERA
@@ -78,7 +84,7 @@ export function ProjectCard({ project }: { project: Project }) {
               {formatSqftRange(project.unitSizesSqft)}
             </dd>
           </div>
-          {project.reraNumbers.length > 0 && (
+          {showRera && (
             <div className="col-span-2">
               <dt className="text-ink-muted uppercase tracking-wider text-[10px]">
                 TG-RERA ID

@@ -8,17 +8,23 @@ All items below were identified across `./website/content/*.json`, `./website/re
 
 1. **Unit-Wise Pricing (`projects.ts`):**
    - None of the 21 website pages publish official rupee pricing. All projects currently show `"Price on Request"` + a `TODO` note.
-2. **Pre-RERA / Missing TG-RERA IDs (4 Completed Projects):**
-   - *Saanvi Avasa*, *Saanvi Silver Springs*, *Saanvi Harmony*, and *Saanvi Sparrow Nest* have no TG-RERA registration ID in website content or research records. Marked with `TODO: Verify TG-RERA / pre-RERA registration ID`.
-3. **Total Unit Counts Missing (2 Completed Projects):**
+2. **TG-RERA Registration Numbers (Hidden Until Client Confirmation):**
+   - Zero TG-RERA IDs appear in text on `./website/content/*.json` (only two brochures — *Arena* and *Altrix* — display TS-RERA IDs visually). The remaining IDs compiled from external TG-RERA records (`research/05-global-and-external-research/rera-and-portal-listings.md`) plus pre-RERA projects (*Avasa*, *Silver Springs*, *Harmony*, *Sparrow Nest*) are gated behind `clientConfirmation.reraNumbersConfirmed = false` in `data/site.ts` and hidden from the Trust Strip, `ProjectCard`, and project pages until signed off by the client.
+3. **Construction Progress Percentages (Hidden in Build Tracker):**
+   - No stage-by-stage completion percentages exist in `./website/content`. The Build Tracker preview (`BuildTrackerPreview.tsx`) shows only official YouTube walkthrough videos and hides numerical progress bars (`clientConfirmation.buildProgressConfirmed = false`) until client-supplied stage updates are provided.
+4. **Corridor Distances & Drive Times (Hidden in Corridor Map):**
+   - No verified km distances or travel-time figures exist in `./website/content`. The West Hyderabad Corridor Map (`CorridorMap.tsx`) renders a schematic micro-market map without drive times or km distances (`clientConfirmation.corridorDistancesConfirmed = false`) until approved by the client.
+5. **Project Statuses & Possession Timelines (Hidden Until Reconciled):**
+   - Disputed statuses/timelines across *Ambience*, *Ayla*, *Arena*, *Altrix*, *Avigna*, and *Antalya* are gated behind `clientConfirmation.projectStatusConfirmed = false` and hidden from cards/Trust Strip/detail badges until reconciled by the client.
+6. **Total Unit Counts Missing (2 Completed Projects):**
    - *Saanvi Harmony* and *Saanvi Sparrow Nest* do not list `totalUnits` on the website or brochures.
-4. **Leadership & Engineering Team Bios / Portraits (`/about`):**
-   - The legacy `/about/` page displayed fake Avada demo profiles (*George Johnson*, *Elizabeth Berkley*, *Simon Taylor*) with `Lorem ipsum`. Those were removed; only verified leadership names (**Madhu Saddukuti** — Founder & Managing Partner, **Madhavi Saddikuti** — Partner) and architectural firms (**Design G architects**, **Udbhava Architects & Interior Designers**) are shown alongside a `TODO` for real portraits and bios.
-5. **Articles / Construction Updates (`/construction-articles/`):**
+7. **Leadership & Engineering Team Bios / Portraits (`/about`):**
+   - The legacy `/about/` page displayed fake Avada demo profiles (*George Johnson*, *Elizabeth Berkley*, *Simon Taylor*) with `Lorem ipsum`. Those were removed; only verified leadership names (**Madhu Saddukuti** — Founder & Managing Partner, **Madhavi Saddikuti** — Partner) and architectural firms (**Design G architects**, **Udbhava Architects & Interior Designers**) are shown.
+8. **Articles / Construction Updates (`/construction-articles/`):**
    - Live site has `0` blog posts and `Lorem ipsum` filler text; excluded from primary navigation until real articles are supplied.
-6. **Enquiry Form CRM / Email Backend (`/api/enquiry`):**
-   - Legacy WordPress `fusion-form-1268` (`admin-ajax.php`) cannot run statically. `/api/enquiry` validates submissions server-side and returns structured payloads, with a `TODO` hook to wire Resend/SMTP/CRM webhook credentials.
-7. **Post-Sale Handover SLA / Warranty Copy (`/services`):**
+9. **Enquiry Form CRM / Email Backend (`/api/enquiry`):**
+   - Legacy WordPress `fusion-form-1268` (`admin-ajax.php`) cannot run statically. `/api/enquiry` validates submissions server-side and returns structured payloads, with a server code hook to wire Resend/SMTP/CRM webhook credentials.
+10. **Post-Sale Handover SLA / Warranty Copy (`/services`):**
    - Pillar 06 reflects verified post-sale services from the 2026 Company Profile PDF; detailed warranty/maintenance SLA terms remain `TODO`.
 
 ---

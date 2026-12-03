@@ -14,6 +14,7 @@ import {
   Ruler,
 } from "lucide-react";
 import { getProjectBySlug, projects } from "@/data/projects";
+import { clientConfirmation } from "@/data/site";
 import { formatSqftRange } from "@/lib/links";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProjectGallery } from "@/components/projects/ProjectGallery";
@@ -96,13 +97,15 @@ export default async function ProjectDetailPage({
           </nav>
 
           <div className="mt-6 flex flex-wrap items-center gap-2.5">
-            <span className="rounded-full bg-brass px-3 py-1 text-xs font-semibold uppercase tracking-wider text-navy">
-              {project.status}
-            </span>
+            {clientConfirmation.projectStatusConfirmed && (
+              <span className="rounded-full bg-brass px-3 py-1 text-xs font-semibold uppercase tracking-wider text-navy">
+                {project.status}
+              </span>
+            )}
             <span className="rounded-full border border-alabaster/25 px-3 py-1 text-xs font-medium text-alabaster">
               {project.propertyType}
             </span>
-            {project.reraNumbers.length > 0 && (
+            {clientConfirmation.reraNumbersConfirmed && project.reraNumbers.length > 0 && (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-alabaster/10 px-3 py-1 text-xs font-medium text-alabaster">
                 <BadgeCheck className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
                 TG-RERA: {project.reraNumbers.join(", ")}
@@ -168,7 +171,9 @@ export default async function ProjectDetailPage({
               <Calendar className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> Possession
             </p>
             <p className="mt-1 font-semibold text-sm text-ink">
-              {project.possessionTimeline || "On Request"}
+              {clientConfirmation.projectStatusConfirmed && project.possessionTimeline
+                ? project.possessionTimeline
+                : "On Request"}
             </p>
           </div>
           <div>
@@ -229,7 +234,7 @@ export default async function ProjectDetailPage({
                     <dd className="font-medium text-ink text-right">{project.architect}</dd>
                   </div>
                 )}
-                {project.portalReraStatus && (
+                {clientConfirmation.projectStatusConfirmed && project.portalReraStatus && (
                   <div className="py-2.5 flex justify-between gap-4">
                     <dt className="text-ink-muted">Project Status</dt>
                     <dd className="font-medium text-ink text-right">{project.portalReraStatus}</dd>

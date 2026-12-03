@@ -113,6 +113,13 @@ export const siteConfig: SiteConfig = {
   ]
 };
 
+export const clientConfirmation = {
+  reraNumbersConfirmed: false,
+  projectStatusConfirmed: false,
+  buildProgressConfirmed: false,
+  corridorDistancesConfirmed: false,
+} as const;
+
 export const partnerBrands: PartnerBrand[] = [
   {
     "name": "Asian Paints",
