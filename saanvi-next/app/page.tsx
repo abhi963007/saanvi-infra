@@ -7,7 +7,6 @@ import { partnerBrands } from "@/data/site";
 import { videos } from "@/data/videos";
 import { getHeroFrames } from "@/lib/heroFrames";
 import { Hero } from "@/components/sections/Hero";
-import { StatCounter } from "@/components/sections/StatCounter";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
 import { ProjectCard } from "@/components/projects/ProjectCard";
@@ -31,17 +30,8 @@ export default function HomePage() {
     <>
       <Hero heroFrames={heroFrames} />
 
-      {/* Verified Metrics */}
+      {/* Specialists & Housing Categories (4 homepage counters hidden until client-confirmed; see DATA_TODO.md) */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {homeData.stats.map((metric) => (
-            <StatCounter key={metric.id} metric={metric} />
-          ))}
-        </div>
-      </section>
-
-      {/* Specialists & Housing Categories */}
-      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="West Hyderabad Specialists"

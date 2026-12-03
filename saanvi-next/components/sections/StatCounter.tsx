@@ -52,11 +52,6 @@ export function StatCounter({ metric }: { metric: StatMetric }) {
       <div className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
         {metric.label}
       </div>
-      {metric.todoNote && (
-        <p className="mt-2 text-[11px] leading-snug text-brass">
-          {metric.todoNote}
-        </p>
-      )}
     </div>
   );
 }

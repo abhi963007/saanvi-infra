@@ -490,7 +490,7 @@ export function Hero({ heroFrames }: HeroProps) {
               </li>
               <li className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-brass" aria-hidden="true" />
-                Vaastu-Compliant Low-Density Layouts
+                Low-Density Boutique &amp; Gated Layouts
               </li>
               <li className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-brass" aria-hidden="true" />
@@ -617,7 +617,7 @@ export function Hero({ heroFrames }: HeroProps) {
                 </li>
                 <li className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="h-4 w-4 text-brass" aria-hidden="true" />
-                  Vaastu-Compliant Low-Density Layouts
+                  Low-Density Boutique &amp; Gated Layouts
                 </li>
               </ul>
             </div>

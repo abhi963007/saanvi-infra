@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Building2, Compass, ShieldCheck, Users } from "lucide-react";
-import { aboutData, homeData } from "@/data/pages";
+import { aboutData } from "@/data/pages";
 import { siteConfig } from "@/data/site";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { StatCounter } from "@/components/sections/StatCounter";
 import { JointDevBanner } from "@/components/sections/JointDevBanner";
 
 export const metadata: Metadata = {
@@ -50,10 +49,6 @@ export default function AboutPage() {
                 {para}
               </p>
             ))}
-            <p className="rounded-xl border border-brass/35 bg-surface-card p-4 text-xs text-ink-muted">
-              <strong className="text-brass">Note:</strong>{" "}
-              {siteConfig.legalEntityNote}
-            </p>
           </div>
 
           <div className="lg:col-span-5 grid gap-5">
@@ -83,17 +78,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-surface-muted/60 py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {homeData.stats.map((m) => (
-              <StatCounter key={m.id} metric={m} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Leadership & Architectural Partners */}
+      {/* Leadership & Architectural Partners (unconfirmed counters hidden until client confirmation; see DATA_TODO.md) */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 space-y-10">
         <SectionHeading
           eyebrow="Governance & Craft"
@@ -127,10 +112,6 @@ export default function AboutPage() {
                 </div>
               </li>
             </ul>
-            <p className="rounded-lg bg-surface-muted p-3 text-xs text-ink-muted">
-              <strong className="text-brass">TODO:</strong>{" "}
-              {siteConfig.leadership.teamTodo}
-            </p>
           </div>
 
           <div className="rounded-2xl border border-border-subtle bg-surface-card p-6 space-y-4">

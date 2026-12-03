@@ -150,7 +150,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-alabaster/15 pt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-alabaster/65">
           <p>© {new Date().getFullYear()} Saanvi Infra Properties. All rights reserved.</p>
-          <p className="max-w-xl">{siteConfig.legalEntityNote}</p>
+          <p>Kokapet • West Hyderabad Residential Developments</p>
         </div>
       </div>
     </footer>

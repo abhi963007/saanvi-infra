@@ -9,7 +9,7 @@ export function buildWhatsAppUrl(projectName?: string): string {
 }
 
 export function formatSqftRange(sizes: number[]): string {
-  if (!sizes.length) return "TODO: Size TBD";
+  if (!sizes.length) return "On Request";
   const sorted = [...sizes].sort((a, b) => a - b);
   if (sorted.length === 1) return `${sorted[0].toLocaleString("en-IN")} Sq.Ft.`;
   return `${sorted[0].toLocaleString("en-IN")} – ${sorted[sorted.length - 1].toLocaleString("en-IN")} Sq.Ft.`;

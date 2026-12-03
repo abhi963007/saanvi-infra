@@ -55,7 +55,7 @@ export async function POST(request: Request) {
     return NextResponse.json({
       ok: true,
       message:
-        "Thank you! Your enquiry has been validated. (TODO: Connect CRM/email webhook for automated dispatch—please also tap WhatsApp Sales for instant response.)",
+        "Thank you! Your enquiry has been received. Please also tap WhatsApp Sales below for immediate assistance.",
       submission,
     });
   } catch {

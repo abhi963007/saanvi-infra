@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  AlertTriangle,
   BadgeCheck,
   Building2,
   Calendar,
@@ -103,14 +102,10 @@ export default async function ProjectDetailPage({
             <span className="rounded-full border border-alabaster/25 px-3 py-1 text-xs font-medium text-alabaster">
               {project.propertyType}
             </span>
-            {project.reraNumbers.length > 0 ? (
+            {project.reraNumbers.length > 0 && (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-alabaster/10 px-3 py-1 text-xs font-medium text-alabaster">
                 <BadgeCheck className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
                 TG-RERA: {project.reraNumbers.join(", ")}
-              </span>
-            ) : (
-              <span className="rounded-full border border-brass/50 px-3 py-1 text-xs font-medium text-brass">
-                {project.reraTodo}
               </span>
             )}
           </div>
@@ -140,7 +135,7 @@ export default async function ProjectDetailPage({
               <Building2 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> Config
             </p>
             <p className="mt-1 font-semibold text-sm text-ink">
-              {project.configurations.join(", ") || "TODO"}
+              {project.configurations.join(", ") || "On Request"}
             </p>
           </div>
           <div>
@@ -156,7 +151,7 @@ export default async function ProjectDetailPage({
               <Layers className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> Scale
             </p>
             <p className="mt-1 font-semibold text-sm text-ink">
-              {project.totalUnits ? `${project.totalUnits} Units` : "TODO: Units"}
+              {project.totalUnits ? `${project.totalUnits} Units` : "On Request"}
               {project.blocksTowers ? ` • ${project.blocksTowers} Block${project.blocksTowers > 1 ? "s" : ""}` : ""}
             </p>
           </div>
@@ -165,7 +160,7 @@ export default async function ProjectDetailPage({
               <Compass className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> Facing
             </p>
             <p className="mt-1 font-semibold text-sm text-ink">
-              {project.facing.length ? project.facing.join(" & ") : "TODO"}
+              {project.facing.length ? project.facing.join(" & ") : "On Request"}
             </p>
           </div>
           <div>
@@ -173,7 +168,7 @@ export default async function ProjectDetailPage({
               <Calendar className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> Possession
             </p>
             <p className="mt-1 font-semibold text-sm text-ink">
-              {project.possessionTimeline || "TODO: Confirm"}
+              {project.possessionTimeline || "On Request"}
             </p>
           </div>
           <div>
@@ -208,20 +203,6 @@ export default async function ProjectDetailPage({
                 </p>
               </div>
             )}
-
-            {project.todoNotes.length > 0 && (
-              <div className="rounded-2xl border border-brass/40 bg-brass/10 p-5 space-y-2">
-                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brass">
-                  <AlertTriangle className="h-4 w-4" aria-hidden="true" />
-                  Verification & Client TODO Notes
-                </p>
-                <ul className="list-disc pl-5 space-y-1 text-xs text-ink-muted">
-                  {project.todoNotes.map((note, idx) => (
-                    <li key={idx}>{note}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
           </div>
 
           <div className="lg:col-span-5 space-y-6">
@@ -230,22 +211,30 @@ export default async function ProjectDetailPage({
                 Structural & Site Facts
               </h3>
               <dl className="divide-y divide-border-subtle text-sm">
-                <div className="py-2.5 flex justify-between gap-4">
-                  <dt className="text-ink-muted">Floors</dt>
-                  <dd className="font-medium text-ink text-right">{project.floors || "TODO"}</dd>
-                </div>
-                <div className="py-2.5 flex justify-between gap-4">
-                  <dt className="text-ink-muted">Plot Area</dt>
-                  <dd className="font-medium text-ink text-right">{project.plotArea || "TODO"}</dd>
-                </div>
-                <div className="py-2.5 flex justify-between gap-4">
-                  <dt className="text-ink-muted">Architect</dt>
-                  <dd className="font-medium text-ink text-right">{project.architect || "TODO"}</dd>
-                </div>
-                <div className="py-2.5 flex justify-between gap-4">
-                  <dt className="text-ink-muted">Portal / RERA Status</dt>
-                  <dd className="font-medium text-ink text-right">{project.portalReraStatus || "TODO"}</dd>
-                </div>
+                {project.floors && (
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-ink-muted">Floors</dt>
+                    <dd className="font-medium text-ink text-right">{project.floors}</dd>
+                  </div>
+                )}
+                {project.plotArea && (
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-ink-muted">Plot Area</dt>
+                    <dd className="font-medium text-ink text-right">{project.plotArea}</dd>
+                  </div>
+                )}
+                {project.architect && (
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-ink-muted">Architect</dt>
+                    <dd className="font-medium text-ink text-right">{project.architect}</dd>
+                  </div>
+                )}
+                {project.portalReraStatus && (
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-ink-muted">Project Status</dt>
+                    <dd className="font-medium text-ink text-right">{project.portalReraStatus}</dd>
+                  </div>
+                )}
               </dl>
             </div>
 

@@ -67,7 +67,7 @@ export function ProjectCard({ project }: { project: Project }) {
               Configuration
             </dt>
             <dd className="mt-0.5 font-semibold text-ink">
-              {project.configurations.join(" / ") || "TODO"}
+              {project.configurations.join(" / ") || "Available on request"}
             </dd>
           </div>
           <div>
@@ -78,24 +78,17 @@ export function ProjectCard({ project }: { project: Project }) {
               {formatSqftRange(project.unitSizesSqft)}
             </dd>
           </div>
-          <div className="col-span-2">
-            <dt className="text-ink-muted uppercase tracking-wider text-[10px]">
-              TG-RERA ID
-            </dt>
-            <dd className="mt-0.5 font-medium text-ink truncate">
-              {project.reraNumbers.length > 0
-                ? project.reraNumbers.join(", ")
-                : "TODO: Verify RERA ID"}
-            </dd>
-          </div>
+          {project.reraNumbers.length > 0 && (
+            <div className="col-span-2">
+              <dt className="text-ink-muted uppercase tracking-wider text-[10px]">
+                TG-RERA ID
+              </dt>
+              <dd className="mt-0.5 font-medium text-ink truncate">
+                {project.reraNumbers.join(", ")}
+              </dd>
+            </div>
+          )}
         </dl>
-
-        {project.statusDiscrepancyNote && (
-          <p className="mt-3 rounded-lg bg-surface-muted px-3 py-2 text-[11px] leading-snug text-ink-muted">
-            <span className="font-semibold text-brass">TODO:</span>{" "}
-            {project.statusDiscrepancyNote}
-          </p>
-        )}
 
         <div className="mt-5 flex items-center gap-2 pt-2">
           <Link

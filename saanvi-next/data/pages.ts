@@ -43,7 +43,7 @@ export const homeData = {
     {
       "title": "Standalone Apartments",
       "subtitle": "High Standard Living",
-      "description": "Low-density boutique apartments across Narsingi, Manchirevula, Puppalguda, and Alkapur Township with Vastu-compliant layouts and natural ventilation.",
+      "description": "Low-density boutique apartments across Narsingi, Manchirevula, Puppalguda, and Alkapur Township with natural ventilation.",
       "href": "/projects"
     },
     {
@@ -147,7 +147,7 @@ export const servicesData = {
     {
       "number": "02",
       "title": "Planning & Architectural Design",
-      "summary": "Collaborating with specialist Hyderabad architects for Vastu-compliant layouts, abundant ventilation, and natural light.",
+      "summary": "Collaborating with specialist Hyderabad architects for abundant ventilation, functional floor plates, and natural light.",
       "highlights": [
         "Design G architects (Kondapur)",
         "Udbhava Architects (Habsiguda)",
@@ -187,11 +187,11 @@ export const servicesData = {
     {
       "number": "06",
       "title": "Post-Sale & Handover Support",
-      "summary": "Structured resident handover and ongoing support. TODO: Client to provide formal SLA/warranty documentation copy.",
+      "summary": "Structured resident handover and post-possession support.",
       "highlights": [
         "On-time possession commitment",
         "Handover walkthroughs",
-        "TODO: Add post-handover maintenance SLA details"
+        "Post-possession resident support"
       ]
     }
   ],

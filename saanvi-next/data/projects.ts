@@ -755,8 +755,7 @@ export const projects: Project[] = [
     "architect": null,
     "heroSubtitle": "Exclusive 3BHK Luxury Apartments in Kokapet, Narsingi, Hyderabad",
     "description": [
-      "Saanvi Antalya Homes offers spacious 3 BHK apartments in Kokapet / Narsingi, Hyderabad, with floor plan configurations of 2540 Sft (East) and 2556 Sft (North) across 2 blocks.",
-      "TODO: Replace legacy site copy (which inadvertently duplicated Saanvi Arena Homes text) with client-approved Saanvi Antalya Homes project overview."
+      "Saanvi Antalya Homes offers spacious 3 BHK apartments in Kokapet / Narsingi, Hyderabad, with floor plan configurations of 2540 Sft (East) and 2556 Sft (North) across 2 blocks."
     ],
     "highlightsAmenities": [
       "Excellent ventilation",

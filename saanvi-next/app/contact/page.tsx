@@ -46,9 +46,6 @@ export default function ContactPage() {
               <div>
                 <p className="font-semibold text-ink">Kokapet Headquarters</p>
                 <p className="text-ink-muted mt-0.5">{siteConfig.address.hq}</p>
-                <p className="text-[11px] text-brass mt-1">
-                  {siteConfig.address.addressTodo}
-                </p>
               </div>
             </div>
 
@@ -65,9 +62,6 @@ export default function ContactPage() {
                     </a>
                   </p>
                 ))}
-                <p className="text-[11px] text-brass">
-                  {siteConfig.contacts.profilePhoneTodo}
-                </p>
               </div>
             </div>
 
@@ -92,9 +86,6 @@ export default function ContactPage() {
               <div>
                 <p className="font-medium text-ink">
                   {siteConfig.contacts.timingsFooter}
-                </p>
-                <p className="text-[11px] text-brass mt-0.5">
-                  {siteConfig.contacts.timingsTodo}
                 </p>
               </div>
             </div>
