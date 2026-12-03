@@ -1,0 +1,446 @@
+{
+  "brand_name": "Saanvi Infra Properties",
+  "website_display_name": "Saanvi Properties",
+  "tagline_website": "building inspiring spaces",
+  "tagline_brochure_2026": "TRUST, IT'S WHAT WE BUILD",
+  "tagline_launch_page": "You Dream We Build",
+  "domain": "https://www.saanviproperties.com",
+  "established_year": 2012,
+  "legal_entity_note": "Website About page says 'Saanvi Infra Properties Pvt. Ltd.' and Services page says 'Saanvi Infra Pvt. Ltd.', whereas TG-RERA records register promoter as 'Saanvi Infra Properties' (Partnership entity, Managing Partner / Authorized Signatory: Madhu Saddikuti / Saddukuti; Partner: Madhavi Saddikuti).",
+  "leadership": {
+    "founder_managing_partner": "Madhu Saddukuti (spelled Madhu Saddikuti on TG-RERA)",
+    "partner": "Madhavi Saddikuti",
+    "architect_partners": [
+      {
+        "name": "Design G architects",
+        "location": "Kondapur, Hyderabad",
+        "web": "designgarchitects.com",
+        "projects": [
+          "Saanvi Altius",
+          "Saanvi Arena Homes",
+          "Saanvi Ambience Homes"
+        ]
+      },
+      {
+        "name": "Udbhava Architects & Interior Designers",
+        "location": "Habsiguda, Hyderabad",
+        "email": "udbhavaarchitect@gmail.com",
+        "projects": [
+          "Saanvi Anvaya Homes",
+          "Saanvi Altrix Homes",
+          "Saanvi Avigna Homes"
+        ]
+      }
+    ]
+  },
+  "contacts": {
+    "phones_website": [
+      "+91 99084 80222",
+      "+91 90001 11485"
+    ],
+    "phone_company_profile_pdf_2026": "+91 99591 56093",
+    "emails_website": [
+      "info@saanviproperties.com"
+    ],
+    "email_brochures_and_profile_2026": [
+      "sales@saanviproperties.com"
+    ],
+    "whatsapp": [
+      {
+        "label": "Primary Sales WhatsApp",
+        "short_url": "https://wa.link/c321dg",
+        "phone": "+91 99084 80222",
+        "prefill": "Hello, I want more information about a property."
+      },
+      {
+        "label": "Secondary Sales WhatsApp",
+        "short_url": "https://wa.link/iqpim7",
+        "phone": "+91 90001 11485",
+        "prefill": "Hello, I want more information about a property."
+      }
+    ],
+    "office_timings_footer": "9:30 AM – 7:00 PM",
+    "office_timings_enquire_page": "9.00 am – 6.00 pm"
+  },
+  "addresses": {
+    "current_hq_website_and_2026_pdf": "Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075",
+    "legacy_google_maps_iframe": "Saanvi Infra Properties, 98RV+58J, Power Welfare Society, Narsingi, Hyderabad, Telangana 500075",
+    "legacy_2024_2025_brochures": "Flat #103, Anuhar Classic, Road No. 21, Alkapur Township, Puppalaguda, Tuljaram Bagh Temple Road, Hyderabad, Telangana – 500089"
+  },
+  "social_links": {
+    "facebook": "https://www.facebook.com/people/Saanvi-Infra/pfbid02LKiiYLbG4uASHJ6c5X26UaHRAayUQxBDXCJx9k2Mdzmm3b3M77dxeD6wEwUN1FUtl/",
+    "instagram": "https://www.instagram.com/saanviinfraproperties/",
+    "youtube": "https://www.youtube.com/channel/UC7qLePssN3XKv4-Jhn8nVWA",
+    "youtube_handle": "@saanviinfraproperties"
+  },
+  "navigation_header": [
+    {
+      "label": "HOME",
+      "url": "https://www.saanviproperties.com/"
+    },
+    {
+      "label": "ABOUT US",
+      "url": "https://www.saanviproperties.com/about/"
+    },
+    {
+      "label": "PROJECTS",
+      "url": "https://www.saanviproperties.com/projects/",
+      "children": [
+        {
+          "label": "Ongoing Projects",
+          "url": "https://www.saanviproperties.com/ongoing-projects-by-saanvi-infra-properties-premium-2bhk-and-3bhk-flats-in-hyderabad/"
+        },
+        {
+          "label": "Completed Projects",
+          "url": "https://www.saanviproperties.com/completed-projects-by-saanvi-infra-properties-premium-2bhk-and-3bhk-flats-in-hyderabad/"
+        }
+      ]
+    },
+    {
+      "label": "ENQUIRE NOW",
+      "url": "https://www.saanviproperties.com/enquire-now/"
+    },
+    {
+      "label": "CONTACT US",
+      "url": "tel:+919000111485"
+    },
+    {
+      "label": "COMPANY PROFILE",
+      "url": "https://www.saanviproperties.com/wp-content/uploads/2026/03/SaanviProperties_Company_Profile_2026.pdf",
+      "local_path": "assets/documents/company-profiles/SaanviProperties_Company_Profile_2026.pdf"
+    }
+  ],
+  "tech_stack": {
+    "cms": "WordPress 7.1.5",
+    "theme_builder": "Avada / Fusion Builder (CSS v3.7.1)",
+    "forms": "Avada Forms (fusion-form-1268)",
+    "seo_json_ld_schemas": 0,
+    "map_embed": "Google Maps Embed API v1 (API key exposed in client HTML)"
+  },
+  "design_tokens": {
+    "css_variables": {
+      "--awb-color1-a": "100%",
+      "--awb-color1-h": "0",
+      "--awb-color1-l": "100%",
+      "--awb-color1-s": "0%",
+      "--awb-color1": "#ffffff",
+      "--awb-color2-a": "100%",
+      "--awb-color2-h": "0",
+      "--awb-color2-l": "96%",
+      "--awb-color2-s": "0%",
+      "--awb-color2": "#f5f5f5",
+      "--awb-color3-a": "100%",
+      "--awb-color3-h": "0",
+      "--awb-color3-l": "91%",
+      "--awb-color3-s": "5%",
+      "--awb-color3": "#eae8e8",
+      "--awb-color4-a": "100%",
+      "--awb-color4-h": "0",
+      "--awb-color4-l": "87%",
+      "--awb-color4-s": "0%",
+      "--awb-color4": "#dddddd",
+      "--awb-color5-a": "100%",
+      "--awb-color5-h": "216",
+      "--awb-color5-l": "30%",
+      "--awb-color5-s": "79%",
+      "--awb-color5": "#104089",
+      "--awb-color6-a": "100%",
+      "--awb-color6-h": "0",
+      "--awb-color6-l": "45%",
+      "--awb-color6-s": "0%",
+      "--awb-color6": "#747474",
+      "--awb-color7-a": "100%",
+      "--awb-color7-h": "0",
+      "--awb-color7-l": "27%",
+      "--awb-color7-s": "0%",
+      "--awb-color7": "#444444",
+      "--awb-color8-a": "100%",
+      "--awb-color8-h": "0",
+      "--awb-color8-l": "20%",
+      "--awb-color8-s": "0%",
+      "--awb-color8": "#333333",
+      "--awb-news-ticker-b-radius": "calc(var(--awb-news-ticker-font-size) * 1.5)",
+      "--awb-news-ticker-font-size": "1rem",
+      "--awb-news-ticker-line-height": "2.5",
+      "--awb-typography1-font-family": "Raleway, Arial, Helvetica, sans-serif",
+      "--awb-typography1-font-size": "60px",
+      "--awb-typography1-font-style": "normal",
+      "--awb-typography1-font-weight": "400",
+      "--awb-typography1-letter-spacing": "2px",
+      "--awb-typography1-line-height": "1.4",
+      "--awb-typography1-text-transform": "uppercase",
+      "--awb-typography2-font-family": "Raleway, Arial, Helvetica, sans-serif",
+      "--awb-typography2-font-size": "24px",
+      "--awb-typography2-font-style": "normal",
+      "--awb-typography2-font-weight": "400",
+      "--awb-typography2-letter-spacing": "1px",
+      "--awb-typography2-line-height": "1.5",
+      "--awb-typography2-text-transform": "capitalize",
+      "--awb-typography3-font-family": "Raleway, Arial, Helvetica, sans-serif",
+      "--awb-typography3-font-size": "16px",
+      "--awb-typography3-font-style": "normal",
+      "--awb-typography3-font-weight": "500",
+      "--awb-typography3-letter-spacing": "1em",
+      "--awb-typography3-line-height": "1.2",
+      "--awb-typography3-text-transform": "none",
+      "--awb-typography4-font-family": "Raleway, Arial, Helvetica, sans-serif",
+      "--awb-typography4-font-size": "15px",
+      "--awb-typography4-font-style": "normal",
+      "--awb-typography4-font-weight": "500",
+      "--awb-typography4-letter-spacing": "0em",
+      "--awb-typography4-line-height": "2.27",
+      "--awb-typography4-text-transform": "none",
+      "--awb-typography5-font-family": "Raleway, Arial, Helvetica, sans-serif",
+      "--awb-typography5-font-size": "13px",
+      "--awb-typography5-font-style": "normal",
+      "--awb-typography5-font-weight": "400",
+      "--awb-typography5-letter-spacing": "0em",
+      "--awb-typography5-line-height": "1.72",
+      "--awb-typography5-text-transform": "none"
+    },
+    "logo_sampled_palette": {
+      "assets/brand/saanvi-properties-web-logo.jpg": {
+        "size": [
+          623,
+          156
+        ],
+        "dominant_colors": [
+          {
+            "hex": "#183860",
+            "rgb": [
+              24,
+              56,
+              96
+            ],
+            "count": 16599
+          },
+          {
+            "hex": "#b88848",
+            "rgb": [
+              184,
+              136,
+              72
+            ],
+            "count": 7177
+          },
+          {
+            "hex": "#183060",
+            "rgb": [
+              24,
+              48,
+              96
+            ],
+            "count": 1892
+          },
+          {
+            "hex": "#102858",
+            "rgb": [
+              16,
+              40,
+              88
+            ],
+            "count": 1363
+          },
+          {
+            "hex": "#183058",
+            "rgb": [
+              24,
+              48,
+              88
+            ],
+            "count": 1350
+          },
+          {
+            "hex": "#103058",
+            "rgb": [
+              16,
+              48,
+              88
+            ],
+            "count": 967
+          },
+          {
+            "hex": "#102850",
+            "rgb": [
+              16,
+              40,
+              80
+            ],
+            "count": 338
+          },
+          {
+            "hex": "#183858",
+            "rgb": [
+              24,
+              56,
+              88
+            ],
+            "count": 338
+          }
+        ]
+      },
+      "assets/brand/saanvi-properties.png": {
+        "size": [
+          453,
+          154
+        ],
+        "dominant_colors": [
+          {
+            "hex": "#203878",
+            "rgb": [
+              32,
+              56,
+              120
+            ],
+            "count": 3830
+          },
+          {
+            "hex": "#203870",
+            "rgb": [
+              32,
+              56,
+              112
+            ],
+            "count": 2520
+          },
+          {
+            "hex": "#203868",
+            "rgb": [
+              32,
+              56,
+              104
+            ],
+            "count": 906
+          },
+          {
+            "hex": "#203880",
+            "rgb": [
+              32,
+              56,
+              128
+            ],
+            "count": 726
+          },
+          {
+            "hex": "#f8f8f0",
+            "rgb": [
+              248,
+              248,
+              240
+            ],
+            "count": 566
+          },
+          {
+            "hex": "#f8f8e8",
+            "rgb": [
+              248,
+              248,
+              232
+            ],
+            "count": 475
+          },
+          {
+            "hex": "#203070",
+            "rgb": [
+              32,
+              48,
+              112
+            ],
+            "count": 409
+          },
+          {
+            "hex": "#203068",
+            "rgb": [
+              32,
+              48,
+              104
+            ],
+            "count": 382
+          }
+        ]
+      },
+      "assets/brand/fav-icon.png": {
+        "size": [
+          64,
+          64
+        ],
+        "dominant_colors": [
+          {
+            "hex": "#80b8d8",
+            "rgb": [
+              128,
+              184,
+              216
+            ],
+            "count": 30
+          },
+          {
+            "hex": "#103040",
+            "rgb": [
+              16,
+              48,
+              64
+            ],
+            "count": 17
+          },
+          {
+            "hex": "#78b8e0",
+            "rgb": [
+              120,
+              184,
+              224
+            ],
+            "count": 17
+          },
+          {
+            "hex": "#082838",
+            "rgb": [
+              8,
+              40,
+              56
+            ],
+            "count": 17
+          },
+          {
+            "hex": "#78b8d8",
+            "rgb": [
+              120,
+              184,
+              216
+            ],
+            "count": 16
+          },
+          {
+            "hex": "#103848",
+            "rgb": [
+              16,
+              56,
+              72
+            ],
+            "count": 15
+          },
+          {
+            "hex": "#104050",
+            "rgb": [
+              16,
+              64,
+              80
+            ],
+            "count": 15
+          },
+          {
+            "hex": "#78b0d0",
+            "rgb": [
+              120,
+              176,
+              208
+            ],
+            "count": 13
+          }
+        ]
+      }
+    },
+    "font_family_primary": "Raleway, Arial, Helvetica, sans-serif",
+    "font_format_hosted": "woff2 (fusion-gfonts)"
+  }
+}
