@@ -58,36 +58,33 @@ export function HomeLocationAdvantageSection() {
           </h2>
           <p className="lm-lead">
             Headquartered beside Allu Studios in Kokapet—home to our flagship Saanvi Altius, Saanvi
-            Anvaya, and Saanvi Sri Nilayam communities.
-          </p>
-          <p className="lm-fact">
-            <strong>12</strong>
-            <span>min to the Financial District</span>
+            Anvaya, and Saanvi Sri Nilayam communities with effortless access to Financial District
+            and Neopolis.
           </p>
         </header>
 
-        <ol ref={listRef} className={`lm-list${seen ? ' is-seen' : ''}`}>
+        <ol ref={listRef} className={`lm-grid${seen ? ' is-seen' : ''}`}>
           {DESTINATIONS.map((d, i) => (
             <li
               key={d.name}
-              className="lm-row"
+              className="lm-card"
               style={{ '--w': `${widthFor(d.km)}%`, '--i': i } as React.CSSProperties}
             >
-              <span className="lm-no">{String(i + 1).padStart(2, '0')}</span>
-              <div className="lm-name">
-                <h3>{d.name}</h3>
-                <p>{d.route}</p>
+              <div className="lm-card-top">
+                <span className="lm-no">{String(i + 1).padStart(2, '0')}</span>
+                <span className="lm-dist">{d.distance}</span>
               </div>
+              <h3>{d.name}</h3>
+              <p className="lm-route">{d.route}</p>
               <div className="lm-track" aria-hidden="true">
                 <span className="lm-bar" />
               </div>
-              <span className="lm-dist">{d.distance}</span>
-              <span className="lm-time">{d.commute}</span>
+              <p className="lm-time">{d.commute}</p>
             </li>
           ))}
         </ol>
 
-        <p className="lm-note">Distances measured from Saanvi HQ, Kokapet.</p>
+        <p className="lm-note">Distances and drive times measured from Saanvi HQ, Kokapet.</p>
       </div>
     </section>
   );
