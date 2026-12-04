@@ -1196,3 +1196,54 @@
     font-size: 14.5px !important;
   }
 }
+
+/* Projects page only: no repeated location in the footer; unit & area tags in one clean row */
+@media screen and (min-width: 992px) {
+  .projects-listing .property-box:not(.property-box--text-only) .property-content {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-location-row,
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags,
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer {
+    grid-column: 1 / -1 !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start;
+    gap: 8px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags .property-text-card__tag {
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  /* hide the repeated location line; keep the delivery / status line */
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer .property-price {
+    display: none !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer .property-price-info {
+    margin: 0 !important;
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    color: #3b5578 !important;
+    letter-spacing: 0.01em;
+  }
+}
+/* Narrow desktops: cards are slim, so tags may wrap instead of being cut off */
+@media screen and (min-width: 992px) and (max-width: 1279px) {
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags .property-text-card__tag {
+    overflow: visible !important;
+    text-overflow: clip !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer .property-price-info {
+    white-space: normal !important;
+    font-size: 12.5px !important;
+    line-height: 1.35 !important;
+  }
+}
