@@ -1,105 +1,138 @@
-import { Check } from 'lucide-react';
+'use client';
+
+import Link from 'next/link';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import './home-why-choose.css';
 
-const STRATEGIC_PILLARS = [
+const IMG = '/images/saanvi/projects/saanvi-altius';
+
+const PILLARS = [
   {
     num: '01',
     title: 'Strategic Location',
     text: 'Thoughtfully chosen addresses in Kokapet, Narsingi, Manchirevula & Alkapur Township with swift links to the Financial District & ORR.',
+    image: `${IMG}/landscape-aerial-view.webp`,
+    alt: 'Aerial view of a Saanvi community with landscaped gardens and play area',
+    cta: 'View Projects',
+    href: '/properties',
   },
   {
     num: '02',
     title: 'Experience & Affordability',
     text: 'Over 13 years since 2012 delivering luxury 3 BHK residences at transparent, competitive pricing with lasting asset value.',
+    image: `${IMG}/front-view-night.webp`,
+    alt: 'Saanvi Altius towers glowing at dusk',
+    cta: 'Our Story',
+    href: '/about',
   },
   {
     num: '03',
     title: 'Modern Living',
     text: '100% Vaastu-compliant layouts designed for maximum natural light, cross-ventilation, privacy, and contemporary family life.',
+    image: `${IMG}/balcony-view.webp`,
+    alt: 'Sunlit balconies with timber screens at Saanvi Altius',
+    cta: 'Explore Homes',
+    href: '/properties',
   },
   {
     num: '04',
     title: 'Uncompromising Quality',
     text: 'HMDA & TG-RERA compliant engineering using RCC frames, Karimnagar red brick, TMT steel, and trusted architectural finishes.',
-  },
-];
-
-const CONSOLIDATED_VALUES = [
-  {
-    title: 'Aspiring Future-Ready Vision',
-    text: 'Scaling from boutique neighbourhood landmarks to flagship gated communities like Saanvi Altius in Kokapet.',
-  },
-  {
-    title: '100% Statutory Compliance',
-    text: 'Every development follows strict HMDA layout sanctions and transparent TG-RERA registrations.',
-  },
-  {
-    title: 'Renowned Architectural Partners',
-    text: 'Collaborating with Design G Architects and Udbhava Architects for refined elevations and functional floor plans.',
-  },
-  {
-    title: 'On-Time Handover Discipline',
-    text: '15+ completed residential communities delivered across West Hyderabad—including uninterrupted pandemic-era handovers.',
-  },
-  {
-    title: 'Curated Materials & Fittings',
-    text: 'Built with UltraTech/Bharathi cement, Varmora tiles, Grohe/Jaquar sanitaryware, Finolex wiring, and Legrand switchgear.',
-  },
-  {
-    title: 'Direct Promoter Accountability',
-    text: 'Personal site-visit guidance, clear documentation, and post-possession support led by Founder Madhu Saddukuti.',
+    image: `${IMG}/elevation-view_1.webp`,
+    alt: 'Elevation of Saanvi Altius against a clear sky',
+    cta: 'See Gallery',
+    href: '/gallery',
   },
 ];
 
 export function HomeWhyChooseSection() {
+  const stackRef = useRef<HTMLDivElement>(null);
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const el = stackRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const range = rect.height - window.innerHeight;
+      if (range <= 0) return;
+      const progress = Math.min(1, Math.max(0, -rect.top / range));
+      const next = Math.min(PILLARS.length - 1, Math.floor(progress * PILLARS.length));
+      setActive((prev) => (prev === next ? prev : next));
+    };
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  const goTo = useCallback((index: number) => {
+    const el = stackRef.current;
+    if (!el) return;
+    const range = el.offsetHeight - window.innerHeight;
+    const top = el.getBoundingClientRect().top + window.scrollY;
+    window.scrollTo({
+      top: top + (range * (index + 0.5)) / PILLARS.length,
+      behavior: 'smooth',
+    });
+  }, []);
+
   return (
-    <section className="section home-why-section" aria-labelledby="home-why-heading">
-      <div className="w-layout-blockcontainer container w-container">
-        <div className="section-title-box center">
-          <div className="subtitle-box">
-            <div className="subtitle-icon">
-              <img
-                src="/images/6ac4a1873c3838069f5e8736_icon.svg"
-                loading="lazy"
-                alt=""
-                className="subtitle-icon-img"
-              />
-            </div>
-            <p className="section-subtitle">Why Choose Us</p>
+    <section className="home-why-section" aria-labelledby="home-why-heading">
+      <h2 id="home-why-heading" className="home-why-sr">
+        Why Choose Saanvi Infra Properties
+      </h2>
+      <div ref={stackRef} className="home-why-stack">
+        <div className="home-why-sticky">
+          <div className="home-why-row">
+            {PILLARS.map((pillar, index) => {
+              const open = index === active;
+              return (
+                <article
+                  key={pillar.num}
+                  className={`home-why-item${open ? ' is-open' : ''}`}
+                  onClick={open ? undefined : () => goTo(index)}
+                >
+                  <img
+                    className="home-why-image"
+                    src={pillar.image}
+                    alt={pillar.alt}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div className="home-why-shade" aria-hidden="true" />
+                  <div className="home-why-content">
+                    <p className="home-why-eyebrow">
+                      <span className="home-why-num">{pillar.num}</span>
+                      <span className="home-why-eyebrow-label">Why Choose Us</span>
+                    </p>
+                    <div className="home-why-bottom">
+                      <h3 className="home-why-title">{pillar.title}</h3>
+                      <div className="home-why-details">
+                        <p className="home-why-text">{pillar.text}</p>
+                        <Link
+                          href={pillar.href}
+                          className="home-why-btn"
+                          tabIndex={open ? 0 : -1}
+                        >
+                          {pillar.cta}
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
           </div>
-          <h2 id="home-why-heading" className="section-title">
-            Why Choose Saanvi Infra Properties
-          </h2>
-          <p className="home-why-lead">
-            An aspiring future-ready developer crafting boutique &amp; gated residences across Kokapet, Narsingi, and Manchirevula on four enduring pillars.
-          </p>
-        </div>
-
-        <div className="home-pillars-grid">
-          {STRATEGIC_PILLARS.map((pillar) => (
-            <article key={pillar.num} className="home-pillar-card">
-              <div className="home-pillar-top">
-                <span className="home-pillar-num">{pillar.num}</span>
-                <span className="home-pillar-line" aria-hidden="true" />
-              </div>
-              <h3 className="home-pillar-title">{pillar.title}</h3>
-              <p className="home-pillar-text">{pillar.text}</p>
-            </article>
-          ))}
-        </div>
-
-        <div className="home-values-grid" aria-label="Saanvi Construction Advantages">
-          {CONSOLIDATED_VALUES.map((item) => (
-            <div key={item.title} className="home-value-card">
-              <span className="home-value-check" aria-hidden="true">
-                <Check size={14} strokeWidth={2} />
-              </span>
-              <div className="home-value-body">
-                <h4 className="home-value-title">{item.title}</h4>
-                <p className="home-value-text">{item.text}</p>
-              </div>
-            </div>
-          ))}
         </div>
       </div>
     </section>
