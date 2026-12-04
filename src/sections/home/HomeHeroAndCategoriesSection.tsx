@@ -119,7 +119,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
             <div className="hero-end-info">
               <div className="hero-end-eyebrow">
                 <span className="hero-end-dot" aria-hidden="true" />
-                <span>Flagship · Kokapet · RERA P02400010511</span>
+                <span>TG-RERA P02400010511</span>
               </div>
               <h1 className="hero-end-title">
                 <Link href="/property/saanvi-altius" className="hero-end-title-link">
