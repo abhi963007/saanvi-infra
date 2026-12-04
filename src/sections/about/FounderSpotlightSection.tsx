@@ -18,7 +18,7 @@ export function FounderSpotlightSection() {
           <div className="abt-founder__photo-col">
             <div className="abt-founder__photo-frame">
               <img
-                src="/images/saanvi/projects/saanvi-altius/lobby-entrance.jpg"
+                src="/images/saanvi/projects/saanvi-altius/lobby-entrance.webp"
                 alt="Saanvi Infra Properties — Kokapet Architectural Showcase"
                 className="abt-founder__photo"
                 loading="lazy"

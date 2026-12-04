@@ -28,6 +28,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
   const handleNewsletterSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     e.stopPropagation();
+    const form = e.currentTarget;
     if (!email.trim()) return;
     setSubmitting(true);
     setStatus('idle');
@@ -35,7 +36,10 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
       const res = await fetch('/api/newsletter', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email.trim() }),
+        body: JSON.stringify({
+          email: email.trim(),
+          website: String(new FormData(form).get('website') || ''),
+        }),
       });
       if (!res.ok) throw new Error('Request failed');
       setStatus('success');
@@ -77,6 +81,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                   onSubmit={handleNewsletterSubmit}
                   style={{ display: status === 'success' ? 'none' : undefined }}
                 >
+                  <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
                   <input
                     className="newsletter-input w-input"
                     maxLength={256}
@@ -108,7 +113,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                   className="form-error w-form-fail"
                   style={{ display: status === 'error' ? 'block' : undefined }}
                 >
-                  <div>Something went wrong. Please try again.</div>
+                  <div>We could not subscribe you right now. Please email sales@saanviproperties.com.</div>
                 </div>
               </div>
             </div>

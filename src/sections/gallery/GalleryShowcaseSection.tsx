@@ -48,7 +48,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Kokapet / Narsingi · 15-Floor Luxury 3 BHK Towers',
     category: 'Elevations & Views',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
   },
   {
     id: 'g2',
@@ -56,7 +56,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: '40 ft & 60 ft Roads · TG-RERA: P02400009567',
     category: 'Elevations & Views',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/front-view-night.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/front-view-night.webp',
   },
   {
     id: 'g3',
@@ -64,7 +64,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Kokapet / Narsingi · Boutique 3 BHK Community',
     category: 'Elevations & Views',
     project: 'Saanvi Avigna',
-    src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.jpg',
+    src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.webp',
   },
   {
     id: 'g4',
@@ -72,7 +72,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Osman Sagar Rd, Manchirevula · 1,977 Sft 3 BHK',
     category: 'Elevations & Views',
     project: 'Saanvi Altrix',
-    src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.jpg',
+    src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.webp',
   },
   {
     id: 'g5',
@@ -80,7 +80,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Kokapet · 15 Limited-Edition Residences',
     category: 'Elevations & Views',
     project: 'Saanvi Anvaya',
-    src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-front-elevation-scaled.jpg',
+    src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-front-elevation-scaled.webp',
   },
   {
     id: 'g6',
@@ -88,7 +88,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Kokapet / Narsingi · 2,540–2,556 Sft Residences',
     category: 'Elevations & Views',
     project: 'Saanvi Antalya',
-    src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature.jpg',
+    src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature.webp',
   },
   {
     id: 'g7',
@@ -96,7 +96,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Podium Clubhouse Amenity · Kokapet / Narsingi',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/swimming-pool.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp',
   },
   {
     id: 'g8',
@@ -104,7 +104,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Landscaped Walkways & Seating Plazas',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/landscape-aerial-view.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/landscape-aerial-view.webp',
   },
   {
     id: 'g9',
@@ -112,7 +112,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Resident Arrival Court & Concierge Desk',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/lobby-entrance.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/lobby-entrance.webp',
   },
   {
     id: 'g10',
@@ -120,7 +120,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Pedestrian-Friendly Community Greens',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/lawn.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/lawn.webp',
   },
   {
     id: 'g11',
@@ -128,7 +128,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Dedicated Outdoor Recreation Zone',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/children-play-area.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/children-play-area.webp',
   },
   {
     id: 'g12',
@@ -136,7 +136,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Designed for Natural Light & Cross Ventilation',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
-    src: '/images/saanvi/projects/saanvi-altius/balcony-view.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/balcony-view.webp',
   },
   {
     id: 'g13',
@@ -144,7 +144,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Delivered · 3 & 4 BHK Luxury Apartments',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.jpg',
+    src: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',
   },
   {
     id: 'g14',
@@ -152,7 +152,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Beside Allu Studios, Kokapet · Delivered',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.jpg',
+    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
   },
   {
     id: 'g15',
@@ -160,7 +160,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Narsingi · Delivered Community',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.jpg',
+    src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.webp',
   },
   {
     id: 'g16',
@@ -168,7 +168,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Manikonda / Puppalaguda · Handed Over',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.jpg',
+    src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp',
   },
   {
     id: 'g17',
@@ -176,7 +176,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Narsingi / Kokapet · Delivered',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.jpg',
+    src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp',
   },
   {
     id: 'g18',
@@ -184,7 +184,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     subtitle: 'Manikonda · 2,250 Sft 3 BHK Residences',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-scaled.jpg',
+    src: '/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-scaled.webp',
   },
 ];
 

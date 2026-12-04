@@ -62,12 +62,12 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     mapUrl: 'https://www.google.com/maps/search/?api=1&query=Saanvi+Altius+Kokapet+Hyderabad',
     slides: [
-      s('/images/saanvi/projects/saanvi-altius/elevation-view_1.jpg'),
-      s('/images/saanvi/projects/saanvi-altius/landscape-aerial-view.jpg'),
-      s('/images/saanvi/projects/saanvi-altius/swimming-pool.jpg'),
-      s('/images/saanvi/projects/saanvi-altius/entrance-night-view.jpg'),
-      s('/images/saanvi/projects/saanvi-altius/lobby-entrance.jpg'),
-      s('/images/saanvi/projects/saanvi-altius/balcony-view.jpg'),
+      s('/images/saanvi/projects/saanvi-altius/elevation-view_1.webp'),
+      s('/images/saanvi/projects/saanvi-altius/landscape-aerial-view.webp'),
+      s('/images/saanvi/projects/saanvi-altius/swimming-pool.webp'),
+      s('/images/saanvi/projects/saanvi-altius/entrance-night-view.webp'),
+      s('/images/saanvi/projects/saanvi-altius/lobby-entrance.webp'),
+      s('/images/saanvi/projects/saanvi-altius/balcony-view.webp'),
     ],
   },
   {
@@ -93,14 +93,14 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Solar Fencing & Power Backup',
     ],
     slides: [
-      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.jpg'),
+      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.webp'),
       s('/images/saanvi/projects/saanvi-avigna-homes/avigna.jpeg'),
-      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes.jpg'),
-      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-web-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes.webp'),
+      s('/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-web-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Avigna — Typical Floor Plan', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-floor-plan.png' },
-      { label: 'Saanvi Avigna — Car Parking Layout', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-car-parking-plan.png' },
+      { label: 'Saanvi Avigna — Typical Floor Plan', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-floor-plan.webp' },
+      { label: 'Saanvi Avigna — Car Parking Layout', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-car-parking-plan.webp' },
     ],
   },
   {
@@ -126,13 +126,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Minutes to Narsingi & ORR',
     ],
     slides: [
-      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.jpg'),
-      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-img.jpg'),
-      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.webp'),
+      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-img.webp'),
+      s('/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Altrix — Floor Plan (1,977 Sft)', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-floor-plan.jpg' },
-      { label: 'Saanvi Altrix — Parking Plan', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-parking-plan.jpg' },
+      { label: 'Saanvi Altrix — Floor Plan (1,977 Sft)', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-floor-plan.webp' },
+      { label: 'Saanvi Altrix — Parking Plan', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-parking-plan.webp' },
     ],
   },
   {
@@ -158,12 +158,12 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Prime Kokapet Address',
     ],
     slides: [
-      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-front-elevation-scaled.jpg'),
-      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-homes-feature.jpg'),
-      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-homes-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-front-elevation-scaled.webp'),
+      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-homes-feature.webp'),
+      s('/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-homes-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Anvaya — Master Floor Plan', src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-floor-plan-scaled.jpg' },
+      { label: 'Saanvi Anvaya — Master Floor Plan', src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-floor-plan-scaled.webp' },
     ],
   },
   {
@@ -188,13 +188,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       '40 Residences across 2 Blocks',
     ],
     slides: [
-      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature.jpg'),
-      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature-img.jpg'),
-      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature.webp'),
+      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature-img.webp'),
+      s('/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-banner.webp'),
     ],
     floorPlans: [
-      { label: 'East Facing — 2,540 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.jpg' },
-      { label: 'North Facing — 2,556 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-north-facing-2556-scaled.jpg' },
+      { label: 'East Facing — 2,540 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.webp' },
+      { label: 'North Facing — 2,556 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-north-facing-2556-scaled.webp' },
     ],
   },
   {
@@ -219,13 +219,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       '10 Min to Financial District',
     ],
     slides: [
-      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-elevation.jpg'),
-      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-feature-img.jpg'),
-      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-elevation.webp'),
+      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-feature-img.webp'),
+      s('/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-banner.webp'),
     ],
     floorPlans: [
-      { label: 'East Facing — 2,025 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.jpg' },
-      { label: 'East Facing — 2,030 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.jpg-scaled.jpg' },
+      { label: 'East Facing — 2,025 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.webp' },
+      { label: 'East Facing — 2,030 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.jpg-scaled.webp' },
     ],
   },
   {
@@ -291,13 +291,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Landmark Kokapet residential project beside Allu Studios that also houses Saanvi Infra Properties headquarters—featuring expansive 2,394 & 2,430 Sft 3 BHK homes.',
     highlights: ['Delivered · Kokapet', '2,394 – 2,430 Sft 3 BHK', 'Beside Allu Studios', 'TG-RERA: P02400007308'],
     slides: [
-      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.jpg'),
-      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam.jpg'),
-      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp'),
+      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam.webp'),
+      s('/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Sri Nilayam — Floor Plan 1', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.jpg' },
-      { label: 'Saanvi Sri Nilayam — Floor Plan 2', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-1-scaled.jpg' },
+      { label: 'Saanvi Sri Nilayam — Floor Plan 1', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
+      { label: 'Saanvi Sri Nilayam — Floor Plan 2', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-1-scaled.webp' },
     ],
   },
   {
@@ -317,13 +317,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Crafted by Design G Architects, Saanvi Ambience Homes offers 1,755, 1,890, and 2,000 Sft 3 BHK homes in Manikonda / Puppalguda with quick connectivity to Jubilee Hills and Financial District.',
     highlights: ['TG-RERA: P02400008789', '1,755 – 2,000 Sft 3 BHK', 'Design G Architects', '20 Exclusive Flats'],
     slides: [
-      s('/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-feature-img.jpg'),
-      s('/images/saanvi/projects/saanvi-ambience-homes/ambience-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-feature-img.webp'),
+      s('/images/saanvi/projects/saanvi-ambience-homes/ambience-banner.webp'),
     ],
     floorPlans: [
-      { label: '1,755 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.jpg' },
-      { label: '1,890 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.jpg' },
-      { label: '2,000 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.jpg' },
+      { label: '1,755 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.webp' },
+      { label: '1,890 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.webp' },
+      { label: '2,000 Sft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.webp' },
     ],
   },
   {
@@ -343,12 +343,12 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Boutique 10-unit residential apartment community in Puppalguda offering well-ventilated 1,490 and 1,615 Sft 3 BHK layouts close to Narsingi & Financial District.',
     highlights: ['TG-RERA: P02400008144', '1,490 & 1,615 Sft 3 BHK', '10 Boutique Residences', 'Prime Puppalguda Locale'],
     slides: [
-      s('/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-feature-img.jpg'),
-      s('/images/saanvi/projects/saanvi-ayla-homes/ayla-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-feature-img.webp'),
+      s('/images/saanvi/projects/saanvi-ayla-homes/ayla-banner.webp'),
     ],
     floorPlans: [
-      { label: '1,490 Sft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1490-scaled.jpg' },
-      { label: '1,615 Sft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1615-scaled.jpg' },
+      { label: '1,490 Sft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1490-scaled.webp' },
+      { label: '1,615 Sft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1615-scaled.webp' },
     ],
   },
   {
@@ -368,11 +368,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Delivered residential enclave in Manchirevula featuring 15 thoughtfully planned 2 & 3 BHK apartments (1,308 & 1,663 Sft) minutes from ORR and Financial District.',
     highlights: ['Delivered Sep 2025', 'TG-RERA: P02400008186', '1,308 & 1,663 Sft', 'Manchirevula / Narsingi'],
     slides: [
-      s('/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-feature-img.jpg'),
-      s('/images/saanvi/projects/saanvi-aurora-homes/aurora-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-feature-img.webp'),
+      s('/images/saanvi/projects/saanvi-aurora-homes/aurora-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Aurora Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-floor-plan.jpg' },
+      { label: 'Aurora Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-floor-plan.webp' },
     ],
   },
   {
@@ -392,11 +392,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Completed boutique 3 BHK residential building in Alkapur Township, Manikonda with 1,575 and 1,590 Sft layouts, solar fencing, and lift backup.',
     highlights: ['Delivered Mar 2025', 'TG-RERA: P02400007511', '1,575 & 1,590 Sft 3 BHK', 'Alkapur Township'],
     slides: [
-      s('/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Elevation.jpg'),
+      s('/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Elevation.webp'),
       s('/images/saanvi/projects/saanvi-aranya-homes/saanvi-aranya-homes-banner.jpg'),
     ],
     floorPlans: [
-      { label: 'Aranya Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Floor-Plan-scaled.jpg' },
+      { label: 'Aranya Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Floor-Plan-scaled.webp' },
     ],
   },
   {
@@ -416,12 +416,12 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Delivered 2-block community offering 2 & 3 BHK apartments (1,230 – 2,085 Sft) in Alkapur Township, Neknampur / Manikonda.',
     highlights: ['Delivered Dec 2024', '25 Residences · 2 Blocks', '1,230 – 2,085 Sft', 'TG-RERA: P02400007112'],
     slides: [
-      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.jpg'),
-      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-3d-view.jpg'),
-      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-anthena-homes-banner.jpg'),
+      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.webp'),
+      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-3d-view.webp'),
+      s('/images/saanvi/projects/saanvi-athena-homes/saanvi-anthena-homes-banner.webp'),
     ],
     floorPlans: [
-      { label: 'Athena Floor Plan', src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-floor-plan.jpg' },
+      { label: 'Athena Floor Plan', src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-floor-plan.webp' },
     ],
   },
   {
@@ -441,8 +441,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Completed and occupied 2-block apartment project in Alkapur Township with 40 well-proportioned 2 & 3 BHK homes.',
     highlights: ['Delivered Jun 2024', '40 Homes · 2 Blocks', '1,360 – 1,605 Sft', 'TG-RERA: P02400006216'],
     slides: [
-      s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.jpg'),
-      s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-top-view.jpg'),
+      s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp'),
+      s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-top-view.webp'),
       s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-banner.jpg'),
     ],
     floorPlans: [
@@ -510,9 +510,9 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Established 2-phase residential community in Narsingi delivered in March 2023 with 40 families enjoying peaceful living minutes from Financial District.',
     highlights: ['Delivered Mar 2023', '40 Homes · 2 Phases', '1,204 – 1,400 Sft', 'Narsingi'],
     slides: [
-      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-front-view.jpg'),
-      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.jpg'),
-      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-night-view-scaled.jpg'),
+      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-front-view.webp'),
+      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp'),
+      s('/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-night-view-scaled.webp'),
     ],
   },
   {
@@ -532,7 +532,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Completed 15-unit residential project in Marva Township, Narsingi delivered in June 2022.',
     highlights: ['Delivered Jun 2022', 'TG-RERA: P02400004330', '1,275 – 1,652 Sft', 'Marva Township, Narsingi'],
     slides: [
-      s('/images/saanvi/projects/saanvi-aastha/aastha-project-feature.jpg'),
+      s('/images/saanvi/projects/saanvi-aastha/aastha-project-feature.webp'),
     ],
     floorPlans: [
       { label: 'Aastha Floor Plan', src: '/images/saanvi/projects/saanvi-aastha/saanvi-aastha-floor-plan.jpg' },
@@ -555,8 +555,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Completed boutique residential project in Alkapur Township, Manikonda, handed over on schedule in February 2021.',
     highlights: ['Delivered Feb 2021', '1,216 – 1,603 Sft', '15 Residences', 'Alkapur Township'],
     slides: [
-      s('/images/saanvi/projects/saanvi-avasa/avasa-elevation.jpg'),
-      s('/images/saanvi/projects/saanvi-avasa/aavasa-main-page-bg.jpg'),
+      s('/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp'),
+      s('/images/saanvi/projects/saanvi-avasa/aavasa-main-page-bg.webp'),
     ],
     floorPlans: [
       { label: 'Avasa Floor Plan', src: '/images/saanvi/projects/saanvi-avasa/saanvi-aavasa-floor-plan.jpg' },
@@ -578,11 +578,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Two-block residential community of 30 apartments delivered in October 2020 in Narsingi.',
     highlights: ['Delivered Oct 2020', '30 Units · 2 Blocks', '1,205 – 1,678 Sft', 'Narsingi'],
     slides: [
-      s('/images/saanvi/projects/saanvi-silver-springs/silver-spring-feature.jpg'),
-      s('/images/saanvi/projects/saanvi-silver-springs/silver-spring-main-page-bg.jpg'),
+      s('/images/saanvi/projects/saanvi-silver-springs/silver-spring-feature.webp'),
+      s('/images/saanvi/projects/saanvi-silver-springs/silver-spring-main-page-bg.webp'),
     ],
     floorPlans: [
-      { label: 'Silver Springs Floor Plan', src: '/images/saanvi/projects/saanvi-silver-springs/saanvi-silver-springs-floor-plan.jpg' },
+      { label: 'Silver Springs Floor Plan', src: '/images/saanvi/projects/saanvi-silver-springs/saanvi-silver-springs-floor-plan.webp' },
     ],
   },
   {
@@ -602,7 +602,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     highlights: ['Delivered', '1,203 – 1,976 Sft', 'Narsingi', 'Occupied Community'],
     slides: [
       s('/images/saanvi/projects/saanvi-harmony/saanvi-harmony.jpg'),
-      s('/images/saanvi/projects/saanvi-harmony/saanvi-harmony-main-page-bg.jpg'),
+      s('/images/saanvi/projects/saanvi-harmony/saanvi-harmony-main-page-bg.webp'),
     ],
   },
   {
@@ -621,7 +621,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'Spacious 2,250 Sft 3 BHK East & West facing residences completed in Alkapur Township, Manikonda.',
     highlights: ['Delivered', '2,250 Sft 3 BHK', 'East & West Facing', 'Alkapur Township'],
     slides: [
-      s('/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-scaled.jpg'),
+      s('/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-scaled.webp'),
       s('/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-1.jpg'),
     ],
     floorPlans: [

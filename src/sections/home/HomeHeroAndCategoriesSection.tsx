@@ -43,6 +43,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const website = String(new FormData(e.currentTarget).get('website') || '');
     const trimmedName = fullName.trim();
     const trimmedPhone = phone.trim();
     const trimmedEmail = email.trim();
@@ -74,6 +75,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
             message.trim() ||
             'Interested in Saanvi Altius gated 3 BHK luxury apartments in Kokapet.',
           consent: true,
+          website,
         }),
       });
       const data = await res.json().catch(() => ({}));
@@ -222,6 +224,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
                 </div>
               ) : (
                 <form className="hero-lead-form" onSubmit={handleSubmit} noValidate>
+                  <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
                   <div className="hero-lead-field">
                     <label htmlFor="hero-lead-name">Full Name *</label>
                     <input

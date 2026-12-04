@@ -885,3 +885,31 @@
 .portfolio-cat-link { font-size: 12px; font-weight: 500; padding: 4px 11px; border-radius: 20px; background: #faf8f4; color: #1c1c1a; text-decoration: none; transition: background-color .25s ease, color .25s ease; }
 .portfolio-cat-link:hover { background: #183860; color: #fff; }
 .portfolio-cat-subtitle { white-space: normal !important; }
+
+/* Hero readability: light text on a soft dark backdrop, legible over any video frame. */
+.hero-luxury-overlay::before {
+  inset: -64px -96px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(7, 18, 34, 0.84) 0%,
+    rgba(7, 18, 34, 0.68) 42%,
+    rgba(7, 18, 34, 0) 74%
+  );
+}
+
+.hero-luxury-eyebrow {
+  color: #f7f2e4;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-luxury-headline {
+  background: linear-gradient(95deg, #fff3d0 0%, #f0d28a 40%, #fff0c4 55%, #dfb766 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.75));
+}
+
+.hero-luxury-subtitle {
+  color: #ffffff;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.8);
+}

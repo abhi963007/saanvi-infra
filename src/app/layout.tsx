@@ -6,7 +6,10 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://saanviproperties.com'),
-  title: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
+  title: {
+    default: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
+    template: '%s | Saanvi Infra Properties',
+  },
   description:
     'Saanvi Infra Properties — Trust, It’s What We Build. 13+ years, 15+ completed residential communities, and ongoing signature apartments led by Saanvi Altius in Kokapet, Narsingi & Manchirevula, West Hyderabad.',
   keywords:

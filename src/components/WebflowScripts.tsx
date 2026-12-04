@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 
 type WindowWithScripts = Window & {
-  __praneetaScriptsPromise?: Promise<void>;
+  __saanviScriptsPromise?: Promise<void>;
   __veymontLenis?: {
     raf: (time: number) => void;
     on: (event: string, cb: () => void) => void;
@@ -161,7 +161,7 @@ function initLenisAndParallax(win: WindowWithScripts) {
 export function WebflowScripts() {
   useEffect(() => {
     const win = window as WindowWithScripts;
-    if (win.__praneetaScriptsPromise) return;
+    if (win.__saanviScriptsPromise) return;
 
     const boot = async () => {
       await loadScript('/js/webfont.js');
@@ -202,7 +202,7 @@ export function WebflowScripts() {
       win.ScrollTrigger?.refresh();
     };
 
-    win.__praneetaScriptsPromise = boot();
+    win.__saanviScriptsPromise = boot();
   }, []);
 
   return null;

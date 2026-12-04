@@ -57,7 +57,7 @@ export function PropertiesPage() {
   const bannerImage = selectedProperty
     ? selectedProperty.slides[0]?.src
     : categoryMeta
-      ? '/images/saanvi/pages/projects-page-bg.jpg'
+      ? '/images/saanvi/pages/projects-page-bg.webp'
       : undefined;
 
   const docTitle = selectedProperty

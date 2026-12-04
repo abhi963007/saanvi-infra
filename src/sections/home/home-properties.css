@@ -1,4 +1,4 @@
-/* Styling Our Projects cards on the Home Page to match the Praneeta Journal card style */
+/* Styling Our Projects cards on the Home Page to match the Saanvi Journal card style */
 
 /* Active highlight for category filter list tabs */
 .catergories-filter.two .cat-filter-list.w--current {
@@ -460,7 +460,7 @@
   }
 }
 
-/* Prominent New Launch badge for Praneeta's Lakshmi Homes */
+/* Prominent New Launch badge for Saanvi's Lakshmi Homes */
 .property-badge--new-launch {
   background: linear-gradient(135deg, #b8862d 0%, #d4a446 100%) !important;
   color: #16140f !important;

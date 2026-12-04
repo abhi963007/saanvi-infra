@@ -150,11 +150,23 @@ try {
     `Expected /become-a-partner to be removed or redirect, got ${removedPartnerRes.status}`,
   );
 
-  const catchAllRes = await fetch(`${baseUrl}/non-existent-route`, { redirect: 'manual' });
-  assert.ok(
-    catchAllRes.status === 307 || catchAllRes.status === 308 || catchAllRes.status === 302,
-    `Expected redirect for unknown route, got ${catchAllRes.status}`,
-  );
+  const missingRoutes = ['/non-existent-route', '/property/nope', '/blogs/nope', '/style-guide'];
+  for (const route of missingRoutes) {
+    const res = await fetch(`${baseUrl}${route}`, { redirect: 'manual' });
+    assert.equal(res.status, 404, `Expected 404 for ${route}`);
+  }
+
+  for (const route of ['/sitemap.xml', '/robots.txt']) {
+    assert.equal((await fetch(`${baseUrl}${route}`)).status, 200, `Expected 200 for ${route}`);
+  }
+
+  const botRes = await fetch(`${baseUrl}/api/newsletter`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: 'bot@example.com', website: 'spam' }),
+  });
+  assert.equal(botRes.status, 201);
+  assert.equal(JSON.parse(fs.readFileSync(tempFile, 'utf8')).newsletter.length, 1);
 
   console.log('All Saanvi Infra Properties Next.js API and route self-tests passed.');
 } catch (err) {

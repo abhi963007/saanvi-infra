@@ -198,6 +198,7 @@ export function ContactFormSection() {
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     e.stopPropagation();
+    const website = String(new FormData(e.currentTarget).get('website') || '');
     if (submitting) return;
 
     const validationErrors = validateFields();
@@ -221,6 +222,7 @@ export function ContactFormSection() {
           interest,
           message,
           consent,
+          website,
         }),
       });
       if (!response.ok) {
@@ -320,6 +322,7 @@ export function ContactFormSection() {
               onSubmit={handleSubmit}
               noValidate
             >
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
               <div className="contact-form-grid">
                 <div className="contact-field">
                   <label htmlFor="First-Name" className="contact-field-label">

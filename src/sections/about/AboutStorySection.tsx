@@ -25,17 +25,17 @@ const STATS = [
 
 const IMAGES = [
   {
-    src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.jpg',
+    src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
     alt: 'Saanvi Altius — Flagship 3 BHK Gated Community in Kokapet',
     tall: true,
   },
   {
-    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.jpg',
+    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
     alt: 'Saanvi Sri Nilayam beside Allu Studios, Kokapet',
     tall: false,
   },
   {
-    src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.jpg',
+    src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.webp',
     alt: 'Saanvi Avigna Homes in Manchirevula, Narsingi',
     tall: false,
   },
