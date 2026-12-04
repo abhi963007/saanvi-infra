@@ -1120,3 +1120,79 @@
     padding-bottom: 6px !important;
   }
 }
+
+/* Projects page only: location on the left (larger), unit & area tags on the right */
+@media screen and (min-width: 992px) {
+  .projects-listing .property-box:not(.property-box--text-only) .property-content {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 12px;
+    row-gap: 6px !important;
+    align-items: center;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-head {
+    display: contents;
+  }
+  .projects-listing .property-grid .property-name-link {
+    grid-column: 1 / -1;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-location-row {
+    grid-column: 1;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-icon--loc {
+    width: 15px !important;
+    height: 15px !important;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-loc {
+    font-size: 15.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+    color: #0f2744 !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags {
+    grid-column: 2;
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer {
+    grid-column: 1 / -1;
+  }
+}
+@media screen and (min-width: 992px) {
+  .projects-listing .property-box:not(.property-box--text-only) .property-location-row,
+  .projects-listing .property-box:not(.property-box--text-only) .property-loc {
+    min-width: 0;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    -webkit-line-clamp: unset !important;
+    display: flex;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-loc {
+    display: block !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-text-card__tag {
+    white-space: nowrap;
+  }
+}
+/* Narrow desktops: not enough room side by side, so tags sit below the location */
+@media screen and (min-width: 992px) and (max-width: 1279px) {
+  .projects-listing .property-box:not(.property-box--text-only) .property-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-tags {
+    grid-column: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-loc {
+    font-size: 14.5px !important;
+  }
+}

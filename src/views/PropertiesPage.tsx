@@ -76,7 +76,7 @@ export function PropertiesPage() {
         eyebrow={bannerEyebrow}
         subtitle={bannerSubtitle}
         image={bannerImage}
-        singleLine
+        singleLine={Boolean(selectedProperty || categoryMeta)}
       />
       <PropertiesListingSection />
       <Footer variant="base" wfPageId={PAGE_META.properties.wfPage} />
