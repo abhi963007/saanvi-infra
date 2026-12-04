@@ -1,6 +1,5 @@
 'use client';
 
-import { HeartHandshake, Scale, ShieldCheck, Users } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import './home-core-values.css';
 
@@ -9,10 +8,9 @@ const IMG = '/images/saanvi/core-values';
 const CORE_VALUES = [
   {
     num: '01',
-    lines: ['Safety', '& Quality'],
+    lines: ['Safety & Quality'],
     label: 'Safety & Quality',
     desc: 'Uncompromising RCC structural engineering, certified materials, and strict site safety benchmarks across every slab.',
-    icon: ShieldCheck,
     big: `${IMG}/safety-big.webp`,
     bigAlt: 'Saanvi Aurelia apartments in warm afternoon light',
     small: `${IMG}/safety-small.webp`,
@@ -20,10 +18,9 @@ const CORE_VALUES = [
   },
   {
     num: '02',
-    lines: ['Integrity', '& Honesty'],
+    lines: ['Integrity & Honesty'],
     label: 'Integrity & Honesty',
     desc: 'Transparent TG-RERA disclosures, zero hidden costs, and clear legal titles that homeowners and partners can trust.',
-    icon: Scale,
     big: `${IMG}/integrity-big.webp`,
     bigAlt: 'Welcoming entrance lobby approach at Saanvi Altius',
     small: `${IMG}/integrity-small.webp`,
@@ -34,7 +31,6 @@ const CORE_VALUES = [
     lines: ['Teamwork'],
     label: 'Teamwork',
     desc: 'Architects, structural engineers, and site teams collaborating seamlessly to deliver every milestone on schedule.',
-    icon: Users,
     big: `${IMG}/teamwork-big.webp`,
     bigAlt: 'Families and children enjoying the play area at Saanvi Altius',
     small: `${IMG}/teamwork-small.webp`,
@@ -45,7 +41,6 @@ const CORE_VALUES = [
     lines: ['Respect'],
     label: 'Respect',
     desc: 'Respecting our buyers’ hard-earned investments, neighbourhood ecosystems, and long-term resident relationships.',
-    icon: HeartHandshake,
     big: `${IMG}/respect-big.webp`,
     bigAlt: 'Residents walking along the lawn at Saanvi Altius',
     small: `${IMG}/respect-small.webp`,
@@ -187,7 +182,6 @@ export function HomeCoreValuesSection() {
 
       <div className="cv-rows">
         {CORE_VALUES.map((item, index) => {
-          const Icon = item.icon;
           const reverse = index % 2 === 1;
           const words = item.desc.split(' ');
           return (
@@ -202,12 +196,6 @@ export function HomeCoreValuesSection() {
                 />
               </div>
               <div className="cv-item cv-content" data-side={reverse ? 'left' : 'right'}>
-                <div className="cv-content-top">
-                  <span className="cv-icon">
-                    <Icon size={26} strokeWidth={1.75} aria-hidden="true" />
-                  </span>
-                  <span className="cv-num">{item.num}</span>
-                </div>
                 <h3 className="cv-heading" aria-label={item.label}>
                   {item.lines.map((line, i) => (
                     <span key={line} className="cv-line-mask" aria-hidden="true">
