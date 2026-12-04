@@ -33,6 +33,20 @@ const PAGE_HERO_IMAGES: Record<string, string> = {
   'Privacy Policy': '/images/heroes/contact-hero.webp',
 };
 
+const PAGE_HERO_VIDEOS: Record<string, string> = {
+  'About Us': '/video/about-hero.mp4',
+  Properties: '/video/project-hero.mp4',
+  Projects: '/video/project-hero.mp4',
+  Gallery: '/video/gallery-hero.mp4',
+  Insights: '/video/blog-hero.mp4',
+  Blogs: '/video/blog-hero.mp4',
+  'Contact Us': '/video/contact-hero.mp4',
+  Disclaimer: '/video/about-hero.mp4',
+  'Privacy Policy': '/video/contact-hero.mp4',
+};
+
+const FALLBACK_VIDEO = '/video/project-hero.mp4';
+
 const FALLBACK_POSTER = '/images/heroes/projects-hero.webp';
 
 export function PageBannerSection({
@@ -44,6 +58,8 @@ export function PageBannerSection({
 }: PageBannerSectionProps) {
   const resolvedSubtitle = subtitle ?? DEFAULT_SUBTITLES[title] ?? '';
   const resolvedImage = image || PAGE_HERO_IMAGES[title] || FALLBACK_POSTER;
+  // Pages with their own image (single property / article) keep the still photo.
+  const resolvedVideo = image ? undefined : PAGE_HERO_VIDEOS[title] || FALLBACK_VIDEO;
   const isWideWrap = singleLine || title.length > 18;
   const titleModifierClass = singleLine
     ? ' page-hero__title--single'
@@ -62,6 +78,21 @@ export function PageBannerSection({
           alt={title}
           loading="eager"
         />
+        {resolvedVideo && (
+          <video
+            key={resolvedVideo}
+            className="page-hero__video page-hero__video--clip"
+            src={resolvedVideo}
+            poster={resolvedImage}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            aria-hidden="true"
+            tabIndex={-1}
+          />
+        )}
         <div className="page-hero__shade" />
         <div className="page-hero__content">
           <div

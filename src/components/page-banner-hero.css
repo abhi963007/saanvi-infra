@@ -258,7 +258,17 @@
   }
 }
 
+/* The looping clip sits over the still image; the image stays as the instant fallback. */
+.page-hero__video--clip {
+  animation: none;
+  z-index: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .page-hero__video--clip {
+    display: none;
+  }
+
   .page-hero__video,
   .page-hero__eyebrow,
   .page-hero__title,
