@@ -48,7 +48,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
           : 'border-[#B88848]/35 shadow-[0_10px_24px_rgba(5,14,28,0.28)]'
       }`}
     >
-      <div className="relative h-[54%] w-[64%]">
+      <div className="relative h-[72%] w-[78%]">
         <Image
           src={brand.logo}
           alt={isClone ? '' : brand.name}
@@ -65,7 +65,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
     <section
       id="material-partners"
       aria-labelledby="associated-brands-heading"
-      className={`relative mx-3 w-[calc(100%-1.5rem)] overflow-x-clip rounded-[32px] bg-[#0F2744] text-white sm:mx-4 sm:w-[calc(100%-2rem)] lg:rounded-[56px] ${
+      className={`relative w-full overflow-x-clip rounded-[32px] bg-[#0F2744] text-white lg:rounded-[56px] ${
         pZero ? 'py-0' : 'py-12 lg:py-16'
       }`}
     >
