@@ -343,9 +343,7 @@
 .hero-luxury-overlay--link:hover,
 .hero-luxury-overlay--link:active,
 .hero-luxury-overlay--link:focus {
-  transform: none !important;
   text-decoration: none !important;
-  opacity: 1 !important;
 }
 
 .hero-luxury-headline {
