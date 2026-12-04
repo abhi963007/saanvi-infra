@@ -77,8 +77,17 @@ export function AboutStorySection() {
               Since 2012, Saanvi Infra Properties has earned a trusted name across West Hyderabad.
             </p>
             <p className="abt-story__body">
-              Every community we plan and build follows HMDA and TG-RERA norms, combining thoughtful
-              architecture, durable craftsmanship and punctual handovers.
+              Every community we plan and build follows strict HMDA and TG-RERA statutory norms,
+              combining thoughtful architecture, Karimnagar red-brick RCC craftsmanship, and
+              punctual handovers. Across Kokapet, Narsingi, Manchirevula, Puppalguda, and Alkapur
+              Township, each home is planned for natural daylight, cross-ventilation, and lasting
+              structural integrity.
+            </p>
+            <p className="abt-story__body">
+              From boutique neighbourhoods like Saanvi Sri Nilayam and Saanvi Anvaya Homes to our
+              flagship gated community Saanvi Altius in Kokapet, we work alongside leading
+              architectural partners with transparent documentation, clean legal titles, and
+              hands-on supervision from foundation to possession.
             </p>
           </div>
 

@@ -42,18 +42,18 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
       aria-label={isClone ? undefined : brand.name}
       title={brand.name}
       style={{ backgroundColor: brand.cardBg }}
-      className={`group relative flex h-[88px] w-[150px] sm:h-[100px] sm:w-[180px] lg:h-[128px] lg:w-[240px] shrink-0 items-center justify-center overflow-hidden rounded-2xl border transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#B88848] hover:shadow-[0_12px_28px_rgba(15,39,68,0.12)] focus-visible:-translate-y-1 focus-visible:border-[#B88848] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B88848] focus-visible:shadow-[0_12px_28px_rgba(15,39,68,0.12)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
+      className={`group relative flex h-[112px] w-[112px] sm:h-[132px] sm:w-[132px] lg:h-[152px] lg:w-[152px] shrink-0 items-center justify-center overflow-hidden rounded-full border ring-4 ring-white/15 transition-all duration-200 ease-out hover:-translate-y-1.5 hover:scale-[1.04] hover:border-[#E7C98A] hover:ring-[#B88848]/35 hover:shadow-[0_14px_32px_rgba(0,0,0,0.32)] focus-visible:-translate-y-1.5 focus-visible:scale-[1.04] focus-visible:border-[#E7C98A] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E7C98A] focus-visible:shadow-[0_14px_32px_rgba(0,0,0,0.32)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:hover:scale-100 ${
         brand.isSolidBg
-          ? 'border-black/10 shadow-[0_4px_16px_rgba(15,39,68,0.06)]'
-          : 'border-[#E7E1D6] shadow-[0_4px_16px_rgba(15,39,68,0.04)]'
+          ? 'border-white/20 shadow-[0_10px_24px_rgba(5,14,28,0.35)]'
+          : 'border-[#B88848]/35 shadow-[0_10px_24px_rgba(5,14,28,0.28)]'
       }`}
     >
-      <div className="relative h-[65%] w-[75%]">
+      <div className="relative h-[54%] w-[64%]">
         <Image
           src={brand.logo}
           alt={isClone ? '' : brand.name}
           fill
-          sizes="(max-width: 639px) 113px, (max-width: 1023px) 135px, 180px"
+          sizes="(max-width: 639px) 72px, (max-width: 1023px) 84px, 98px"
           className="object-contain select-none"
           style={{ transform: `scale(${brand.scale})` }}
         />
@@ -65,27 +65,27 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
     <section
       id="material-partners"
       aria-labelledby="associated-brands-heading"
-      className={`relative w-full overflow-x-clip bg-[#FAF8F4] ${
-        pZero ? 'py-0' : 'py-16 lg:py-[104px]'
+      className={`relative w-full overflow-x-clip bg-[#0F2744] text-white border-y border-[#B88848]/25 ${
+        pZero ? 'py-0' : 'py-12 lg:py-16'
       }`}
     >
       {/* Centered Section Header */}
       <div className="page-wide mx-auto max-w-[1200px] px-6 text-center mb-12">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#E7E1D6] bg-white px-4 py-1.5 shadow-[0_2px_10px_rgba(15,39,68,0.04)] mb-4">
-          <Award size={14} strokeWidth={1.8} className="text-[#B88848]" aria-hidden="true" />
-          <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.16em] text-[#183860]">
+        <div className="inline-flex items-center gap-2 rounded-full border border-[#B88848]/40 bg-white/10 backdrop-blur-md px-4 py-1.5 shadow-[0_4px_14px_rgba(5,14,28,0.25)] mb-4">
+          <Award size={14} strokeWidth={1.8} className="text-[#E7C98A]" aria-hidden="true" />
+          <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.16em] text-[#FAF8F4]">
             ASSOCIATED BRANDS
           </span>
         </div>
 
         <h2
           id="associated-brands-heading"
-          className="font-display text-[clamp(32px,3.6vw,48px)] font-normal leading-[1.15] tracking-[-0.02em] text-[#0F2744] mb-3"
+          className="font-display text-[clamp(32px,3.6vw,48px)] font-normal leading-[1.15] tracking-[-0.02em] text-white mb-3"
         >
           Trusted Material Partners
         </h2>
 
-        <p className="font-sans mx-auto max-w-[540px] text-[16px] leading-[1.6] text-[#5A6472] m-0">
+        <p className="font-sans mx-auto max-w-[540px] text-[16px] leading-[1.6] text-[#FAF8F4]/80 m-0">
           The material brands that go into building Saanvi homes.
         </p>
       </div>
@@ -96,11 +96,11 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
         aria-label="Associated Brands Carousel"
       >
         <div className="partner-marquee-track flex w-max select-none" role="list">
-          <div className="partner-marquee-group flex shrink-0 items-center gap-5 pr-5">
+          <div className="partner-marquee-group flex shrink-0 items-center gap-6 pr-6 sm:gap-8 sm:pr-8">
             {ASSOCIATED_BRANDS.map((brand) => renderCard(brand, false))}
           </div>
           <div
-            className="partner-marquee-group partner-marquee-clone flex shrink-0 items-center gap-5 pr-5"
+            className="partner-marquee-group partner-marquee-clone flex shrink-0 items-center gap-6 pr-6 sm:gap-8 sm:pr-8"
             aria-hidden="true"
           >
             {ASSOCIATED_BRANDS.map((brand) => renderCard(brand, true))}
@@ -109,7 +109,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
       </div>
 
       {/* Bottom Category Summary */}
-      <p className="mt-8 px-6 text-center font-sans text-[13px] font-medium uppercase tracking-[0.14em] text-[#5A6472] mb-0">
+      <p className="mt-8 px-6 text-center font-sans text-[13px] font-medium uppercase tracking-[0.14em] text-[#E7C98A]/90 mb-0">
         Cement · TMT Steel · Tiles &amp; Bathware
       </p>
     </section>

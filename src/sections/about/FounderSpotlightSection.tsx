@@ -65,11 +65,8 @@ export function FounderSpotlightSection() {
                 <p className="abt-founder__expertise-label">Leadership &amp; Craftsmanship</p>
               </div>
               <ul className="abt-founder__expertise-grid">
-                {LEADERSHIP_PILLARS.map((item, idx) => (
+                {LEADERSHIP_PILLARS.map((item) => (
                   <li key={item} className="abt-founder__expertise-item">
-                    <span className="abt-founder__expertise-num" aria-hidden="true">
-                      {String(idx + 1).padStart(2, '0')}
-                    </span>
                     <span className="abt-founder__expertise-text">{item}</span>
                   </li>
                 ))}

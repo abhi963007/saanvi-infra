@@ -1,9 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import { ArrowRight, Calendar, Phone, Plus } from 'lucide-react';
+import { Plus } from 'lucide-react';
 import './faq-redesign.css';
 
 interface FaqSectionProps {
@@ -43,7 +41,7 @@ const FAQ_ITEMS: FaqItem[] = [
 ];
 
 export function FaqSection({ variant: _variant = 'home', ptZero = false }: FaqSectionProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [seen, setSeen] = useState<boolean[]>(() => FAQ_ITEMS.map(() => false));
   const listRef = useRef<HTMLDivElement>(null);
 
@@ -95,57 +93,24 @@ export function FaqSection({ variant: _variant = 'home', ptZero = false }: FaqSe
         FAQ
       </span>
 
-      <div className="page-wide fqx-inner">
-        {/* ── left: sticky heading + advisor card ── */}
-        <div className="fqx-side">
-          <div className="fqx-eyebrow">
-            <span className="fqx-eyebrow-line" aria-hidden="true" />
-            <span>FAQs</span>
-          </div>
-
-          <h2 id="faq-sec-heading" className="fqx-heading">
-            Questions Before You <em>Make Your Move?</em>
-          </h2>
-
-          <p className="fqx-lead">
-            Clear answers on Kokapet &amp; Narsingi connectivity, TG-RERA approvals, construction
-            specs, and Saanvi Altius bookings.
-          </p>
-
-          <aside className="fqx-card">
-            <Image
-              src="/images/faq-advisor.webp"
-              alt="Property advisor presenting residential floor plans to a couple in a sunlit modern Kokapet consultation lounge"
-              fill
-              sizes="(max-width: 1023px) 100vw, 480px"
-              className="fqx-card-img"
-            />
-            <div className="fqx-card-shade" aria-hidden="true" />
-            <div className="fqx-card-body">
-              <h3>Speak with Our Kokapet Desk</h3>
-              <p>
-                Floor plans, RERA documentation, or a guided site tour — our advisors are one call
-                away.
-              </p>
-              <div className="fqx-card-actions">
-                <Link href="/contact-us" className="fqx-btn">
-                  <span>Ask your Question</span>
-                  <ArrowRight size={15} strokeWidth={1.8} aria-hidden="true" />
-                </Link>
-                <a href="tel:+919908480222" className="fqx-btn fqx-btn--ghost">
-                  <Phone size={14} strokeWidth={1.8} aria-hidden="true" />
-                  <span>+91 99084 80222</span>
-                </a>
-              </div>
-              <Link href="/contact-us#site-visit" className="fqx-visit">
-                <Calendar size={14} strokeWidth={1.8} aria-hidden="true" />
-                <span>Schedule a Site Visit</span>
-              </Link>
-            </div>
-          </aside>
+      <div className="page-wide fqx-header">
+        <div className="fqx-eyebrow">
+          <span className="fqx-eyebrow-line" aria-hidden="true" />
+          <span>FAQs</span>
         </div>
 
-        {/* ── right: editorial accordion ── */}
+        <h2 id="faq-sec-heading" className="fqx-heading">
+          Questions Before You <em>Make Your Move?</em>
+        </h2>
+
+        <p className="fqx-lead">
+          Clear answers on Kokapet &amp; Narsingi connectivity, TG-RERA approvals, construction
+          specs, and Saanvi Altius bookings.
+        </p>
+      </div>
+
+      <div className="page-wide fqx-inner">
+        {/* ── centered editorial accordion ── */}
         <div ref={listRef} className="fqx-list">
           {FAQ_ITEMS.map((item, idx) => {
             const isOpen = openIndex === idx;

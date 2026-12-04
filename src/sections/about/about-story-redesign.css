@@ -1,6 +1,6 @@
 /* About: story, vision & mission, key numbers */
 .abt-story {
-  padding: clamp(64px, 9vw, 120px) 0 clamp(48px, 6vw, 80px);
+  padding: clamp(48px, 6vw, 84px) 0 clamp(48px, 6vw, 72px);
   background: #faf8f4;
 }
 
@@ -79,9 +79,9 @@
 
 .abt-story__body {
   margin: 0;
-  max-width: 54ch;
+  max-width: 62ch;
   font-family: "Lato", "Inter Tight", sans-serif;
-  font-size: 17px;
+  font-size: 16.5px;
   line-height: 1.75;
   color: #4a4a48;
 }
