@@ -155,6 +155,22 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                 </div>
               </div>
               <div className="footer-col-group">
+                <p className="footer-title footer-col-label">Get in touch</p>
+                <div className="footer-col-items footer-col-items--contact">
+                  <a href={SAANVI_CONTACT.phonePrimaryHref} className="footer-link">
+                    {SAANVI_CONTACT.phonePrimary}
+                  </a>
+                  <a href={`mailto:${SAANVI_CONTACT.salesEmail}`} className="footer-link">
+                    {SAANVI_CONTACT.salesEmail}
+                  </a>
+                  <p className="footer-contact-note">
+                    Beside Allu Studios, Kokapet
+                    <br />
+                    {SAANVI_CONTACT.hours}
+                  </p>
+                </div>
+              </div>
+              <div className="footer-col-group">
                 <p className="footer-title footer-col-label">Follow us</p>
                 <div className="footer-col-items footer-col-items--social">
                   <a
