@@ -1347,3 +1347,46 @@
     padding: 6px 12px;
   }
 }
+
+/* Hero final screen — RERA + details sit between the tagline and the wordmark */
+.hero-end-wrap .hero-luxury-rera {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-size: clamp(11px, 0.9vw, 13px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.hero-end-wrap .hero-luxury-desc {
+  display: block;
+  margin: 0 0 clamp(2px, 0.8vh, 8px);
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero-end-wrap .hero-luxury-overlay {
+  bottom: clamp(124px, 17vh, 176px);
+}
+
+@media screen and (max-width: 767px) {
+  .hero-end-wrap .hero-luxury-rera {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-end-wrap .hero-luxury-desc {
+    font-size: 13px;
+    max-width: 32ch;
+  }
+
+  .hero-end-wrap .hero-luxury-overlay {
+    bottom: 118px;
+  }
+}

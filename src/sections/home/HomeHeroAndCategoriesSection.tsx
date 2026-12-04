@@ -110,6 +110,13 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
               <span className="hero-luxury-rule" aria-hidden="true" />
               Flagship Launch · Kokapet
             </span>
+            <span className="hero-luxury-rera">
+              <span className="hero-end-dot" aria-hidden="true" />
+              TG-RERA P02400010511
+            </span>
+            <span className="hero-luxury-desc">
+              Gated 3 BHK Luxury Residences · 2,440 – 2,800 Sft
+            </span>
             <span className="hero-luxury-headline">
               <span>Saanvi</span>
               <span className="hero-luxury-headline-accent">Altius</span>
@@ -117,18 +124,11 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
           </Link>
           <div className="hero-end-card">
             <div className="hero-end-info">
-              <div className="hero-end-eyebrow">
-                <span className="hero-end-dot" aria-hidden="true" />
-                <span>TG-RERA P02400010511</span>
-              </div>
               <h1 className="hero-end-title">
                 <Link href="/property/saanvi-altius" className="hero-end-title-link">
                   Saanvi Altius
                 </Link>
               </h1>
-              <p className="hero-end-desc">
-                Gated 3 BHK Luxury Residences · 2,440 – 2,800 Sft
-              </p>
             </div>
             <div className="hero-end-actions">
               <Link href="/property/saanvi-altius" className="hero-end-btn">
