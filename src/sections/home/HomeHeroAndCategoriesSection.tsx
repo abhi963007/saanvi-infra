@@ -114,14 +114,6 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
               <span>Saanvi</span>
               <span className="hero-luxury-headline-accent">Altius</span>
             </span>
-            <span className="hero-luxury-subtitle">
-              Signature 3 BHK gated residences, crafted for timeless urban living.
-            </span>
-            <span className="hero-luxury-stats">
-              <span><strong>3 BHK</strong>Residences</span>
-              <span><strong>2,440 – 2,800</strong>Sq. Ft.</span>
-              <span><strong>80</strong>Homes</span>
-            </span>
           </Link>
           <div className="hero-end-card">
             <div className="hero-end-info">

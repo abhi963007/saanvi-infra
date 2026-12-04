@@ -1100,3 +1100,84 @@
     display: none;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   HERO FINAL SCREEN — giant centred wordmark (reference layout)
+   Small tagline above, huge upright "SAANVI ALTIUS" across the bottom.
+   ═══════════════════════════════════════════════════════════ */
+.hero-end-wrap::before {
+  background:
+    linear-gradient(0deg, rgba(6, 16, 30, 0.78) 0%, rgba(6, 16, 30, 0.42) 38%, rgba(6, 16, 30, 0) 66%),
+    linear-gradient(180deg, rgba(6, 16, 30, 0.28) 0%, rgba(6, 16, 30, 0) 24%);
+}
+
+.hero-end-wrap .hero-luxury-overlay {
+  top: auto;
+  bottom: clamp(150px, 20vh, 210px);
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 0 clamp(16px, 3vw, 56px);
+  align-items: center;
+  text-align: center;
+  transform: none;
+}
+
+.hero-end-wrap .hero-luxury-eyebrow {
+  margin-bottom: clamp(6px, 1.2vh, 14px);
+  font-size: clamp(12px, 1.15vw, 18px);
+  letter-spacing: 0.3em;
+  color: #fff;
+}
+
+.hero-end-wrap .hero-luxury-rule {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.hero-end-wrap .hero-luxury-headline {
+  flex-direction: row;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.26em;
+  width: 100%;
+  font-size: clamp(60px, 9.4vw, 190px);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 6px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-end-wrap .hero-luxury-headline-accent {
+  padding-left: 0;
+  font-style: normal;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+@media screen and (max-width: 767px) {
+  .hero-end-wrap .hero-luxury-overlay {
+    top: auto;
+    bottom: 244px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .hero-end-wrap .hero-luxury-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.24em;
+  }
+
+  .hero-end-wrap .hero-luxury-headline {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    font-size: clamp(54px, 19vw, 100px);
+    line-height: 0.92;
+  }
+}
