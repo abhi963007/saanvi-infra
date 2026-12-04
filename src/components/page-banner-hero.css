@@ -269,3 +269,8 @@
     opacity: 1 !important;
   }
 }
+
+/* Titles with a descender (e.g. the J in "PROJECTS"): give it room so it is not clipped, lifting the title slightly */
+.page-hero__title-mask--descender {
+  padding-bottom: 0.3em;
+}

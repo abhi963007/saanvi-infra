@@ -83,7 +83,7 @@ export function PageBannerSection({
                 {resolvedSubtitle}
               </p>
             )}
-            <div className="page-hero__title-mask">
+            <div className={`page-hero__title-mask${/[JQ]/i.test(title) ? ' page-hero__title-mask--descender' : ''}`}>
               <h1
                 className={`page-hero__title${titleModifierClass}`}
                 style={
