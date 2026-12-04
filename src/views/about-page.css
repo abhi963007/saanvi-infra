@@ -13,7 +13,6 @@
 .about-page-wrapper .container,
 .about-page-wrapper .w-container,
 .about-page-wrapper .w-layout-blockcontainer,
-.about-page-wrapper .abt-story__inner,
 .about-page-wrapper .abt-process__inner {
   max-width: 1540px !important;
   width: 95% !important;
@@ -39,13 +38,6 @@
   width: 100% !important;
 }
 
-/* 2. About Saanvi Story Section */
-.about-page-wrapper .abt-story {
-  padding-top: 32px !important;
-  padding-bottom: 32px !important;
-  background-color: #faf8f4 !important;
-  width: 100% !important;
-}
 
 /* 3. Partner Logos Strip */
 .about-page-wrapper .partner-logos-section {
@@ -70,10 +62,6 @@
     padding-top: 36px !important;
     padding-bottom: 28px !important;
   }
-  .about-page-wrapper .abt-story {
-    padding-top: 28px !important;
-    padding-bottom: 28px !important;
-  }
   .about-page-wrapper .partner-logos-section {
     padding-top: 16px !important;
     padding-bottom: 16px !important;
@@ -88,18 +76,13 @@
   .about-page-wrapper .container,
   .about-page-wrapper .w-container,
   .about-page-wrapper .w-layout-blockcontainer,
-  .about-page-wrapper .abt-story__inner,
-  .about-page-wrapper .abt-process__inner {
+    .about-page-wrapper .abt-process__inner {
     width: 100% !important;
     padding-left: 16px !important;
     padding-right: 16px !important;
   }
   .about-page-wrapper .advisors-section {
     padding-top: 28px !important;
-    padding-bottom: 20px !important;
-  }
-  .about-page-wrapper .abt-story {
-    padding-top: 20px !important;
     padding-bottom: 20px !important;
   }
   .about-page-wrapper .partner-logos-section {

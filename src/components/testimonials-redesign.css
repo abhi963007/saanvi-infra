@@ -285,3 +285,42 @@
     padding: 22px;
   }
 }
+
+/* ── Readability & responsive refresh ── */
+.abt-testimonials__title {
+  font-family: "Cormorant SC", "Cormorant Garamond", Georgia, serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  color: #0f2744 !important;
+}
+.abt-testimonials__lead {
+  max-width: 62ch;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Lato", "Inter Tight", sans-serif;
+  color: #4a4a48;
+}
+.abt-testimonials__grid {
+  align-items: stretch;
+}
+.abt-testimonials__card {
+  height: 100%;
+}
+.abt-testimonials__quote {
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #2f2f2d;
+}
+@media screen and (max-width: 639px) {
+  .abt-testimonials__title {
+    font-size: 38px !important;
+    line-height: 1.05 !important;
+  }
+  .abt-testimonials__lead {
+    font-size: 16px;
+  }
+  .abt-testimonials__quote {
+    font-size: 15.5px;
+  }
+}

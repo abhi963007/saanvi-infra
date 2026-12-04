@@ -393,3 +393,103 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Readability & responsive refresh (overrides above) ── */
+.abt-founder__inner {
+  width: min(1240px, 100% - 48px);
+  margin: 0 auto;
+}
+.abt-founder__card {
+  gap: clamp(32px, 4vw, 64px);
+  padding: clamp(28px, 4vw, 56px);
+  border-radius: 24px;
+}
+.abt-founder__name {
+  font-family: "Cormorant SC", "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(36px, 3.6vw, 52px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  color: #0f2744 !important;
+}
+.abt-founder__subtitle {
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #b88848;
+}
+.abt-founder__paragraphs p {
+  max-width: 66ch;
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #4a4a48;
+}
+.abt-founder__expertise-text {
+  font-family: "Lato", "Inter Tight", sans-serif;
+}
+.abt-founder__btn-primary,
+.abt-founder__btn-secondary {
+  font-family: "Lato", "Inter Tight", sans-serif;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 991px) {
+  .abt-founder__photo-frame {
+    width: min(100%, 520px);
+    margin: 0 auto;
+    aspect-ratio: 16 / 11;
+  }
+  .abt-founder__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .abt-founder__inner {
+    width: calc(100% - 32px);
+  }
+  .abt-founder__card {
+    padding: 22px 18px 26px;
+    border-radius: 20px;
+  }
+  .abt-founder__photo-frame {
+    aspect-ratio: 4 / 3;
+  }
+  .abt-founder__name {
+    font-size: 34px !important;
+  }
+  .abt-founder__paragraphs p {
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .abt-founder__expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .abt-founder__expertise-item {
+    align-items: flex-start;
+    padding: 10px !important;
+  }
+  .abt-founder__expertise-text {
+    font-size: 13px !important;
+    line-height: 1.35;
+  }
+}
+
+.abt-founder {
+  padding-top: clamp(24px, 4vw, 56px) !important;
+}
+.abt-founder__inner {
+  padding: 0 !important;
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .abt-founder__photo-col {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 28px;
+  }
+}
