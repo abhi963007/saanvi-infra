@@ -42,7 +42,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
       aria-label={isClone ? undefined : brand.name}
       title={brand.name}
       style={{ backgroundColor: brand.cardBg }}
-      className={`group relative flex h-[88px] w-[150px] sm:h-[100px] sm:w-[180px] lg:h-[128px] lg:w-[240px] shrink-0 items-center justify-center overflow-hidden rounded-2xl border transition-all duration-200 ease-out hover:-translate-y-1 hover:border-[#B88848] hover:shadow-[0_12px_28px_rgba(15,39,68,0.12)] focus-visible:-translate-y-1 focus-visible:border-[#B88848] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B88848] focus-visible:shadow-[0_12px_28px_rgba(15,39,68,0.12)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
+      className={`group relative flex h-[88px] w-[150px] sm:h-[100px] sm:w-[180px] lg:h-[128px] lg:w-[240px] shrink-0 items-center justify-center isolate overflow-hidden rounded-[22px] border transition-all lg:rounded-[30px] duration-200 ease-out hover:-translate-y-1 hover:border-[#B88848] hover:shadow-[0_12px_28px_rgba(15,39,68,0.12)] focus-visible:-translate-y-1 focus-visible:border-[#B88848] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B88848] focus-visible:shadow-[0_12px_28px_rgba(15,39,68,0.12)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
         brand.isSolidBg
           ? 'border-black/10 shadow-[0_4px_16px_rgba(15,39,68,0.06)]'
           : 'border-[#E7E1D6] shadow-[0_4px_16px_rgba(15,39,68,0.04)]'
