@@ -106,40 +106,22 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
             className="hero-luxury-overlay hero-luxury-overlay--link"
             aria-label="Explore Saanvi Altius in Kokapet"
           >
-            <div className="hero-luxury-eyebrow">
-              <span className="hero-luxury-rule hero-luxury-rule--left" aria-hidden="true" />
-              <span>FLAGSHIP LAUNCH · KOKAPET</span>
-              <span className="hero-luxury-rule hero-luxury-rule--right" aria-hidden="true" />
-            </div>
-            <p className="hero-luxury-headline">Saanvi Altius</p>
-            <div className="hero-luxury-divider" aria-hidden="true">
-              <span className="hero-luxury-div-line hero-luxury-div-line--left" />
-              <svg className="hero-luxury-diamond" width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <rect
-                  x="2.9"
-                  y="2.9"
-                  width="8.2"
-                  height="8.2"
-                  transform="rotate(45 7 7)"
-                  stroke="#b88848"
-                  strokeWidth="1.2"
-                />
-                <rect
-                  x="5.1"
-                  y="5.1"
-                  width="3.8"
-                  height="3.8"
-                  transform="rotate(45 7 7)"
-                  fill="#b88848"
-                />
-              </svg>
-              <span className="hero-luxury-div-line hero-luxury-div-line--right" />
-            </div>
-            <p className="hero-luxury-subtitle">
-              Signature 3 BHK gated residences in Kokapet,
-              <br />
-              crafted for timeless urban living.
-            </p>
+            <span className="hero-luxury-eyebrow">
+              <span className="hero-luxury-rule" aria-hidden="true" />
+              Flagship Launch · Kokapet
+            </span>
+            <span className="hero-luxury-headline">
+              <span>Saanvi</span>
+              <span className="hero-luxury-headline-accent">Altius</span>
+            </span>
+            <span className="hero-luxury-subtitle">
+              Signature 3 BHK gated residences, crafted for timeless urban living.
+            </span>
+            <span className="hero-luxury-stats">
+              <span><strong>3 BHK</strong>Residences</span>
+              <span><strong>2,440 – 2,800</strong>Sq. Ft.</span>
+              <span><strong>80</strong>Homes</span>
+            </span>
           </Link>
           <div className="hero-end-card">
             <div className="hero-end-info">
