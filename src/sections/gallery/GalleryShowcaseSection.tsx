@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, ChevronDown, Maximize2 } from 'lucide-react';
+import { ArrowRight, Clock, ChevronDown, Maximize2, Phone, ShieldCheck, Users } from 'lucide-react';
+import { SAANVI_CONTACT } from '../../types/site';
 import './gallery-page.css';
 
 type GalleryCategory = 'All' | 'Elevations & Views' | 'Amenities & Landscapes' | 'Completed Landmarks';
@@ -271,7 +272,9 @@ export function GalleryShowcaseSection() {
             </p>
           </div>
 
+          <div className="gal-toolbar">
           <div className="gal-filters" role="tablist" aria-label="Filter gallery by category">
+            <span className="gal-filters__label" aria-hidden="true">Category</span>
             {CATEGORIES.map((category) => {
               const active = activeCategory === category;
               return (
@@ -294,6 +297,7 @@ export function GalleryShowcaseSection() {
           </div>
 
           <div className="gal-filters gal-filters--projects" role="tablist" aria-label="Filter gallery by project">
+            <span className="gal-filters__label" aria-hidden="true">Project</span>
             {PROJECTS.map((project) => {
               const active = activeProject === project;
               return (
@@ -313,6 +317,7 @@ export function GalleryShowcaseSection() {
                 </button>
               );
             })}
+          </div>
           </div>
 
           <div className="gal-mobile-filters" ref={mobileFiltersRef}>
@@ -469,10 +474,30 @@ export function GalleryShowcaseSection() {
               Walk through Saanvi Altius, Avigna, Altrix, Anvaya, and Antalya across Kokapet, Narsingi, and Manchirevula with our engineering team.
             </p>
           </div>
-          <Link href="/contact-us" className="gal-cta__btn">
-            <span>Book a Site Visit</span>
-            <ArrowRight size={16} strokeWidth={1.6} aria-hidden="true" />
-          </Link>
+          <ul className="gal-cta__points">
+            <li>
+              <Users size={18} strokeWidth={1.6} aria-hidden="true" />
+              <span>Walkthrough with our engineering team</span>
+            </li>
+            <li>
+              <ShieldCheck size={18} strokeWidth={1.6} aria-hidden="true" />
+              <span>HMDA &amp; TG-RERA approved projects</span>
+            </li>
+            <li>
+              <Clock size={18} strokeWidth={1.6} aria-hidden="true" />
+              <span>{SAANVI_CONTACT.hours}</span>
+            </li>
+          </ul>
+          <div className="gal-cta__actions">
+            <Link href="/contact-us" className="gal-cta__btn">
+              <span>Book a Site Visit</span>
+              <ArrowRight size={16} strokeWidth={1.6} aria-hidden="true" />
+            </Link>
+            <a href={SAANVI_CONTACT.phonePrimaryHref} className="gal-cta__call">
+              <Phone size={14} strokeWidth={1.8} aria-hidden="true" />
+              <span>or call {SAANVI_CONTACT.phonePrimary}</span>
+            </a>
+          </div>
         </div>
       </div>
 
