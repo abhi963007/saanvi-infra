@@ -3,6 +3,7 @@ import Script from 'next/script';
 import type { ReactNode } from 'react';
 import { WebflowScripts } from '@/components/WebflowScripts';
 import './globals.css';
+import './page-width.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://saanviproperties.com'),

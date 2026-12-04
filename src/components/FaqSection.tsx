@@ -65,7 +65,7 @@ export function FaqSection({ variant: _variant = 'home', ptZero = false }: FaqSe
         ptZero ? 'pt-0 pb-[72px] lg:pb-[120px]' : 'py-[72px] lg:py-[120px]'
       }`}
     >
-      <div className="mx-auto max-w-[1200px] px-6 lg:px-12">
+      <div className="page-wide mx-auto max-w-[1200px] px-6 lg:px-12">
         {/* Centered Header: 16px -> 16px -> 56px */}
         <header className="flex flex-col items-center text-center mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#E7E1D6] bg-white px-4 py-1.5 shadow-[0_2px_10px_rgba(15,39,68,0.04)] mb-4">

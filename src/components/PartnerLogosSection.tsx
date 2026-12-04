@@ -70,7 +70,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
       }`}
     >
       {/* Centered Section Header */}
-      <div className="mx-auto max-w-[1200px] px-6 text-center mb-12">
+      <div className="page-wide mx-auto max-w-[1200px] px-6 text-center mb-12">
         <div className="inline-flex items-center gap-2 rounded-full border border-[#E7E1D6] bg-white px-4 py-1.5 shadow-[0_2px_10px_rgba(15,39,68,0.04)] mb-4">
           <Award size={14} strokeWidth={1.8} className="text-[#B88848]" aria-hidden="true" />
           <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.16em] text-[#183860]">

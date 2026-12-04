@@ -144,7 +144,7 @@ export function HomeTrackRecordSection() {
         className="hidden md:block pointer-events-none select-none absolute bottom-6 left-0 z-0 max-w-[440px] opacity-[0.06]"
       />
 
-      <div className="relative z-10 mx-auto max-w-[1280px] px-6 lg:px-12">
+      <div className="page-wide relative z-10 mx-auto max-w-[1280px] px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:items-center gap-10 lg:gap-16">
           {/* Left Column: Tight Editorial Header, Supporting Line, CTA & Trust Row */}
           <div className="lg:col-span-5 flex flex-col items-start">
