@@ -1052,8 +1052,8 @@
 
 .home-proj-logos-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
   margin-top: 32px;
   padding-top: 24px;
   border-top: 1px solid rgba(24, 56, 96, 0.1);
@@ -1065,8 +1065,8 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 16px 16px 14px;
-  border-radius: 14px;
+  padding: 14px 12px 12px;
+  border-radius: 22px;
   background: #ffffff;
   border: 1px solid rgba(24, 56, 96, 0.08);
   text-decoration: none !important;
@@ -1084,13 +1084,21 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  height: 72px;
-  margin-bottom: 6px;
+  height: 46px;
+  margin-bottom: 8px;
+}
+
+.home-proj-logo-name {
+  font-family: var(--_font-family---primary-font, Rubik, sans-serif);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #183860;
 }
 
 .home-proj-logo-img {
   display: block;
-  max-width: 100%;
+  max-width: 78%;
   max-height: 100%;
   width: auto;
   height: auto;
@@ -1099,7 +1107,7 @@
 
 .home-proj-logo-title {
   font-family: var(--_font-family---primary-font, Rubik, sans-serif);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   color: #183860;
   line-height: 1.25;
