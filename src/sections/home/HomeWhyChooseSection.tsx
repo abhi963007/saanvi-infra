@@ -113,7 +113,9 @@ export function HomeWhyChooseSection() {
                   <div className="home-why-content">
                     <p className="home-why-eyebrow">
                       <span className="home-why-num">{pillar.num}</span>
-                      <span className="home-why-eyebrow-label">Why Choose Us</span>
+                      {index === 0 && (
+                        <span className="home-why-eyebrow-label">Why Choose Us</span>
+                      )}
                     </p>
                     <span className="home-why-label" aria-hidden="true">
                       {pillar.title}

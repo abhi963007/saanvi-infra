@@ -334,3 +334,30 @@
     transition-delay: 0s !important;
   }
 }
+
+/* "Why Choose Us" appears only on the first panel — larger, in the site heading font */
+.home-why-eyebrow {
+  gap: 16px;
+}
+.home-why-num {
+  font-size: 28px;
+}
+.home-why-eyebrow-label {
+  font-family: "Cormorant SC", Georgia, serif;
+  font-size: clamp(24px, 2.2vw, 34px);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-shadow: 0 3px 18px rgba(8, 20, 38, 0.45);
+}
+@media screen and (max-width: 767px) {
+  .home-why-num {
+    font-size: 24px;
+  }
+  .home-why-eyebrow-label {
+    font-size: 22px;
+  }
+}
+.home-why-eyebrow {
+  min-height: 34px;
+}
