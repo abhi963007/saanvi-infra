@@ -359,7 +359,7 @@ export function PropertiesListingSection() {
     : 0;
 
   return (
-    <section className="section home-properties-section">
+    <section className="section home-properties-section projects-listing">
       <div className="w-layout-blockcontainer container w-container">
         {selectedProperty && (
           <div className="prop-detail">

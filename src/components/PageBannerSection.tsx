@@ -11,7 +11,7 @@ interface PageBannerSectionProps {
 const DEFAULT_SUBTITLES: Record<string, string> = {
   'About Us': 'Trust, It’s What We Build — 13+ Years Across West Hyderabad',
   Properties: 'Explore TG-RERA & HMDA registered luxury residences across Kokapet, Narsingi & Manchirevula.',
-  'Projects by Saanvi Infra Properties':
+  'Projects':
     'Explore ongoing, upcoming, and 15+ completed residential communities across Kokapet, Narsingi & Manchirevula.',
   Gallery: 'Explore architectural elevations, amenity decks, and completed landmarks across Kokapet & Narsingi.',
   Insights: 'Market perspectives, TG-RERA checklists, and architectural notes across Kokapet & Narsingi.',
@@ -24,7 +24,7 @@ const DEFAULT_SUBTITLES: Record<string, string> = {
 const PAGE_HERO_IMAGES: Record<string, string> = {
   'About Us': '/images/heroes/about-hero.webp',
   Properties: '/images/heroes/projects-hero.webp',
-  'Projects by Saanvi Infra Properties': '/images/heroes/projects-hero.webp',
+  'Projects': '/images/heroes/projects-hero.webp',
   Gallery: '/images/heroes/gallery-hero.webp',
   Insights: '/images/heroes/blogs-hero.webp',
   Blogs: '/images/heroes/blogs-hero.webp',

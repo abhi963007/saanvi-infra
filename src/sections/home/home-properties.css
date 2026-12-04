@@ -1093,3 +1093,30 @@
   color: #b88848;
   margin-top: 3px;
 }
+
+/* ═══ Projects page only: taller card images, same overall card size ═══ */
+@media screen and (min-width: 992px) {
+  .projects-listing .property-grid .prop-card-slider {
+    height: 212px !important;
+  }
+  .projects-listing .property-grid .property-name-link {
+    margin-bottom: 5px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer {
+    margin-top: 2px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-content {
+    gap: 5px !important;
+    padding: 9px 6px 6px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-head {
+    gap: 2px;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .property-card-footer {
+    padding-top: 6px !important;
+  }
+  .projects-listing .property-box:not(.property-box--text-only) .primary-button.card {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+}

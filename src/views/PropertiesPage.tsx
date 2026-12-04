@@ -42,7 +42,7 @@ export function PropertiesPage() {
     ? selectedProperty.name
     : categoryMeta
       ? categoryMeta.title
-      : 'Projects by Saanvi Infra Properties';
+      : 'Projects';
 
   const bannerEyebrow = selectedProperty
     ? `${selectedProperty.location} · ${selectedProperty.rooms}`
