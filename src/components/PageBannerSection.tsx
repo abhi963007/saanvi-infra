@@ -88,8 +88,9 @@ export function PageBannerSection({
             muted
             loop
             playsInline
-            preload="auto"
+            preload="metadata"
             aria-hidden="true"
+            disablePictureInPicture
             tabIndex={-1}
           />
         )}
