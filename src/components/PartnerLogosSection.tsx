@@ -65,7 +65,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
     <section
       id="material-partners"
       aria-labelledby="associated-brands-heading"
-      className={`relative w-full overflow-x-clip rounded-[32px] bg-[#0F2744] text-white lg:rounded-[56px] ${
+      className={`relative w-full overflow-x-clip rounded-[20px] bg-[#0F2744] text-white lg:rounded-[28px] ${
         pZero ? 'py-0' : 'py-12 lg:py-16'
       }`}
     >
