@@ -115,6 +115,9 @@ export function HomeWhyChooseSection() {
                       <span className="home-why-num">{pillar.num}</span>
                       <span className="home-why-eyebrow-label">Why Choose Us</span>
                     </p>
+                    <span className="home-why-label" aria-hidden="true">
+                      {pillar.title}
+                    </span>
                     <div className="home-why-bottom">
                       <h3 className="home-why-title">{pillar.title}</h3>
                       <div className="home-why-details">
