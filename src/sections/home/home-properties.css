@@ -1107,7 +1107,8 @@
 
 .home-proj-logo-title {
   font-family: var(--_font-family---primary-font, Rubik, sans-serif);
-  font-size: 22px;
+  font-size: clamp(19px, 1.9vw, 26px);
+  white-space: nowrap;
   letter-spacing: 0.02em;
   font-weight: 500;
   color: #183860;
