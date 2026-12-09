@@ -157,6 +157,13 @@ export function PropertyCard({
                   {property.slides.map((slide, idx) => (
                     <div key={slide.src + idx} className="prop-card-slider__slide">
                       <img
+                        aria-hidden="true"
+                        alt=""
+                        loading="lazy"
+                        src={slide.src}
+                        className="property-gallery-bg"
+                      />
+                      <img
                         loading="lazy"
                         src={slide.src}
                         alt={`${property.name} — view ${idx + 1}`}

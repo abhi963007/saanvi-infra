@@ -1123,7 +1123,7 @@
 /* ═══ Projects page only: taller card images, same overall card size ═══ */
 @media screen and (min-width: 992px) {
   .projects-listing .property-grid .prop-card-slider {
-    height: 212px !important;
+    height: 240px !important;
   }
   .projects-listing .property-grid .property-name-link {
     margin-bottom: 5px !important;
@@ -1271,5 +1271,43 @@
     white-space: normal !important;
     font-size: 12.5px !important;
     line-height: 1.35 !important;
+  }
+}
+
+
+/* ═══ Project card pictures: show the whole building (no cropping) ═══
+   Desktop cards keep the photo in its own frame above the text, so the photo is fitted
+   inside the frame and any spare space is filled with a soft blur of the same photo.
+   (Tablet/mobile cards place the text over a full-bleed photo, so they keep the fill.) */
+.home-properties-section .prop-card-slider__slide .property-gallery-bg {
+  display: none;
+}
+
+@media screen and (min-width: 992px) {
+  .home-properties-section .prop-card-slider__slide {
+    position: relative;
+    overflow: hidden;
+    background: #e9e4da;
+  }
+
+  .home-properties-section .prop-card-slider__slide .property-gallery-bg {
+    display: block;
+    position: absolute;
+    top: -14px;
+    left: -14px;
+    width: calc(100% + 28px) !important;
+    height: calc(100% + 28px) !important;
+    min-height: 0 !important;
+    object-fit: cover !important;
+    filter: blur(14px) saturate(1.05);
+    opacity: 0.9;
+    pointer-events: none;
+    transform: none !important;
+  }
+
+  .home-properties-section .prop-card-slider__slide .property-gallery-image {
+    position: relative;
+    z-index: 1;
+    object-fit: contain !important;
   }
 }
