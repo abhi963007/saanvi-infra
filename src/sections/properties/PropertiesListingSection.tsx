@@ -2,8 +2,17 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
-import { useParams, usePathname, useRouter } from 'next/navigation';
-import { ArrowLeft, ArrowRight, Check, ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
+import { useParams, usePathname } from 'next/navigation';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Search,
+  X,
+} from 'lucide-react';
 import { CATEGORY_LINKS } from '../../types/site';
 import {
   PROPERTIES_DATA,
@@ -30,9 +39,12 @@ function normalizeCategorySlug(raw: string): string {
 export function PropertyCard({
   property,
   variant = 'properties',
+  onSelect,
 }: {
   property: PropertyItem;
   variant?: 'home' | 'properties';
+  /** When given, opening the card shows its details in place instead of navigating. */
+  onSelect?: (slug: string) => void;
 }) {
   const [slideIdx, setSlideIdx] = useState(0);
   const totalSlides = property.slides.length;
@@ -40,6 +52,13 @@ export function PropertyCard({
   const sizes =
     variant === 'home' ? '100vw' : '(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px';
   const detailPath = `/property/${property.slug}`;
+
+  const handleOpen = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!onSelect) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    onSelect(property.slug);
+  };
 
   const showPrevSlide = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
@@ -65,7 +84,7 @@ export function PropertyCard({
           <div className="property-text-card">
             <div className="property-text-card__header">
               <div className="property-badge property-badge--inline">{property.badge}</div>
-              <Link href={detailPath} className="property-name-link w-inline-block">
+              <Link href={detailPath} onClick={handleOpen} className="property-name-link w-inline-block">
                 {variant === 'home' ? (
                   <h3 className="property-name">{property.name}</h3>
                 ) : (
@@ -176,7 +195,7 @@ export function PropertyCard({
             </div>
             <div className="property-content">
               <div className="property-card-head">
-                <Link href={detailPath} className="property-name-link w-inline-block">
+                <Link href={detailPath} onClick={handleOpen} className="property-name-link w-inline-block">
                   {variant === 'home' ? (
                     <h3 className="property-name">{property.name}</h3>
                   ) : (
@@ -228,7 +247,7 @@ export function PropertyCard({
             </div>
           </>
         )}
-        <Link href={detailPath} className="primary-button card w-inline-block">
+        <Link href={detailPath} onClick={handleOpen} className="primary-button card w-inline-block">
           <div className="primary-button-flex property">
             <div className="primary-button-text-wrap">
               <div className="primary-button-text">View Details</div>
@@ -257,14 +276,22 @@ export function PropertyCard({
   );
 }
 
-export function PropertiesListingSection() {
+export function PropertiesListingSection({
+  onCategoryChange,
+}: {
+  onCategoryChange?: (category: string) => void;
+}) {
   const pathname = usePathname() || '/';
   const params = useParams<{ slug?: string }>();
   const slug = typeof params?.slug === 'string' ? params.slug : undefined;
-  const router = useRouter();
 
   const isDetailRoute = pathname.startsWith('/property/') && Boolean(slug);
-  const selectedProperty = isDetailRoute ? findPropertyBySlug(slug) : undefined;
+  const routeProperty = isDetailRoute ? findPropertyBySlug(slug) : undefined;
+  const [inlineSlug, setInlineSlug] = useState<string | null>(null);
+  const inlineProperty = !isDetailRoute && inlineSlug ? findPropertyBySlug(inlineSlug) : undefined;
+  const selectedProperty = routeProperty ?? inlineProperty;
+  const [query, setQuery] = useState('');
+  const detailRef = useRef<HTMLDivElement>(null);
 
   const initialCat =
     !isDetailRoute && (slug || pathname.startsWith('/category/'))
@@ -294,6 +321,8 @@ export function PropertiesListingSection() {
     setCarouselIdx(0);
     setActiveSlideIdx(0);
     setLightbox(null);
+    setInlineSlug(null);
+    setQuery('');
     if (isDetailRoute) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
@@ -338,20 +367,44 @@ export function PropertiesListingSection() {
     return () => document.removeEventListener('mousedown', handleOutside);
   }, [isMobileFilterOpen]);
 
+  // Filters and search work in place: the page, banner and scroll position stay put.
   const handleFilterClick = (categorySlug: string) => {
     setActiveCategory(categorySlug);
+    setQuery('');
     setIsMobileFilterOpen(false);
-    const newPath = categorySlug === 'all' ? '/properties' : `/category/${categorySlug}`;
-    router.push(newPath);
+    onCategoryChange?.(categorySlug);
   };
 
-  const isAll = activeCategory === 'all';
-  const visibleProperties = isAll
-    ? PROPERTIES_DATA
-    : PROPERTIES_DATA.filter((p) => p.categorySlug === activeCategory);
+  const handleSelect = (projectSlug: string) => {
+    setInlineSlug(projectSlug);
+    setActiveSlideIdx(0);
+    setLightbox(null);
+  };
 
-  const otherProperties = selectedProperty
-    ? PROPERTIES_DATA.filter((p) => p.slug !== selectedProperty.slug)
+  useEffect(() => {
+    if (!inlineSlug) return;
+    const el = detailRef.current;
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - 110;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  }, [inlineSlug]);
+
+  const isAll = activeCategory === 'all';
+  const searchTokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const isSearching = searchTokens.length > 0;
+  const visibleProperties = isSearching
+    ? PROPERTIES_DATA.filter((p) => {
+        const hay = [p.name, p.location, p.price, p.badge, p.categorySlug, p.slug.replace(/-/g, ' ')]
+          .join(' ')
+          .toLowerCase();
+        return searchTokens.every((tok) => hay.includes(tok));
+      })
+    : isAll
+      ? PROPERTIES_DATA
+      : PROPERTIES_DATA.filter((p) => p.categorySlug === activeCategory);
+
+  const otherProperties = routeProperty
+    ? PROPERTIES_DATA.filter((p) => p.slug !== routeProperty.slug)
     : [];
   const maxCarouselIdx = Math.max(0, otherProperties.length - cardsPerView);
   const safeCarouselIdx = Math.min(carouselIdx, maxCarouselIdx);
@@ -370,11 +423,21 @@ export function PropertiesListingSection() {
     <section className="section home-properties-section projects-listing">
       <div className="w-layout-blockcontainer container w-container">
         {selectedProperty && (
-          <div className="prop-detail">
+          <div className="prop-detail" ref={detailRef}>
             <div className="prop-detail__top">
-              <Link href="/properties" className="prop-detail__back">
-                ← All Projects
-              </Link>
+              {routeProperty ? (
+                <Link href="/properties" className="prop-detail__back">
+                  ← All Projects
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="prop-detail__back"
+                  onClick={() => setInlineSlug(null)}
+                >
+                  ← All Projects
+                </button>
+              )}
               <span className="prop-detail__status">{selectedProperty.handover}</span>
             </div>
 
@@ -515,7 +578,7 @@ export function PropertiesListingSection() {
           </div>
         )}
 
-        {selectedProperty ? (
+        {routeProperty ? (
           <div className="prop-carousel">
             <div className="prop-carousel__header">
               <div>
@@ -566,6 +629,7 @@ export function PropertiesListingSection() {
           </div>
         ) : (
           <>
+            <div className="prop-toolbar">
             <div className="prop-filters" role="navigation" aria-label="Filter projects by category">
               <Link
                 href="/properties"
@@ -671,8 +735,35 @@ export function PropertiesListingSection() {
                 );
               })()}
             </div>
+            <div className="prop-search">
+              <Search size={16} strokeWidth={1.8} aria-hidden="true" className="prop-search__icon" />
+              <input
+                type="text"
+                className="prop-search__input"
+                placeholder="Search projects"
+                aria-label="Search projects"
+                autoComplete="off"
+                enterKeyHint="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Escape') setQuery('');
+                }}
+              />
+              {query && (
+                <button
+                  type="button"
+                  className="prop-search__clear"
+                  aria-label="Clear search"
+                  onClick={() => setQuery('')}
+                >
+                  <X size={14} strokeWidth={2} aria-hidden="true" />
+                </button>
+              )}
+            </div>
+            </div>
             {visibleProperties.length > 0 ? (
-              isAll ? (
+              isAll || isSearching ? (
                 (() => {
                   const mediaProperties = visibleProperties.filter((p) => p.slides.length > 0);
                   const upcomingTextProperties = visibleProperties.filter((p) => p.slides.length === 0);
@@ -681,14 +772,24 @@ export function PropertiesListingSection() {
                       {mediaProperties.length > 0 && (
                         <div role="list" className="property-grid w-dyn-items">
                           {mediaProperties.map((property) => (
-                            <PropertyCard key={property.slug} property={property} variant="properties" />
+                            <PropertyCard
+                              key={property.slug}
+                              property={property}
+                              variant="properties"
+                              onSelect={handleSelect}
+                            />
                           ))}
                         </div>
                       )}
                       {upcomingTextProperties.length > 0 && (
                         <div role="list" className="property-grid property-grid--upcoming-row w-dyn-items">
                           {upcomingTextProperties.map((property) => (
-                            <PropertyCard key={property.slug} property={property} variant="properties" />
+                            <PropertyCard
+                              key={property.slug}
+                              property={property}
+                              variant="properties"
+                              onSelect={handleSelect}
+                            />
                           ))}
                         </div>
                       )}
@@ -699,11 +800,26 @@ export function PropertiesListingSection() {
                 <div className="w-dyn-list">
                   <div role="list" className="property-grid w-dyn-items">
                     {visibleProperties.map((property) => (
-                      <PropertyCard key={property.slug} property={property} variant="properties" />
+                      <PropertyCard
+                              key={property.slug}
+                              property={property}
+                              variant="properties"
+                              onSelect={handleSelect}
+                            />
                     ))}
                   </div>
                 </div>
               )
+            ) : isSearching ? (
+              <div className="prop-search-empty" role="status" aria-live="polite">
+                <p className="prop-search-empty__title">No projects found</p>
+                <p className="prop-search-empty__text">
+                  Try a project name or a location such as Kokapet, Narsingi or Manchirevula.
+                </p>
+                <button type="button" className="prop-search-empty__btn" onClick={() => setQuery('')}>
+                  Clear search
+                </button>
+              </div>
             ) : (
               (() => {
                 const comingSoon = {

@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { useParams, usePathname } from 'next/navigation';
 import { Footer } from '../components/Footer';
 import { Navbar } from '../components/Navbar';
@@ -35,8 +36,20 @@ export function PropertiesPage() {
   const selectedProperty =
     pathname.startsWith('/property/') && slug ? findPropertyBySlug(slug) : undefined;
 
-  const categoryMeta =
+  const routeCategoryMeta =
     pathname.startsWith('/category/') && slug ? CATEGORY_BANNER_META[slug] : undefined;
+
+  // The filter pills work in place (no route change), so the banner follows the chosen pill.
+  const [pickedCategory, setPickedCategory] = useState<string | null>(null);
+  useEffect(() => {
+    setPickedCategory(null);
+  }, [pathname]);
+  const categoryMeta =
+    pickedCategory === null
+      ? routeCategoryMeta
+      : pickedCategory === 'all'
+        ? undefined
+        : CATEGORY_BANNER_META[pickedCategory];
 
   const bannerTitle = selectedProperty
     ? selectedProperty.name
@@ -62,8 +75,8 @@ export function PropertiesPage() {
 
   const docTitle = selectedProperty
     ? `${selectedProperty.name} - Saanvi Infra Properties`
-    : categoryMeta
-      ? `${categoryMeta.title} - Saanvi Infra Properties`
+    : routeCategoryMeta
+      ? `${routeCategoryMeta.title} - Saanvi Infra Properties`
       : PAGE_META.properties.title;
 
   useWebflowPage(PAGE_META.properties.wfPage, docTitle);
@@ -78,7 +91,7 @@ export function PropertiesPage() {
         image={bannerImage}
         singleLine={Boolean(selectedProperty || categoryMeta)}
       />
-      <PropertiesListingSection />
+      <PropertiesListingSection onCategoryChange={setPickedCategory} />
       <Footer variant="base" wfPageId={PAGE_META.properties.wfPage} />
     </>
   );
