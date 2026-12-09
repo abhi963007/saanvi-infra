@@ -30,11 +30,10 @@ const PILLARS: {
     num: '02',
     title: 'Experience & Affordability',
     text: 'Over 13 years since 2012 delivering luxury 3 BHK residences at transparent, competitive pricing with lasting asset value.',
-    image: `${IMG}/front-view-night.webp`,
+    image: `${IMG}/front-view-night-wide.webp`,
     alt: 'Saanvi Altius towers glowing at dusk',
     cta: 'Our Story',
     href: '/about',
-    fullFrame: true,
   },
   {
     num: '03',
