@@ -1324,3 +1324,130 @@
     filter: brightness(1.3) contrast(1.04) saturate(1.05);
   }
 }
+
+/* ═══ Home projects — phones: dropdown filter, overlay arrows, swipe, counter ═══ */
+.home-proj-dd,
+.home-projects-counter {
+  display: none;
+}
+
+@media screen and (max-width: 639px) {
+  .home-proj-filters {
+    display: none !important;
+  }
+
+  .home-proj-dd {
+    display: block;
+    position: relative;
+    width: min(100%, 300px);
+    margin: 0 auto 18px;
+    z-index: 20;
+  }
+  .home-proj-dd__trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid rgba(24, 56, 96, 0.16);
+    color: #183860;
+    font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(24, 56, 96, 0.08);
+    cursor: pointer;
+  }
+  .home-proj-dd__label {
+    flex: 1 1 auto;
+    text-align: left;
+  }
+  .home-proj-dd__chevron {
+    transition: transform 0.25s ease;
+  }
+  .home-proj-dd.is-open .home-proj-dd__chevron {
+    transform: rotate(180deg);
+  }
+  .home-proj-dd__menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid rgba(24, 56, 96, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 16px 36px rgba(15, 34, 56, 0.18);
+  }
+  .home-proj-dd__option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 12px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: #183860;
+    font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+    font-size: 14.5px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .home-proj-dd__option.is-selected {
+    background: rgba(24, 56, 96, 0.07);
+    font-weight: 700;
+  }
+  .home-proj-dd__right {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* arrows float over the card edges so the card can use the full width */
+  .home-projects-slider {
+    position: relative;
+    display: block;
+  }
+  .home-projects-slider__slide {
+    padding: 0 6px;
+  }
+  .home-projects-slider__arrow {
+    position: absolute;
+    top: 42%;
+    z-index: 5;
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 6px 16px rgba(15, 34, 56, 0.28);
+  }
+  .home-projects-slider__arrow:first-child {
+    left: 12px;
+  }
+  .home-projects-slider__arrow:last-child {
+    right: 12px;
+  }
+  .home-projects-slider__viewport {
+    padding: 4px 0 10px;
+    touch-action: pan-y;
+  }
+
+  .home-projects-counter {
+    display: block;
+    margin: 0 0 4px;
+    text-align: center;
+    font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+    font-size: 15px;
+    font-weight: 700;
+    color: #183860;
+    letter-spacing: 0.04em;
+  }
+  .home-projects-counter span {
+    font-weight: 500;
+    color: rgba(24, 56, 96, 0.55);
+  }
+}

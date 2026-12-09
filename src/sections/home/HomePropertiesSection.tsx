@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { Check, ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { PROPERTIES_DATA, PropertyCard } from '../properties/PropertiesListingSection';
 import './home-properties.css';
 
@@ -36,6 +36,18 @@ export function HomePropertiesSection() {
   const [activeFilter, setActiveFilter] = useState<HomeFilterKey>('all');
   const [slideIdx, setSlideIdx] = useState(0);
   const [cardsPerView, setCardsPerView] = useState(3);
+  const [ddOpen, setDdOpen] = useState(false);
+  const ddRef = useRef<HTMLDivElement>(null);
+  const touchStartX = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (!ddOpen) return;
+    const close = (e: PointerEvent) => {
+      if (ddRef.current && !ddRef.current.contains(e.target as Node)) setDdOpen(false);
+    };
+    window.addEventListener('pointerdown', close);
+    return () => window.removeEventListener('pointerdown', close);
+  }, [ddOpen]);
 
   useEffect(() => {
     const syncCardsPerView = () => {
@@ -59,6 +71,25 @@ export function HomePropertiesSection() {
   const handleFilterChange = (key: HomeFilterKey) => {
     setActiveFilter(key);
     setSlideIdx(0);
+    setDdOpen(false);
+  };
+
+  const countFor = (key: HomeFilterKey) =>
+    key === 'all'
+      ? PROPERTIES_DATA.length
+      : PROPERTIES_DATA.filter((p) => p.categorySlug === key).length;
+  const activeFilterMeta = HOME_FILTERS.find((f) => f.key === activeFilter) ?? HOME_FILTERS[0];
+
+  // phones: swipe left/right to move between project cards
+  const onTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    touchStartX.current = null;
+    if (Math.abs(dx) < 45) return;
+    setSlideIdx(dx < 0 ? Math.min(maxIdx, safeIdx + 1) : Math.max(0, safeIdx - 1));
   };
 
   return (
@@ -79,6 +110,40 @@ export function HomePropertiesSection() {
           <h2 className="section-title">
             Signature Residences in<span className="sectitle-br"> </span>West Hyderabad
           </h2>
+        </div>
+
+        {/* Phones: compact dropdown instead of the pill row */}
+        <div ref={ddRef} className={`home-proj-dd${ddOpen ? ' is-open' : ''}`}>
+          <button
+            type="button"
+            className="home-proj-dd__trigger"
+            aria-haspopup="listbox"
+            aria-expanded={ddOpen}
+            onClick={() => setDdOpen((o) => !o)}
+          >
+            <span className="home-proj-dd__label">{activeFilterMeta.label}</span>
+            <span className="home-proj-filter-count">{countFor(activeFilter)}</span>
+            <ChevronDown className="home-proj-dd__chevron" size={18} strokeWidth={1.8} aria-hidden="true" />
+          </button>
+          {ddOpen && (
+            <ul className="home-proj-dd__menu" role="listbox" aria-label="Filter projects by status">
+              {HOME_FILTERS.map((f) => (
+                <li key={f.key} role="option" aria-selected={f.key === activeFilter}>
+                  <button
+                    type="button"
+                    className={`home-proj-dd__option${f.key === activeFilter ? ' is-selected' : ''}`}
+                    onClick={() => handleFilterChange(f.key)}
+                  >
+                    <span>{f.label}</span>
+                    <span className="home-proj-dd__right">
+                      <span className="home-proj-filter-count">{countFor(f.key)}</span>
+                      {f.key === activeFilter && <Check size={15} strokeWidth={2} aria-hidden="true" />}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         {/* Ananda-style status filter tabs */}
@@ -105,7 +170,12 @@ export function HomePropertiesSection() {
           })}
         </div>
 
-        <div className="home-projects-slider" aria-label="Featured projects carousel">
+        <div
+          className="home-projects-slider"
+          aria-label="Featured projects carousel"
+          onTouchStart={onTouchStart}
+          onTouchEnd={onTouchEnd}
+        >
           <button
             type="button"
             className="home-projects-slider__arrow"
@@ -146,6 +216,11 @@ export function HomePropertiesSection() {
             <ChevronRight size={18} strokeWidth={1.8} aria-hidden="true" />
           </button>
         </div>
+
+        <p className="home-projects-counter" aria-live="polite">
+          {filteredProperties.length ? Math.min(safeIdx + 1, filteredProperties.length) : 0}
+          <span> / {filteredProperties.length}</span>
+        </p>
 
         {/* Flagship project identity strip beneath cards */}
         <div className="home-proj-logos-strip" aria-label="Featured Saanvi Communities">
