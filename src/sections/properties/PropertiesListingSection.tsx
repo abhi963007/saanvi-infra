@@ -36,6 +36,33 @@ function normalizeCategorySlug(raw: string): string {
   return LEGACY_CATEGORY_MAP[raw] ?? raw;
 }
 
+/**
+ * Classifies a card photo once it has loaded so the CSS can pick the best fit:
+ * very wide banners keep the "fill" look (a building would shrink to a thin strip),
+ * and dark night renders get a gentle brightness lift.
+ */
+function tuneCardPhoto(img: HTMLImageElement | null) {
+  const slide = img?.parentElement;
+  if (!img || !slide || !img.naturalWidth || slide.dataset.wide !== undefined) return;
+  slide.dataset.wide = img.naturalWidth / img.naturalHeight > 1.6 ? '1' : '0';
+  try {
+    const canvas = document.createElement('canvas');
+    canvas.width = 24;
+    canvas.height = 24;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.drawImage(img, 0, 0, 24, 24);
+    const px = ctx.getImageData(0, 0, 24, 24).data;
+    let sum = 0;
+    for (let i = 0; i < px.length; i += 4) {
+      sum += 0.299 * px[i] + 0.587 * px[i + 1] + 0.114 * px[i + 2];
+    }
+    slide.dataset.dark = sum / (px.length / 4) < 95 ? '1' : '0';
+  } catch {
+    // brightness check is optional
+  }
+}
+
 export function PropertyCard({
   property,
   variant = 'properties',
@@ -164,6 +191,10 @@ export function PropertyCard({
                         className="property-gallery-bg"
                       />
                       <img
+                        ref={(el) => {
+                          if (el?.complete) tuneCardPhoto(el);
+                        }}
+                        onLoad={(e) => tuneCardPhoto(e.currentTarget)}
                         loading="lazy"
                         src={slide.src}
                         alt={`${property.name} — view ${idx + 1}`}

@@ -1310,4 +1310,17 @@
     z-index: 1;
     object-fit: contain !important;
   }
+
+  /* very wide banners: keep the fill look so the building stays large */
+  .home-properties-section .prop-card-slider__slide[data-wide="1"] .property-gallery-image {
+    object-fit: cover !important;
+  }
+  .home-properties-section .prop-card-slider__slide[data-wide="1"] .property-gallery-bg {
+    display: none;
+  }
+
+  /* dark night renders: gentle lift so the building is easier to see */
+  .home-properties-section .prop-card-slider__slide[data-dark="1"] .property-gallery-image {
+    filter: brightness(1.3) contrast(1.04) saturate(1.05);
+  }
 }
