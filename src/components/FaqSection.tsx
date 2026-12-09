@@ -18,11 +18,11 @@ interface FaqItem {
 const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'Where is Saanvi Altius located and what configurations does it offer?',
-    a: 'Saanvi Altius is our flagship gated 3 BHK residential community located in Kokapet (Puppalaguda / Narsingi border), Hyderabad. Spread across 4,547 sq. yards (2 Basements + Stilt + 11 Floors), it offers 80 East & West facing 3 BHK apartments ranging from 2,440 Sft to 2,800 Sft.',
+    a: 'Saanvi Altius is our flagship gated 3 BHK residential community located in Kokapet (Puppalaguda / Narsingi border), Hyderabad. Spread across 4,547 sq. yards (11 Floors), it offers 88 East & West facing 3 BHK apartments ranging from 2,440 Sft to 2,800 Sft.',
     chips: [
       '4,547 Sq. Yards',
-      '2B + Stilt + 11 Floors',
-      '80 Apartments',
+      '11 Floors',
+      '88 Flats',
       '3 BHK · 2,440–2,800 Sft',
     ],
   },

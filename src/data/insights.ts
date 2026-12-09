@@ -100,10 +100,10 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     category: 'Delivered Landmarks',
     title: '13+ Years & 15 Completed Communities: A Record of On-Time Delivery',
     summary:
-      'From Saanvi Aurelia and Sri Nilayam in Kokapet to Sparrow Nest in Alkapur Township, look back at the communities entrusted to 500+ happy families.',
+      'From Saanvi Aurelia and Sri Nilayam in Kokapet to Saanvi Avasa in Narsingi, look back at the communities entrusted to 500+ happy families.',
     body: [
       'Since 2012, Saanvi Infra Properties has built its reputation on a straightforward principle: honor commitments on schedule and stand behind every brick laid.',
-      'Across 15 delivered landmarks—including Saanvi Aurelia, Saanvi Sri Nilayam, Saanvi Athena, Saanvi Auroville, Saanvi Avasa, Saanvi Harmony, and Saanvi Sparrow Nest—over 500 families now call our developments home.',
+      'Across 15 delivered landmarks—including Saanvi Aurelia, Saanvi Sri Nilayam, Saanvi Athena, Saanvi Auroville, and Saanvi Avasa—over 500 families now call our developments home.',
       'With 600K+ sq. ft. delivered and 150K+ sq. ft. under active development, we invite you to meet existing residents and inspect our completed craftsmanship firsthand.',
     ],
     image: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',

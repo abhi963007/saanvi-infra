@@ -46,7 +46,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g1',
     title: 'Saanvi Altius — Signature Corner Elevation',
-    subtitle: 'Kokapet / Narsingi · 15-Floor Luxury 3 BHK Towers',
+    subtitle: 'Kokapet / Narsingi · 11-Floor Luxury 3 BHK Towers',
     category: 'Elevations & Views',
     project: 'Saanvi Altius',
     src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
@@ -178,14 +178,6 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp',
-  },
-  {
-    id: 'g18',
-    title: 'Saanvi Sparrow Nest — Alkapur Township',
-    subtitle: 'Manikonda · 2,250 Sft 3 BHK Residences',
-    category: 'Completed Landmarks',
-    project: 'Completed Homes',
-    src: '/images/saanvi/projects/saanvi-sparrow-nest/saanvi-sparrow-nest-scaled.webp',
   },
 ];
 
