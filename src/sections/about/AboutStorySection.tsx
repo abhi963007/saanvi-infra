@@ -33,16 +33,6 @@ const IMAGES = [
     alt: 'Saanvi Sri Nilayam beside Allu Studios, Kokapet — front elevation',
     tall: true,
   },
-  {
-    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam.webp',
-    alt: 'Saanvi Sri Nilayam, Kokapet — evening elevation',
-    tall: false,
-  },
-  {
-    src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_3bhk_Luxury_Apartments_Kokapet_Hyderabad.jpg',
-    alt: 'Saanvi Sri Nilayam 3 BHK luxury apartments, Kokapet, Hyderabad',
-    tall: false,
-  },
 ];
 
 const VALUES = [
@@ -91,7 +81,7 @@ export function AboutStorySection() {
             </p>
           </div>
 
-          <div className="abt-story__collage">
+          <div className={`abt-story__collage${IMAGES.length === 1 ? ' abt-story__collage--single' : ''}`}>
             {IMAGES.map((img) => (
               <figure
                 key={img.src}
