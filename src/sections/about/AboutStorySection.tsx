@@ -29,18 +29,18 @@ const STATS = [
 
 const IMAGES = [
   {
-    src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
-    alt: 'Saanvi Altius — Flagship 3 BHK Gated Community in Kokapet',
+    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
+    alt: 'Saanvi Sri Nilayam beside Allu Studios, Kokapet — front elevation',
     tall: true,
   },
   {
-    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
-    alt: 'Saanvi Sri Nilayam beside Allu Studios, Kokapet',
+    src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam.webp',
+    alt: 'Saanvi Sri Nilayam, Kokapet — evening elevation',
     tall: false,
   },
   {
-    src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.webp',
-    alt: 'Saanvi Avigna Homes in Manchirevula, Narsingi',
+    src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_3bhk_Luxury_Apartments_Kokapet_Hyderabad.jpg',
+    alt: 'Saanvi Sri Nilayam 3 BHK luxury apartments, Kokapet, Hyderabad',
     tall: false,
   },
 ];
