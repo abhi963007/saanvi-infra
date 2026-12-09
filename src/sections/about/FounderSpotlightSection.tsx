@@ -2,12 +2,12 @@ import Link from 'next/link';
 import './founder-spotlight.css';
 
 const LEADERSHIP_PILLARS = [
-  'Established 2012 · Kokapet HQ',
-  '15+ Completed Communities',
-  'Design G Architects Partner',
-  'Udbhava Architects Partner',
-  '100% HMDA & TG-RERA Compliant',
-  'Direct Joint-Development Desk',
+  { value: '2012', label: 'Established · Kokapet HQ' },
+  { value: '15+', label: 'Completed Communities' },
+  { value: '100%', label: 'HMDA & TG-RERA Compliant' },
+  { value: 'Design G', label: 'Architects Partner' },
+  { value: 'Udbhava', label: 'Architects Partner' },
+  { value: 'Direct', label: 'Joint-Development Desk' },
 ] as const;
 
 export function FounderSpotlightSection() {
@@ -66,8 +66,9 @@ export function FounderSpotlightSection() {
               </div>
               <ul className="abt-founder__expertise-grid">
                 {LEADERSHIP_PILLARS.map((item) => (
-                  <li key={item} className="abt-founder__expertise-item">
-                    <span className="abt-founder__expertise-text">{item}</span>
+                  <li key={item.value + item.label} className="abt-founder__expertise-item">
+                    <span className="abt-founder__expertise-value">{item.value}</span>
+                    <span className="abt-founder__expertise-text">{item.label}</span>
                   </li>
                 ))}
               </ul>
