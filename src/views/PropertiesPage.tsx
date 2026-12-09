@@ -45,7 +45,7 @@ export function PropertiesPage() {
       : 'Projects';
 
   const bannerEyebrow = selectedProperty
-    ? `${selectedProperty.location} · ${selectedProperty.rooms}`
+    ? [selectedProperty.location, selectedProperty.rooms].filter(Boolean).join(' · ')
     : categoryMeta
       ? 'Saanvi Portfolio'
       : undefined;

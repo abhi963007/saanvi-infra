@@ -85,24 +85,28 @@ export function PropertyCard({
 
             <div className="property-text-card__body">
               <div className="property-text-card__tags">
-                <span className="property-text-card__tag">
-                  <img
-                    loading="lazy"
-                    src="/images/6849015224030513cdc67ac9_Property%20Icon-3.svg"
-                    alt=""
-                    className="property-icon"
-                  />
-                  <span>{property.rooms}</span>
-                </span>
-                <span className="property-text-card__tag">
-                  <img
-                    loading="lazy"
-                    src="/images/6849015224030513cdc67ac5_Property%20Icon-1.svg"
-                    alt=""
-                    className="property-icon"
-                  />
-                  <span>{property.sqft}</span>
-                </span>
+                {property.rooms && (
+                  <span className="property-text-card__tag">
+                    <img
+                      loading="lazy"
+                      src="/images/6849015224030513cdc67ac9_Property%20Icon-3.svg"
+                      alt=""
+                      className="property-icon"
+                    />
+                    <span>{property.rooms}</span>
+                  </span>
+                )}
+                {property.sqft && (
+                  <span className="property-text-card__tag">
+                    <img
+                      loading="lazy"
+                      src="/images/6849015224030513cdc67ac5_Property%20Icon-1.svg"
+                      alt=""
+                      className="property-icon"
+                    />
+                    <span>{property.sqft}</span>
+                  </span>
+                )}
               </div>
 
               <ul className="property-text-card__highlights">
@@ -116,7 +120,7 @@ export function PropertyCard({
 
               <div className="property-price-box property-text-card__footer">
                 <p className="property-price">{property.price}</p>
-                <p className="property-price-info">{property.sublabel}</p>
+                {property.sublabel && <p className="property-price-info">{property.sublabel}</p>}
               </div>
             </div>
           </div>
@@ -191,31 +195,35 @@ export function PropertyCard({
               </div>
 
               <div className="property-text-card__tags property-card-tags">
-                <span className="property-text-card__tag">
-                  <img
-                    loading="lazy"
-                    src="/images/6849015224030513cdc67ac9_Property%20Icon-3.svg"
-                    alt=""
-                    className="property-icon"
-                  />
-                  <span>{property.rooms}</span>
-                </span>
-                <span className="property-text-card__tag">
-                  <img
-                    loading="lazy"
-                    src="/images/6849015224030513cdc67ac5_Property%20Icon-1.svg"
-                    alt=""
-                    className="property-icon"
-                  />
-                  <span>{property.sqft}</span>
-                </span>
+                {property.rooms && (
+                  <span className="property-text-card__tag">
+                    <img
+                      loading="lazy"
+                      src="/images/6849015224030513cdc67ac9_Property%20Icon-3.svg"
+                      alt=""
+                      className="property-icon"
+                    />
+                    <span>{property.rooms}</span>
+                  </span>
+                )}
+                {property.sqft && (
+                  <span className="property-text-card__tag">
+                    <img
+                      loading="lazy"
+                      src="/images/6849015224030513cdc67ac5_Property%20Icon-1.svg"
+                      alt=""
+                      className="property-icon"
+                    />
+                    <span>{property.sqft}</span>
+                  </span>
+                )}
               </div>
 
               <div className="property-price-box property-card-footer">
                 <p className={`property-price${isOngoing ? ' property-price--location' : ''}`}>
                   {property.price}
                 </p>
-                <p className="property-price-info">{property.sublabel}</p>
+                {property.sublabel && <p className="property-price-info">{property.sublabel}</p>}
               </div>
             </div>
           </>
@@ -412,14 +420,18 @@ export function PropertiesListingSection() {
                 <p className="prop-detail__overview">{selectedProperty.overview}</p>
 
                 <div className="prop-detail__specs">
-                  <div>
-                    <span className="prop-detail__spec-label">Configuration</span>
-                    <span className="prop-detail__spec-val">{selectedProperty.rooms}</span>
-                  </div>
-                  <div>
-                    <span className="prop-detail__spec-label">Area / Size</span>
-                    <span className="prop-detail__spec-val">{selectedProperty.sqft}</span>
-                  </div>
+                  {selectedProperty.rooms && (
+                    <div>
+                      <span className="prop-detail__spec-label">Configuration</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.rooms}</span>
+                    </div>
+                  )}
+                  {selectedProperty.sqft && (
+                    <div>
+                      <span className="prop-detail__spec-label">Area / Size</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.sqft}</span>
+                    </div>
+                  )}
                   <div>
                     <span className="prop-detail__spec-label">Project Scale</span>
                     <span className="prop-detail__spec-val">{selectedProperty.scale}</span>
