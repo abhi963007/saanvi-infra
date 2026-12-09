@@ -1107,3 +1107,37 @@
     justify-content: center;
   }
 }
+
+
+/* ── Lone last card: centre it so no blank gap is left beside it ── */
+@media screen and (min-width: 992px) {
+  .gal-card--lone-wide {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+  .gal-card--span7.gal-card--lone-wide {
+    width: calc((100% - 11 * 20px) / 12 * 7 + 6 * 20px);
+  }
+  .gal-card--span4.gal-card--lone-wide {
+    width: calc((100% - 11 * 20px) / 12 * 4 + 3 * 20px);
+  }
+  .gal-card--span6.gal-card--lone-wide {
+    width: calc((100% - 11 * 20px) / 12 * 6 + 5 * 20px);
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .gal-card--lone-narrow {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 10px);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .gal-card--lone-narrow {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 5px);
+  }
+}

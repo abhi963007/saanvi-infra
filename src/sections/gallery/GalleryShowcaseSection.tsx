@@ -414,11 +414,19 @@ export function GalleryShowcaseSection() {
           <div className="gal-bento">
             {filtered.map((item, idx) => {
               const spanClass = BENTO_CLASSES[idx % BENTO_CLASSES.length];
+              // A last card left alone on its row is centred instead of leaving a gap on the right.
+              const pos = idx % BENTO_CLASSES.length;
+              const isLast = idx === filtered.length - 1;
+              const loneClass = isLast
+                ? `${pos % 2 === 0 ? ' gal-card--lone-wide' : ''}${
+                    pos === 1 || pos === 4 ? ' gal-card--lone-narrow' : ''
+                  }`
+                : '';
               return (
                 <button
                   key={item.id}
                   type="button"
-                  className={`gal-card ${spanClass}`}
+                  className={`gal-card ${spanClass}${loneClass}`}
                   onClick={() => setLightboxIndex(idx)}
                 >
                   <img src={item.src} alt={item.title} loading="lazy" className="gal-card__img" />
