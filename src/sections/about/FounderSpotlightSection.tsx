@@ -18,8 +18,8 @@ export function FounderSpotlightSection() {
           <div className="abt-founder__photo-col">
             <div className="abt-founder__photo-frame">
               <img
-                src="/images/saanvi/projects/saanvi-altius/lobby-entrance.webp"
-                alt="Saanvi Infra Properties — Kokapet Architectural Showcase"
+                src="/images/saanvi/about/madhu-saddukuti-md.jpg"
+                alt="Madhu Saddukuti — Founder & Managing Partner, Saanvi Infra Properties"
                 className="abt-founder__photo"
                 loading="lazy"
               />
