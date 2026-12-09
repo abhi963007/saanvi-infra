@@ -268,14 +268,29 @@
 @media screen and (max-width: 991px) {
   .abt-founder__card {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 0;
+    justify-items: start;
     padding: 28px;
   }
+
+  /* Mobile / tablet order: pill, name, role → photo → bio, tiles, buttons */
+  .abt-founder__bio-col {
+    display: contents;
+  }
+
+  .abt-founder__bio-col > .abt-story__pill { order: 1; margin-bottom: 14px; }
+  .abt-founder__name { order: 2; margin: 0 0 8px !important; }
+  .abt-founder__subtitle { order: 3; margin: 0 0 22px; }
+  .abt-founder__photo-col { order: 4; }
+  .abt-founder__paragraphs { order: 5; width: 100%; margin-bottom: 20px; }
+  .abt-founder__expertise { order: 6; width: 100%; margin-bottom: 22px; }
+  .abt-founder__actions { order: 7; width: 100%; margin-top: 0; }
 
   .abt-founder__photo-col {
     max-width: 420px;
     width: 100%;
-    margin: 0 auto;
+    margin: 0 auto 26px;
+    justify-self: center;
   }
 
   .abt-founder__photo-frame {
