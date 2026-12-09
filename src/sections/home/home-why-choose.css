@@ -361,3 +361,41 @@
 .home-why-eyebrow {
   min-height: 34px;
 }
+
+/* ═══ Phones: smoother scroll-driven panels ═══
+   - shorter scroll track (less "stuck" feeling)
+   - photo keeps one fixed size and is just revealed by the growing panel,
+     so the browser no longer re-scales/re-decodes it on every frame */
+@media screen and (max-width: 767px) {
+  .home-why-stack {
+    height: 360vh;
+    height: 360svh;
+  }
+  .home-why-item {
+    contain: layout paint;
+    transition: flex-grow 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: flex-grow;
+  }
+  .home-why-image {
+    inset: auto;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 80vh;
+    height: 80svh;
+    transform: translate3d(0, -50%, 0) !important;
+    transition: none !important;
+  }
+  .home-why-item.is-open .home-why-image {
+    transform: translate3d(0, -50%, 0) !important;
+  }
+  .home-why-shade {
+    transition-duration: 0.4s;
+  }
+  .home-why-title {
+    transition: opacity 0.4s ease 0.15s, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s;
+  }
+  .home-why-details {
+    transition: opacity 0.4s ease 0.25s, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+  }
+}

@@ -1135,9 +1135,69 @@
 }
 
 @media screen and (max-width: 767px) {
+  /* phones: a lone last (tall) photo gets the full width and a taller frame */
   .gal-card--lone-narrow {
     grid-column: 1 / -1;
-    justify-self: center;
-    width: calc(50% - 5px);
+    justify-self: stretch;
+    width: 100%;
+    height: 400px;
+  }
+  .gal-card--lone-narrow .gal-card__title {
+    font-size: 1.15rem;
+    -webkit-line-clamp: unset;
+  }
+  .gal-card--lone-narrow .gal-card__sub {
+    display: block;
+  }
+}
+
+/* ── Guided Site Tours card (phones) ── */
+@media screen and (max-width: 767px) {
+  .gal-cta {
+    margin-top: 28px;
+    padding: 26px 20px 22px;
+    gap: 18px;
+    text-align: left;
+  }
+  .gal-cta__kicker {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+  }
+  .gal-cta__title {
+    font-size: 1.4rem !important;
+    line-height: 1.2 !important;
+  }
+  .gal-cta__text {
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .gal-cta__points {
+    gap: 0;
+    padding: 4px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .gal-cta__points li {
+    font-size: 13.5px;
+    line-height: 1.4;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    align-items: flex-start;
+  }
+  .gal-cta__points li:last-child {
+    border-bottom: 0;
+  }
+  .gal-cta__points svg {
+    margin-top: 1px;
+  }
+  .gal-cta__actions {
+    gap: 12px;
+  }
+  .gal-cta__btn {
+    padding: 14px 20px;
+    font-size: 14.5px;
+  }
+  .gal-cta__call {
+    justify-content: center;
+    font-size: 13px;
   }
 }
