@@ -6,7 +6,17 @@ import './home-why-choose.css';
 
 const IMG = '/images/saanvi/projects/saanvi-altius';
 
-const PILLARS = [
+const PILLARS: {
+  num: string;
+  title: string;
+  text: string;
+  image: string;
+  alt: string;
+  cta: string;
+  href: string;
+  /** Show the whole image (no cropping) once the panel is open; a blurred copy fills the extra space. */
+  fullFrame?: boolean;
+}[] = [
   {
     num: '01',
     title: 'Strategic Location',
@@ -24,6 +34,7 @@ const PILLARS = [
     alt: 'Saanvi Altius towers glowing at dusk',
     cta: 'Our Story',
     href: '/about',
+    fullFrame: true,
   },
   {
     num: '03',
@@ -102,8 +113,18 @@ export function HomeWhyChooseSection() {
                   className={`home-why-item${open ? ' is-open' : ''}`}
                   onClick={open ? undefined : () => goTo(index)}
                 >
+                  {pillar.fullFrame && (
+                    <img
+                      className="home-why-image-bg"
+                      src={pillar.image}
+                      alt=""
+                      aria-hidden="true"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                   <img
-                    className="home-why-image"
+                    className={`home-why-image${pillar.fullFrame ? ' home-why-image--full' : ''}`}
                     src={pillar.image}
                     alt={pillar.alt}
                     loading="lazy"

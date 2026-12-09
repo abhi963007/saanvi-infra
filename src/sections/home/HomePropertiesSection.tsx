@@ -239,7 +239,6 @@ export function HomePropertiesSection() {
                   <span className="home-proj-logo-title">{mark.name}</span>
                 )}
               </span>
-              {mark.logo && <span className="home-proj-logo-name">{mark.name}</span>}
               <span className="home-proj-logo-sub">{mark.micro}</span>
             </Link>
           ))}
