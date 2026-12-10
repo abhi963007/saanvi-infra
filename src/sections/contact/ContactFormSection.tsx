@@ -273,12 +273,12 @@ export function ContactFormSection() {
               <div className="contact-aside-item">
                 <span className="contact-aside-kicker">Direct Sales Desk</span>
                 <div className="contact-aside-links">
-                  <a href="tel:+919908480222" className="contact-aside-link">
-                    +91 99084 80222
-                  </a>
-                  <span style={{ color: 'rgba(255,255,255,0.35)' }} aria-hidden="true">/</span>
                   <a href="tel:+919000111485" className="contact-aside-link">
                     +91 90001 11485
+                  </a>
+                  <span style={{ color: 'rgba(255,255,255,0.35)' }} aria-hidden="true">/</span>
+                  <a href="tel:+919908480222" className="contact-aside-link">
+                    +91 99084 80222
                   </a>
                 </div>
               </div>
@@ -286,8 +286,8 @@ export function ContactFormSection() {
               <div className="contact-aside-item">
                 <span className="contact-aside-kicker">Email &amp; Instant Chat</span>
                 <div className="contact-aside-links">
-                  <a href="mailto:info@saanviproperties.com" className="contact-aside-link">
-                    info@saanviproperties.com
+                  <a href="mailto:saanviinfrasales@gmail.com" className="contact-aside-link">
+                    saanviinfrasales@gmail.com
                   </a>
                   <a
                     href="https://wa.link/c321dg"
@@ -306,6 +306,15 @@ export function ContactFormSection() {
                 <p className="contact-aside-note">
                   Saanvi Altius · Avigna · Altrix · Anvaya · Antalya · Kokapet &amp; Narsingi
                 </p>
+              </div>
+
+              <div className="contact-aside-item">
+                <span className="contact-aside-kicker">Channel Partners</span>
+                <div className="contact-aside-links">
+                  <a href="/channel-partner" className="contact-aside-link">
+                    Register as a Channel Partner →
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -594,11 +603,11 @@ export function ContactFormSection() {
             </div>
             <span className="contact-directory-kicker">Phone &amp; WhatsApp</span>
             <div className="contact-directory-body">
-              <a href="tel:+919908480222" className="contact-directory-primary">
-                +91 99084 80222
+              <a href="tel:+919000111485" className="contact-directory-primary">
+                +91 90001 11485
               </a>
-              <a href="tel:+919000111485" className="contact-directory-secondary">
-                +91 90001 11485 · +91 99591 56093
+              <a href="tel:+919908480222" className="contact-directory-secondary">
+                +91 99084 80222
               </a>
               <a
                 href="https://wa.link/c321dg"
@@ -623,11 +632,11 @@ export function ContactFormSection() {
             </div>
             <span className="contact-directory-kicker">Email &amp; Online Desk</span>
             <div className="contact-directory-body">
-              <a href="mailto:info@saanviproperties.com" className="contact-directory-primary">
-                info@saanviproperties.com
+              <a href="mailto:saanviinfrasales@gmail.com" className="contact-directory-primary">
+                saanviinfrasales@gmail.com
               </a>
-              <a href="mailto:sales@saanviproperties.com" className="contact-directory-secondary">
-                sales@saanviproperties.com
+              <a href="mailto:saanviinfrasales@gmail.com" className="contact-directory-secondary">
+                saanviinfrasales@gmail.com
               </a>
               <p className="contact-directory-note">
                 Request project brochures, floor plans &amp; TG-RERA documentation.

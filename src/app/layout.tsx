@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: '%s | Saanvi Infra Properties',
   },
   description:
-    'Saanvi Infra Properties — Trust, It’s What We Build. 13+ years, 15+ completed residential communities, and ongoing signature apartments led by Saanvi Altius in Kokapet, Narsingi & Manchirevula, West Hyderabad.',
+    'Saanvi Infra Properties — Trust, It’s What We Build. 14+ years, 20+ delivered residential projects, and ongoing signature apartments led by Saanvi Altius in Kokapet, Narsingi & Manchirevula, West Hyderabad.',
   keywords:
     'Saanvi Infra Properties, Saanvi Altius, 3 BHK Apartments in Kokapet, Luxury Apartments in Narsingi, Saanvi Avigna, Saanvi Altrix, Saanvi Anvaya, Saanvi Antalya, Saanvi Arena, Hyderabad Real Estate',
   openGraph: {

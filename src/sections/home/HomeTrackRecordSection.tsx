@@ -27,7 +27,7 @@ const AUTHOR_AVATARS = [
 
 const STAT_CARDS: StatCardConfig[] = [
   {
-    target: 13,
+    target: 14,
     suffix: '+',
     label: 'Years Experience',
     description: 'Delivering quality homes in Hyderabad since 2012.',
@@ -199,7 +199,7 @@ export function HomeTrackRecordSection() {
               </h2>
 
               <p className="tr-text tr-fade" style={{ transitionDelay: '0.4s' }}>
-                HMDA &amp; TG-RERA compliant homes across Kokapet, Narsingi and Alkapur Township.
+                20+ delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
               </p>
 
               <Link

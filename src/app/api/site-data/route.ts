@@ -7,8 +7,8 @@ export async function GET() {
     company: {
       name: 'Saanvi Infra Properties',
       legalName: 'Saanvi Infra Properties',
-      email: 'info@saanviproperties.com',
-      supportEmail: 'sales@saanviproperties.com',
+      email: 'saanviinfrasales@gmail.com',
+      supportEmail: 'saanviinfrasales@gmail.com',
       phone: '+91 99084 80222',
       altPhone: '+91 90001 11485',
       address: 'Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075',

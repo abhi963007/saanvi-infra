@@ -9,14 +9,15 @@ interface PageBannerSectionProps {
 }
 
 const DEFAULT_SUBTITLES: Record<string, string> = {
-  'About Us': 'Trust, It’s What We Build — 13+ Years Across West Hyderabad',
+  'About Us': 'Trust, It’s What We Build — 14+ Years Across West Hyderabad',
   Properties: 'Explore TG-RERA & HMDA registered luxury residences across Kokapet, Narsingi & Manchirevula.',
   'Projects':
-    'Explore ongoing, upcoming, and 15+ completed residential communities across Kokapet, Narsingi & Manchirevula.',
+    'Explore ongoing, upcoming, and 20+ delivered residential projects across Kokapet, Narsingi & Manchirevula.',
   Gallery: 'Explore architectural elevations, amenity decks, and completed landmarks across Kokapet & Narsingi.',
   Insights: 'Market perspectives, TG-RERA checklists, and architectural notes across Kokapet & Narsingi.',
   Blogs: 'Insights, Real Estate Trends & Kokapet–Narsingi Market Analysis.',
   'Contact Us': 'Visit our Kokapet headquarters or connect directly with our advisory team.',
+  'Channel Partner': 'Register as a Saanvi Infra Properties channel partner and grow with our West Hyderabad portfolio.',
   Disclaimer: 'Important legal disclosures, project representation terms, and TG-RERA compliance notices.',
   'Privacy Policy': 'How Saanvi Infra Properties collects, safeguards, and uses your inquiry information.',
 };
@@ -29,6 +30,7 @@ const PAGE_HERO_IMAGES: Record<string, string> = {
   Insights: '/images/heroes/blogs-hero.webp',
   Blogs: '/images/heroes/blogs-hero.webp',
   'Contact Us': '/images/heroes/contact-hero.webp',
+  'Channel Partner': '/images/heroes/contact-hero.webp',
   Disclaimer: '/images/heroes/about-hero.webp',
   'Privacy Policy': '/images/heroes/contact-hero.webp',
 };

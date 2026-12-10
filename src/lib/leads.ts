@@ -3,7 +3,7 @@ import { appendSubmission } from './submissionsStore';
 type Bucket = 'contacts' | 'newsletter';
 
 export const LEAD_ERROR =
-  'We could not save your request. Please call +91 99084 80222 or email sales@saanviproperties.com.';
+  'We could not save your request. Please call +91 99084 80222 or email saanviinfrasales@gmail.com.';
 
 const MAX_FIELD = 200;
 const MAX_MESSAGE = 2000;

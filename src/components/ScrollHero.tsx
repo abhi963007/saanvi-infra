@@ -57,6 +57,7 @@ export function ScrollHero({ children }: { children: ReactNode }) {
   const captionRefs = useRef<(HTMLParagraphElement | null)[]>([]);
   const contentRef = useRef<HTMLDivElement>(null);
   const hintRef = useRef<HTMLButtonElement>(null);
+  const shadeRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const wrap = wrapRef.current;
@@ -65,7 +66,16 @@ export function ScrollHero({ children }: { children: ReactNode }) {
     const fallbackImg = fallbackImgRef.current;
     const content = contentRef.current;
     const hint = hintRef.current;
+    const shade = shadeRef.current;
     if (!wrap || !stage || !video || !fallbackImg || !content || !hint) return;
+
+    // Keep the dark scrim light while the zoom-out plays so the video stays
+    // crisp, then bring it to full strength behind the final Altius content.
+    const SHADE_MIN = 0.3;
+    const setShadeOpacity = (finalOpacity: number) => {
+      if (!shade) return;
+      shade.style.opacity = String(SHADE_MIN + (1 - SHADE_MIN) * clamp01(finalOpacity));
+    };
 
     const setFinalContentState = (opacity: number) => {
       const clamped = clamp01(opacity);
@@ -130,6 +140,7 @@ export function ScrollHero({ children }: { children: ReactNode }) {
       });
       setFinalContentState(1);
       setHintOpacity(0);
+      setShadeOpacity(1);
     };
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -150,6 +161,7 @@ export function ScrollHero({ children }: { children: ReactNode }) {
       setHintOpacity(1 - progress / 0.03);
       const finalOpacity = progress >= 0.8 ? clamp01((progress - 0.8) / 0.14) : 0;
       setFinalContentState(finalOpacity);
+      setShadeOpacity(finalOpacity);
     };
 
     const tick = (now: number) => {
@@ -308,7 +320,7 @@ export function ScrollHero({ children }: { children: ReactNode }) {
             alt="Saanvi Altius — Luxury Gated 3 BHK Residences in Kokapet"
             className="scroll-hero__fallback-img"
           />
-          <div className="scroll-hero__shade" aria-hidden="true" />
+          <div ref={shadeRef} className="scroll-hero__shade" aria-hidden="true" />
 
           <div className="scroll-hero__captions" aria-hidden="true">
             {SCROLL_CAPTIONS.map((item, idx) => (

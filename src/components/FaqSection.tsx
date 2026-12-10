@@ -32,7 +32,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'What construction materials and specifications are used in Saanvi homes?',
-    a: 'All Saanvi residences feature RCC framed structures with Karimnagar red brick masonry, Radha/Shree TMT steel, UltraTech/Bharathi/Penna cement, 800x1600mm Varmora vitrified tiles, Grohe/Jaquar CP fittings, Finolex wiring, Legrand switchgear, Schindler/KONE lifts, solar fencing, and generator backup.',
+    a: 'All Saanvi residences feature RCC framed structures with Karimnagar red brick masonry, Radha/Shree TMT steel, UltraTech/Bharathi/Penna cement, 800x1600mm Varmora vitrified tiles, Grohe/Duravit bathroom fittings, Finolex wiring, Legrand switchgear, Schindler/KONE lifts, solar fencing, and generator backup.',
   },
   {
     q: 'How can I schedule a site visit or connect with Saanvi Infra Properties?',

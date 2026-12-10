@@ -113,7 +113,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                   className="form-error w-form-fail"
                   style={{ display: status === 'error' ? 'block' : undefined }}
                 >
-                  <div>We could not subscribe you right now. Please email sales@saanviproperties.com.</div>
+                  <div>We could not subscribe you right now. Please email saanviinfrasales@gmail.com.</div>
                 </div>
               </div>
             </div>

@@ -3,7 +3,7 @@ import './founder-spotlight.css';
 
 const LEADERSHIP_PILLARS = [
   { value: '2012', label: 'Established · Kokapet HQ' },
-  { value: '15+', label: 'Completed Communities' },
+  { value: '20+', label: 'Delivered Projects' },
   { value: '100%', label: 'HMDA & TG-RERA Compliant' },
   { value: 'Design G', label: 'Architects Partner' },
   { value: 'Udbhava', label: 'Architects Partner' },
@@ -49,10 +49,10 @@ export function FounderSpotlightSection() {
 
             <div className="abt-founder__paragraphs">
               <p>
-                Led by Founder &amp; Managing Partner Madhu Saddukuti alongside Partner Madhavi Saddikuti, Saanvi Infra Properties has built over 13 years of homeowner trust across Kokapet, Narsingi, Manchirevula, Puppalguda, and Alkapur Township.
+                Led by Founder &amp; Managing Partner Madhu Saddukuti alongside Partner Madhavi Saddikuti, Saanvi Infra Properties has built over 14 years of homeowner trust across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda, and Alkapur Township.
               </p>
               <p>
-                With 15+ delivered residential communities—even maintaining uninterrupted on-time handovers through pandemic lockdowns—the leadership team combines direct site supervision, clear TG-RERA governance, and personal buyer transparency.
+                With 20+ delivered projects—even maintaining uninterrupted on-time handovers through pandemic lockdowns—the leadership team combines direct site supervision, clear TG-RERA governance, and personal buyer transparency.
               </p>
               <p>
                 Working alongside premier architectural practices including Design G Architects (Kondapur) and Udbhava Architects &amp; Interior Designers (Habsiguda), Saanvi is scaling boutique craftsmanship into landmark gated communities led by Saanvi Altius in Kokapet.

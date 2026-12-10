@@ -141,7 +141,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   },
   {
     id: 'g13',
-    title: 'Saanvi Aurelia — Completed Kokapet Landmark',
+    title: 'Saanvi Aurelia — Completed Narsingi Landmark',
     subtitle: 'Delivered · 3 & 4 BHK Luxury Apartments',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
@@ -166,7 +166,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g16',
     title: 'Saanvi Auroville Homes — Completed Facade',
-    subtitle: 'Manikonda / Puppalaguda · Handed Over',
+    subtitle: 'Manikonda · Handed Over',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp',
@@ -174,7 +174,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g17',
     title: 'Saanvi Avasa — Completed Residential Tower',
-    subtitle: 'Narsingi / Kokapet · Delivered',
+    subtitle: 'Alkapuri · Delivered',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp',

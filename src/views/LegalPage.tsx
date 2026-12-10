@@ -215,8 +215,8 @@ function LegalPageLayout({ config }: { config: LegalPageConfig }) {
               <span className="legal-contact-kicker">Official Compliance Desk</span>
               <h3 className="legal-contact-title">Saanvi Infra Properties</h3>
               <p className="legal-contact-meta">
-                Email: <a href="mailto:info@saanviproperties.com">info@saanviproperties.com</a> · Phone:{' '}
-                <a href="tel:+919908480222">+91 99084 80222</a>
+                Email: <a href="mailto:saanviinfrasales@gmail.com">saanviinfrasales@gmail.com</a> · Phone:{' '}
+                <a href="tel:+919000111485">+91 90001 11485</a> / <a href="tel:+919908480222">+91 99084 80222</a>
                 <br />
                 Head Office: Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
               </p>

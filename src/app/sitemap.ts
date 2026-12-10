@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/gallery',
     '/blogs',
     '/contact-us',
+    '/channel-partner',
     '/disclaimer',
     '/privacy-policy',
     '/category/ongoing',

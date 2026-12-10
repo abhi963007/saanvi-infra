@@ -1,6 +1,6 @@
 // Saanvi Infra: receives website leads, adds them to this Sheet and emails an alert.
 // Setup steps: see SETUP.md in this folder.
-const NOTIFY_EMAIL = 'sales@saanviproperties.com';
+const NOTIFY_EMAIL = 'saanviinfrasales@gmail.com';
 
 function doPost(e) {
   const lock = LockService.getScriptLock();

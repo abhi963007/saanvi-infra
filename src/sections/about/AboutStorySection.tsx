@@ -2,7 +2,7 @@ import './about-story-redesign.css';
 
 const STATS = [
   {
-    num: '13',
+    num: '14',
     suffix: '+',
     unit: 'Years',
     label: 'Building HMDA & TG-RERA compliant homes since 2012',
@@ -17,7 +17,7 @@ const STATS = [
     num: '600',
     suffix: 'K+',
     unit: 'Sq. Ft. Delivered',
-    label: 'Across 15+ completed residential communities',
+    label: 'Across 20+ delivered residential projects',
   },
   {
     num: '150',
@@ -69,8 +69,8 @@ export function AboutStorySection() {
             <p className="abt-story__body">
               Every community we plan and build follows strict HMDA and TG-RERA statutory norms,
               combining thoughtful architecture, Karimnagar red-brick RCC craftsmanship, and
-              punctual handovers. Across Kokapet, Narsingi, Manchirevula, Puppalguda, and Alkapur
-              Township, each home is planned for natural daylight, cross-ventilation, and lasting
+              punctual handovers. Across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda,
+              Manikonda, and Alkapur Township, each home is planned for natural daylight, cross-ventilation, and lasting
               structural integrity.
             </p>
             <p className="abt-story__body">

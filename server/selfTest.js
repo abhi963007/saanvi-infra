@@ -68,7 +68,7 @@ try {
   assert.equal(siteRes.status, 200);
   const siteData = await siteRes.json();
   assert.equal(siteData.company.name, 'Saanvi Infra Properties');
-  assert.equal(siteData.company.email, 'info@saanviproperties.com');
+  assert.equal(siteData.company.email, 'saanviinfrasales@gmail.com');
   assert.equal(siteData.pages.length, 6);
 
   const badContactRes = await fetch(`${baseUrl}/api/contact`, {
@@ -96,6 +96,28 @@ try {
   assert.equal(contactJson.ok, true);
   assert.ok(contactJson.id);
 
+  const badPartnerRes = await fetch(`${baseUrl}/api/channel-partner`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ firstName: 'A', consent: true }),
+  });
+  assert.equal(badPartnerRes.status, 400);
+
+  const goodPartnerRes = await fetch(`${baseUrl}/api/channel-partner`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      firstName: 'Ravi',
+      lastName: 'Reddy',
+      company: 'Reddy Realty',
+      email: 'ravi@example.com',
+      phone: '+91 90000 00000',
+      city: 'Hyderabad',
+      consent: true,
+    }),
+  });
+  assert.equal(goodPartnerRes.status, 201);
+
   const badNewsRes = await fetch(`${baseUrl}/api/newsletter`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -114,14 +136,17 @@ try {
   assert.ok(newsJson.id);
 
   const persisted = JSON.parse(fs.readFileSync(tempFile, 'utf8'));
-  assert.equal(persisted.contacts.length, 1);
+  assert.equal(persisted.contacts.length, 2);
   assert.equal(persisted.contacts[0].email, 'arjun@example.com');
+  assert.equal(persisted.contacts[1].company, 'Reddy Realty');
+  assert.match(persisted.contacts[1].interest, /^Channel Partner Registration/);
   assert.equal(persisted.newsletter.length, 1);
   assert.equal(persisted.newsletter[0].email, 'reader@example.com');
 
   const routesToCheck = [
     '/',
     '/about-us',
+    '/channel-partner',
     '/properties',
     '/projects',
     '/category/ongoing',

@@ -121,6 +121,7 @@ export const FOOTER_LINKS: { label: string; to: string }[] = [
   { label: 'Gallery', to: '/gallery' },
   { label: 'Blogs', to: '/blogs' },
   { label: 'Contact Us', to: '/contact-us' },
+  { label: 'Channel Partner', to: '/channel-partner' },
 ];
 
 export const FOOTER_CATEGORY_LINKS: { label: string; to: string }[] = [
@@ -147,8 +148,8 @@ export const SAANVI_CONTACT = {
   phoneSecondaryHref: 'tel:+919000111485',
   phoneProfile: '+91 99591 56093',
   phoneProfileHref: 'tel:+919959156093',
-  email: 'info@saanviproperties.com',
-  salesEmail: 'sales@saanviproperties.com',
+  email: 'saanviinfrasales@gmail.com',
+  salesEmail: 'saanviinfrasales@gmail.com',
   hours: 'Mon – Sun · 9:30 AM – 7:00 PM',
   whatsappPrimary: 'https://wa.link/c321dg',
   whatsappSecondary: 'https://wa.link/iqpim7',

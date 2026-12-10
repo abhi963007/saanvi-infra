@@ -34,11 +34,11 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     readTime: '6 min read',
     date: '2026',
     category: 'Architecture & Specs',
-    title: 'Inside Saanvi Altius: 15-Floor Signature 3 BHK Living',
+    title: 'Inside Saanvi Altius: 11-Floor Signature 3 BHK Living',
     summary:
-      'Explore the corner-plot architecture, clubhouse leisure decks, and 2,330–2,430 Sft floor plans behind Saanvi Infra Properties’ flagship residential launch.',
+      'Explore the corner-plot architecture, clubhouse leisure decks, and 2,440–2,800 Sft floor plans behind Saanvi Infra Properties’ flagship residential launch.',
     body: [
-      'Planned along 40 ft and 60 ft corner avenues in the Kokapet / Narsingi corridor, Saanvi Altius brings 80 exclusive 3 BHK residences ranging from 2,330 to 2,430 sq. ft.',
+      'Planned along 40 ft and 60 ft corner avenues in the Kokapet / Narsingi corridor, Saanvi Altius rises 11 floors with 88 exclusive 3 BHK residences ranging from 2,440 to 2,800 sq. ft.',
       'Every home is engineered for cross-ventilation, Vaastu alignment, expansive sit-out balconies, and zero wasted corridor space, complemented by swimming pool, gym, indoor games, and landscaped open greens.',
       'Backed by TG-RERA registration (P02400010511) and structural design by Udbhava Architects & Design G Engineers, Altius embodies our founding promise: Trust, It’s What We Build.',
     ],
@@ -68,10 +68,10 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     category: 'Architecture & Specs',
     title: 'Built to Endure: The 15 Material Brands Inside Every Saanvi Home',
     summary:
-      'Why Saanvi Infra Properties partners with UltraTech, Finolex, Jaquar, Grohe, Schindler, Legrand, and Asian Paints across every square foot.',
+      'Why Saanvi Infra Properties partners with UltraTech, Finolex, Grohe, Duravit, Schindler, Legrand, and Asian Paints across every square foot.',
     body: [
       'A lasting home starts with uncompromising structural and finishing partners. From UltraTech, Bharathi, and Penna cement with Shree and Radha TMT steel at the structural core, durability is engineered from foundation to terrace.',
-      'Inside each residence, residents experience Varmora & Qutone flooring, Jaquar, Grohe & Cera sanitaryware, Finolex wiring, Legrand modular switches, Schindler high-speed elevators, and Birla White & Asian Paints finishes.',
+      'Inside each residence, residents experience Varmora & Qutone flooring, Grohe & Duravit bathroom fittings, Finolex wiring, Legrand modular switches, Schindler high-speed elevators, and Birla White & Asian Paints finishes.',
       'Combined with experienced in-house supervision led by Founder Madhu Saddukuti and Partner Madhavi Saddikuti, our material standards ensure lasting value well beyond handover.',
     ],
     image: '/images/saanvi/pages/construction_hat_materials.jpg',
@@ -98,12 +98,12 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     readTime: '5 min read',
     date: '2026',
     category: 'Delivered Landmarks',
-    title: '13+ Years & 15 Completed Communities: A Record of On-Time Delivery',
+    title: '14+ Years & 20+ Delivered Projects: A Record of On-Time Delivery',
     summary:
-      'From Saanvi Aurelia and Sri Nilayam in Kokapet to Saanvi Avasa in Narsingi, look back at the communities entrusted to 500+ happy families.',
+      'From Saanvi Sri Nilayam in Kokapet and Saanvi Aurelia in Narsingi to Saanvi Avasa in Alkapuri, look back at the communities entrusted to 500+ happy families.',
     body: [
       'Since 2012, Saanvi Infra Properties has built its reputation on a straightforward principle: honor commitments on schedule and stand behind every brick laid.',
-      'Across 15 delivered landmarks—including Saanvi Aurelia, Saanvi Sri Nilayam, Saanvi Athena, Saanvi Auroville, and Saanvi Avasa—over 500 families now call our developments home.',
+      'Across 20+ delivered projects—including Saanvi Aurelia, Saanvi Sri Nilayam, Saanvi Athena, Saanvi Auroville, and Saanvi Avasa—over 500 families now call our developments home.',
       'With 600K+ sq. ft. delivered and 150K+ sq. ft. under active development, we invite you to meet existing residents and inspect our completed craftsmanship firsthand.',
     ],
     image: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',
