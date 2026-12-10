@@ -24,7 +24,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     body: [
       'Positioned beside Neopolis, the Outer Ring Road, and the Financial District, Kokapet and Narsingi have emerged as Hyderabad’s most sought-after residential destinations for families and professionals.',
       'Since 2012, Saanvi Infra Properties has delivered 15 residential projects across Kokapet, Narsingi, Manchirevula, and Alkapur Township—totaling over 600,000+ sq. ft. of completed space.',
-      'With flagship launches like Saanvi Altius (TG-RERA: P02400009567) alongside Avigna, Altrix, Anvaya, and Antalya, homeowners enjoy low-density neighborhood serenity paired with rapid workplace and airport connectivity.',
+      'With flagship launches like Saanvi Altius (TG-RERA: P02400010511) alongside Avigna, Altrix, Anvaya, and Antalya, homeowners enjoy low-density neighborhood serenity paired with rapid workplace and airport connectivity.',
     ],
     image: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
     srcSet: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp 1200w',
@@ -40,7 +40,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     body: [
       'Planned along 40 ft and 60 ft corner avenues in the Kokapet / Narsingi corridor, Saanvi Altius brings 80 exclusive 3 BHK residences ranging from 2,330 to 2,430 sq. ft.',
       'Every home is engineered for cross-ventilation, Vaastu alignment, expansive sit-out balconies, and zero wasted corridor space, complemented by swimming pool, gym, indoor games, and landscaped open greens.',
-      'Backed by TG-RERA registration (P02400009567) and structural design by Udbhava Architects & Design G Engineers, Altius embodies our founding promise: Trust, It’s What We Build.',
+      'Backed by TG-RERA registration (P02400010511) and structural design by Udbhava Architects & Design G Engineers, Altius embodies our founding promise: Trust, It’s What We Build.',
     ],
     image: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp',
     srcSet: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp 1200w',
@@ -55,7 +55,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'Every statutory verification step—from active TG-RERA registration IDs and HMDA sanctions to clean title documentation across West Hyderabad.',
     body: [
       'Confirming statutory compliance is essential before reserving an under-construction residence. Buyers should verify HMDA building sanctions alongside official Telangana RERA registration numbers.',
-      'Saanvi Infra Properties maintains transparent TG-RERA disclosures across our ongoing portfolio—including Saanvi Altius (P02400009567), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), Saanvi Antalya Homes (P02400007820 / P02400007869), and Saanvi Arena Homes (P02400008864).',
+      'Saanvi Infra Properties maintains transparent TG-RERA disclosures across our ongoing portfolio—including Saanvi Altius (P02400010511), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), Saanvi Antalya Homes (P02400007820 / P02400007869), and Saanvi Arena Homes (P02400008864).',
       'Visit our headquarters at Saanvi Sri Nilayam beside Allu Studios, Kokapet to review full approval dockets, floor plans, and clear legal titles with our advisory team.',
     ],
     image: '/images/saanvi/pages/get-a-quote.jpg',

@@ -433,10 +433,10 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     sublabel: 'Delivered Jun 2024 · 2 Blocks',
     scale: '40 Residences across 2 Blocks in Alkapur Township',
     handover: 'Delivered (June 2024)',
-    rera: 'TG-RERA: P02400006216',
+    rera: 'TG-RERA: P02400006216 / P02400006399',
     overview:
       'Completed and occupied 2-block apartment project in Alkapur Township with 40 well-proportioned 2 & 3 BHK homes.',
-    highlights: ['Delivered Jun 2024', '40 Homes · 2 Blocks', '1,360 – 1,605 Sft', 'TG-RERA: P02400006216'],
+    highlights: ['Delivered Jun 2024', '40 Homes · 2 Blocks', '1,360 – 1,605 Sft', 'TG-RERA: P02400006216 / 06399'],
     slides: [
       s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp'),
       s('/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-top-view.webp'),
