@@ -1,35 +1,29 @@
 interface SaanviLogoProps {
+  /** 'light' = logo for dark backgrounds (white wordmark); 'dark' = full-colour logo for light backgrounds. */
   variant?: 'dark' | 'light';
+  /** Compact (navbar) uses the version without the tagline so it stays readable at small sizes. */
   compact?: boolean;
 }
 
-/** Official logo image, the same file used on saanviproperties.com (white background JPG). */
-export const SAANVI_LOGO_SRC = '/images/saanvi/brand/saanvi-properties-logo.jpg';
-const LOGO_WIDTH = 493;
-const LOGO_HEIGHT = 158;
+const BASE = '/images/saanvi/brand';
+const LOGOS = {
+  color: { src: `${BASE}/saanvi-logo-color.png`, ratio: 1200 / 380 },
+  white: { src: `${BASE}/saanvi-logo-white.png`, ratio: 1200 / 380 },
+  whiteCompact: { src: `${BASE}/saanvi-logo-white-notagline.png`, ratio: 1200 / 290 },
+} as const;
 
-/**
- * Renders the official Saanvi Infra Properties logo image unchanged. The JPG has a
- * white background, so on dark surfaces it sits on a white rounded badge.
- */
+/** Official Saanvi Infra Properties logo, transparent PNG versions of the original artwork. */
 export function SaanviLogo({ variant = 'dark', compact = false }: SaanviLogoProps) {
-  const height = compact ? 40 : 60;
-  const onDark = variant === 'light';
+  const logo = variant === 'light' ? (compact ? LOGOS.whiteCompact : LOGOS.white) : LOGOS.color;
+  const height = compact ? 34 : 58;
 
   return (
-    <span
-      className="inline-flex items-center select-none"
-      style={
-        onDark
-          ? { background: '#ffffff', borderRadius: compact ? 10 : 12, padding: compact ? '3px 8px' : '6px 12px', lineHeight: 0 }
-          : { lineHeight: 0 }
-      }
-    >
+    <span className="inline-flex items-center select-none" style={{ lineHeight: 0 }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={SAANVI_LOGO_SRC}
+        src={logo.src}
         alt="Saanvi Infra Properties"
-        width={Math.round((height * LOGO_WIDTH) / LOGO_HEIGHT)}
+        width={Math.round(height * logo.ratio)}
         height={height}
         style={{ height, width: 'auto', display: 'block' }}
         decoding="async"
