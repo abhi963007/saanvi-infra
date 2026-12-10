@@ -132,8 +132,8 @@
     justify-content: center;
     border-radius: 9999px;
     border: 1px solid rgba(255, 255, 255, 0.72);
-    background-color: rgba(255, 255, 255, 0.06);
-    padding: 7px 22px;
+    background-color: #ffffff;
+    padding: 3px 16px;
     text-decoration: none;
     flex-shrink: 0;
     transition:
@@ -145,7 +145,7 @@
   .lp-logo-pill:hover {
     transform: scale(0.96);
     border-color: #b88848;
-    background-color: rgba(184, 136, 72, 0.16);
+    background-color: #ffffff;
   }
 
   .lp-logo-pill:focus-visible {
