@@ -8,13 +8,17 @@ interface SaanviLogoProps {
 const BASE = '/images/saanvi/brand';
 const LOGOS = {
   color: { src: `${BASE}/saanvi-logo-color.png`, ratio: 1200 / 380 },
+  colorCompact: { src: `${BASE}/saanvi-logo-color-notagline.png`, ratio: 1200 / 290 },
   white: { src: `${BASE}/saanvi-logo-white.png`, ratio: 1200 / 380 },
   whiteCompact: { src: `${BASE}/saanvi-logo-white-notagline.png`, ratio: 1200 / 290 },
 } as const;
 
 /** Official Saanvi Infra Properties logo, transparent PNG versions of the original artwork. */
 export function SaanviLogo({ variant = 'dark', compact = false }: SaanviLogoProps) {
-  const logo = variant === 'light' ? (compact ? LOGOS.whiteCompact : LOGOS.white) : LOGOS.color;
+  const logo =
+    variant === 'light'
+      ? compact ? LOGOS.whiteCompact : LOGOS.white
+      : compact ? LOGOS.colorCompact : LOGOS.color;
   const height = compact ? 34 : 58;
 
   return (

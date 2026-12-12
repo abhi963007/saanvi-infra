@@ -57,11 +57,11 @@
 .lp-pill-bar {
   pointer-events: auto;
   border-radius: 9999px;
-  background-color: rgba(15, 39, 68, 0.56);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(250, 245, 234, 0.9);
+  border: 1px solid rgba(184, 136, 72, 0.32);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
-  box-shadow: 0 12px 32px rgba(10, 22, 38, 0.18);
+  box-shadow: 0 12px 32px rgba(15, 39, 68, 0.16);
   animation: lpPillExpandFromCenter 0.78s cubic-bezier(0.16, 1, 0.3, 1);
   transform-origin: center center;
   transition:
@@ -72,9 +72,9 @@
 
 .main-header.lp-header.is-scrolled .lp-pill-bar,
 .main-header.lp-header.is-past-hero .lp-pill-bar {
-  background-color: rgba(15, 39, 68, 0.9);
-  border-color: rgba(184, 136, 72, 0.38);
-  box-shadow: 0 14px 36px rgba(15, 39, 68, 0.25);
+  background-color: rgba(250, 245, 234, 0.97);
+  border-color: rgba(184, 136, 72, 0.45);
+  box-shadow: 0 14px 36px rgba(15, 39, 68, 0.18);
 }
 
 .lp-desktop-nav {
@@ -131,8 +131,8 @@
     align-items: center;
     justify-content: center;
     border-radius: 9999px;
-    border: 1px solid rgba(255, 255, 255, 0.72);
-    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(184, 136, 72, 0.55);
+    background-color: #ffffff;
     padding: 7px 22px;
     text-decoration: none;
     flex-shrink: 0;
@@ -145,7 +145,8 @@
   .lp-logo-pill:hover {
     transform: scale(0.96);
     border-color: #b88848;
-    background-color: rgba(184, 136, 72, 0.16);
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(184, 136, 72, 0.22);
   }
 
   .lp-logo-pill:focus-visible {
@@ -162,7 +163,7 @@
     font-size: 14.5px;
     font-weight: 400;
     letter-spacing: 0.015em;
-    color: rgba(255, 255, 255, 0.92);
+    color: #0f2744;
     text-decoration: none;
     white-space: nowrap;
     padding: 6px 2px;
@@ -178,8 +179,8 @@
   .lp-header .desktop-nav-link:hover,
   .lp-header .desktop-nav-link.w--current,
   .lp-header .nav-dropdown-trigger.is-open {
-    color: #ffffff;
-    border-bottom-color: #e2b87d;
+    color: #0f2744;
+    border-bottom-color: #b88848;
   }
 
   /* Keep hamburger hidden on desktop at all scroll positions */
@@ -424,9 +425,9 @@
   width: 44px;
   height: 44px;
   border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  background-color: #ffffff;
+  border: 1px solid rgba(184, 136, 72, 0.5);
+  box-shadow: 0 4px 14px rgba(15, 39, 68, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -466,7 +467,7 @@
   height: 2px !important;
   margin: 0 !important;
   padding: 0 !important;
-  background-color: #ffffff !important;
+  background-color: #0f2744 !important;
   border-radius: 2px !important;
   transition:
     transform 0.4s cubic-bezier(0.76, 0, 0.24, 1),

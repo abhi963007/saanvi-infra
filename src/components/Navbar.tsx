@@ -303,7 +303,7 @@ export function Navbar() {
               aria-label="Saanvi Infra Properties Home"
               className={`lp-logo-pill${isHome ? ' w--current' : ''}`}
             >
-              <SaanviLogo variant="light" compact />
+              <SaanviLogo variant="dark" compact />
             </Link>
 
             <div className="lp-nav-group lp-nav-group--right">
@@ -317,7 +317,7 @@ export function Navbar() {
             aria-label="Saanvi Infra Properties Home"
             className={`lp-mobile-logo${isHome ? ' w--current' : ''}`}
           >
-            <SaanviLogo variant="light" compact />
+            <SaanviLogo variant="dark" compact />
           </Link>
 
           <div className="header-btn-box">
