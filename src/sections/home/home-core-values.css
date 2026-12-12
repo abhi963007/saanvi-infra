@@ -92,13 +92,14 @@
 
 .cv-title {
   margin: 0;
-  font-family: "Cormorant SC", Georgia, serif;
-  font-weight: 500;
-  font-size: clamp(40px, 6.2vw, 96px);
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  font-size: clamp(30px, 4.65vw, 72px);
   line-height: 1.02;
-  letter-spacing: 0.01em;
+  letter-spacing: var(--heading-tracking);
   color: #fff;
   text-shadow: 0 6px 30px rgba(8, 20, 38, 0.45);
+  text-transform: var(--heading-transform);
 }
 
 .cv-lead {
@@ -203,13 +204,14 @@
 
 .cv-heading {
   margin: 0;
-  font-family: "Cormorant SC", Georgia, serif;
-  font-weight: 500;
-  font-size: clamp(26px, 10cqw, 88px);
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  font-size: clamp(19.5px, 7.5cqw, 66px);
   line-height: 1.08;
-  letter-spacing: 0;
+  letter-spacing: var(--heading-tracking);
   white-space: nowrap;
   color: #fff;
+  text-transform: var(--heading-transform);
 }
 
 .cv-small-img {

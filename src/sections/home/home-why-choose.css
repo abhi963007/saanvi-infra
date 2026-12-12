@@ -147,14 +147,14 @@
 
 .home-why-title {
   margin: 0;
-  font-family: "Cormorant SC", Georgia, serif;
-  font-weight: 500;
-  font-size: clamp(34px, 3.6vw, 58px);
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight);
+  font-size: clamp(25.5px, 2.7vw, 43.5px);
   line-height: 1.04;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   color: #fff;
-  max-width: 11em;
+  max-width: 16em;
   text-shadow: 0 4px 22px rgba(8, 20, 38, 0.4);
   transform-origin: 0 100%;
   transition: opacity 0.7s ease 0.35s, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.2s,
@@ -262,7 +262,7 @@
     display: none;
   }
   .home-why-title {
-    font-size: clamp(28px, 8vw, 38px);
+    font-size: clamp(21px, 6vw, 28.5px);
     max-width: 100%;
   }
   .home-why-item:not(.is-open) .home-why-title {
@@ -301,12 +301,12 @@
   left: 36px;
   bottom: 32px;
   z-index: 1;
-  font-family: "Cormorant SC", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: clamp(18px, 1.5vw, 22px);
-  font-weight: 500;
+  font-weight: var(--heading-weight);
   line-height: 1.1;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   color: #fff;
   white-space: nowrap;
   pointer-events: none;
@@ -358,12 +358,13 @@
   font-size: 28px;
 }
 .home-why-eyebrow-label {
-  font-family: "Cormorant SC", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: clamp(24px, 2.2vw, 34px);
-  font-weight: 500;
-  letter-spacing: 0.06em;
+  font-weight: var(--heading-weight);
+  letter-spacing: var(--heading-tracking);
   line-height: 1;
   text-shadow: 0 3px 18px rgba(8, 20, 38, 0.45);
+  text-transform: var(--heading-transform);
 }
 @media screen and (max-width: 767px) {
   .home-why-num {

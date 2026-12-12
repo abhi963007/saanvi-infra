@@ -80,13 +80,14 @@
 }
 
 .legal-intro-heading {
-  font-family: Rubik, sans-serif !important;
-  font-size: clamp(1.45rem, 2.5vw, 1.9rem) !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.015em !important;
+  font-family: var(--font-heading) !important;
+  font-size: clamp(1.1rem, 1.88vw, 1.42rem) !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.25 !important;
   color: #0f2238 !important;
   margin: 0 0 12px !important;
+  text-transform: var(--heading-transform);
 }
 
 .legal-intro-text {
@@ -129,13 +130,14 @@
 }
 
 .legal-clause-title {
-  font-family: Rubik, sans-serif !important;
+  font-family: var(--font-heading) !important;
   font-size: 1.15rem !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.015em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.3 !important;
   color: #0f2238 !important;
   margin: 0 0 8px !important;
+  text-transform: var(--heading-transform);
 }
 
 .legal-clause-body {
@@ -170,13 +172,14 @@
 }
 
 .legal-contact-title {
-  font-family: Rubik, sans-serif !important;
+  font-family: var(--font-heading) !important;
   font-size: clamp(1.2rem, 2.1vw, 1.5rem) !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.015em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.25 !important;
   color: #ffffff !important;
   margin: 0 0 8px !important;
+  text-transform: var(--heading-transform);
 }
 
 .legal-contact-meta {

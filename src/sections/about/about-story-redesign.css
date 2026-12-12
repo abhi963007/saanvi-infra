@@ -59,13 +59,14 @@
 
 .abt-story__heading {
   margin: 0 !important;
-  font-family: "Cormorant SC", "Cormorant Garamond", Georgia, serif !important;
-  font-size: clamp(36px, 4.2vw, 60px) !important;
-  font-weight: 500 !important;
+  font-family: var(--font-heading) !important;
+  font-size: clamp(27px, 3.15vw, 45px) !important;
+  font-weight: var(--heading-weight) !important;
   line-height: 1.06 !important;
-  letter-spacing: 0 !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: #0f2744 !important;
   text-wrap: balance;
+  text-transform: var(--heading-transform);
 }
 
 .abt-story__lead {
@@ -147,11 +148,13 @@
 }
 .abt-story__value-title {
   margin: 0 0 12px !important;
-  font-family: "Cormorant SC", "Cormorant Garamond", Georgia, serif !important;
-  font-size: clamp(26px, 2.2vw, 32px) !important;
-  font-weight: 500 !important;
+  font-family: var(--font-heading) !important;
+  font-size: clamp(19.5px, 1.65vw, 24px) !important;
+  font-weight: var(--heading-weight) !important;
   line-height: 1.1 !important;
   color: #0f2744 !important;
+  text-transform: var(--heading-transform);
+  letter-spacing: var(--heading-tracking);
 }
 .abt-story__value-text {
   margin: 0;

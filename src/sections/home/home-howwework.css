@@ -67,14 +67,15 @@
 
 /* Step Title */
 .hww-step-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: 1.15rem !important;
-  font-weight: 600 !important;
+  font-weight: var(--heading-weight) !important;
   color: #1c1c1a !important;
   margin: 0 !important;
   line-height: 1.3 !important;
-  letter-spacing: -0.02rem !important;
+  letter-spacing: var(--heading-tracking) !important;
   transition: color 0.3s ease !important;
+  text-transform: var(--heading-transform);
 }
 
 .hww-step-card:hover .hww-step-title {

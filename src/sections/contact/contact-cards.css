@@ -90,13 +90,14 @@
 }
 
 .contact-page-section .contact-aside-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
-  font-size: clamp(26px, 2.5vw, 34px) !important;
-  font-weight: 400 !important;
+  font-family: var(--font-heading) !important;
+  font-size: clamp(19.5px, 1.88vw, 25.5px) !important;
+  font-weight: var(--heading-weight) !important;
   line-height: 1.18 !important;
-  letter-spacing: -0.02em !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: #ffffff !important;
   margin: 0 0 14px 0 !important;
+  text-transform: var(--heading-transform);
 }
 
 .contact-page-section .contact-aside-desc {
@@ -489,12 +490,13 @@
 }
 
 .contact-page-section .contact-map-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: 22px !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.015em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: var(--dark-two, #1c1c1a) !important;
   margin: 0 !important;
+  text-transform: var(--heading-transform);
 }
 
 .contact-page-section .contact-map-subtitle {
@@ -701,13 +703,14 @@
 }
 
 .contact-page-section .contact-office-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: 20px !important;
-  font-weight: 500 !important;
-  letter-spacing: -0.01em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: var(--dark-two, #1c1c1a) !important;
   margin: 4px 0 0 0 !important;
   line-height: 1.25 !important;
+  text-transform: var(--heading-transform);
 }
 
 .contact-page-section .contact-office-address {

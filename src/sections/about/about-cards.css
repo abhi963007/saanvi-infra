@@ -162,12 +162,13 @@
 }
 
 .about-process-section .process-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
-  font-weight: 500 !important;
-  letter-spacing: -0.015em !important;
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.35 !important;
   color: #111827 !important;
   transition: color 0.25s ease !important;
+  text-transform: var(--heading-transform);
 }
 
 .about-process-section .process-box:hover .process-title {
@@ -235,12 +236,13 @@
 }
 
 .about-process-section .process-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
-  font-weight: 500 !important;
-  letter-spacing: -0.015em !important;
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.35 !important;
   color: #111827 !important;
   transition: color 0.25s ease !important;
+  text-transform: var(--heading-transform);
 }
 
 .about-process-section .process-box:hover .process-title {

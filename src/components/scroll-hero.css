@@ -90,12 +90,12 @@
   padding: 12px 24px;
   max-width: min(92vw, 760px);
   text-align: center;
-  font-family: var(--_font-family---primary-font, "Cormorant SC", Georgia, serif);
-  font-size: clamp(32px, 4.8vw, 64px);
-  font-weight: 400;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3.6vw, 48px);
+  font-weight: var(--heading-weight);
   line-height: 1.1;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   color: #ffffff;
   text-shadow:
     0 2px 18px rgba(8, 16, 28, 0.72),

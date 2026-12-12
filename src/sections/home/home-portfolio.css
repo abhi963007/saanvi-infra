@@ -131,14 +131,15 @@
 }
 
 .portfolio-cat-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: 1.15rem !important;
-  font-weight: 500 !important;
+  font-weight: var(--heading-weight) !important;
   color: #1c1c1a !important;
   margin: 0 !important;
   line-height: 1.35 !important;
-  letter-spacing: -0.015em !important;
+  letter-spacing: var(--heading-tracking) !important;
   transition: color 0.3s ease !important;
+  text-transform: var(--heading-transform);
 }
 
 .portfolio-cat-card:hover .portfolio-cat-title {
@@ -348,12 +349,12 @@
 
 .hero-luxury-headline {
   margin: 0;
-  font-family: "Cormorant SC", "Cinzel", Georgia, serif;
-  font-size: clamp(32px, 4vw, 68px);
-  font-weight: 400;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3vw, 51px);
+  font-weight: var(--heading-weight);
   line-height: 1.08;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   white-space: normal;
   text-wrap: balance;
   background: linear-gradient(
@@ -467,12 +468,13 @@
 .hero-end-title {
   margin: 0 !important;
   padding: 0 !important;
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: clamp(20px, 1.5vw, 24px) !important;
-  font-weight: 500 !important;
+  font-weight: var(--heading-weight) !important;
   line-height: 1.18 !important;
-  letter-spacing: -0.02em !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: #0f2238 !important;
+  text-transform: var(--heading-transform);
 }
 
 .hero-end-title-link {
@@ -623,7 +625,7 @@
   }
 
   .hero-luxury-headline {
-    font-size: clamp(24px, 3.3vw, 34px);
+    font-size: clamp(18px, 2.47vw, 25.5px);
   }
 
   .hero-luxury-divider {
@@ -647,7 +649,7 @@
   }
 
   .hero-luxury-headline {
-    font-size: clamp(26px, 7.6vw, 38px);
+    font-size: clamp(19.5px, 5.7vw, 28.5px);
   }
 
   .hero-luxury-subtitle {
@@ -750,12 +752,13 @@
 
 .hero-lead-title {
   margin: 0;
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif);
-  font-size: 26px;
-  font-weight: 500;
+  font-family: var(--font-heading);
+  font-size: 19.5px;
+  font-weight: var(--heading-weight);
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--heading-tracking);
   color: #0f2238;
+  text-transform: var(--heading-transform);
 }
 
 .hero-lead-subtitle {
@@ -854,10 +857,12 @@
 
 .hero-lead-success-title {
   margin: 0;
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif);
+  font-family: var(--font-heading);
   font-size: 18px;
-  font-weight: 500;
+  font-weight: var(--heading-weight);
   color: #183860;
+  text-transform: var(--heading-transform);
+  letter-spacing: var(--heading-tracking);
 }
 
 .hero-lead-success-desc {
@@ -932,12 +937,12 @@
 .hero-luxury-headline {
   display: flex;
   flex-direction: column;
-  font-family: "Cormorant Garamond", "Cormorant SC", Georgia, serif;
-  font-size: clamp(64px, 8.6vw, 148px);
-  font-weight: 500;
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 6.45vw, 111px);
+  font-weight: var(--heading-weight);
   line-height: 0.9;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   background: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
@@ -1014,12 +1019,12 @@
 }
 
 .hero-end-title {
-  font-family: "Lato", "Inter Tight", sans-serif !important;
+  font-family: var(--font-heading) !important;
   font-variant: normal !important;
-  text-transform: none !important;
+  text-transform: var(--heading-transform) !important;
   font-size: clamp(20px, 1.5vw, 24px) !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.01em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   color: #ffffff !important;
 }
 
@@ -1078,7 +1083,7 @@
   }
 
   .hero-luxury-headline {
-    font-size: clamp(52px, 16vw, 72px);
+    font-size: clamp(39px, 12vw, 54px);
   }
 
   .hero-luxury-subtitle {
@@ -1140,12 +1145,12 @@
   align-items: baseline;
   gap: 0.26em;
   width: 100%;
-  font-size: clamp(60px, 9.4vw, 190px);
-  font-weight: 500;
+  font-size: clamp(45px, 7.05vw, 142.5px);
+  font-weight: var(--heading-weight);
   line-height: 0.95;
-  letter-spacing: 0;
+  letter-spacing: var(--heading-tracking);
   white-space: nowrap;
-  text-transform: uppercase;
+  text-transform: var(--heading-transform);
   color: #fff;
   text-shadow: 0 6px 40px rgba(0, 0, 0, 0.3);
 }
@@ -1177,7 +1182,7 @@
     flex-direction: column;
     align-items: center;
     gap: 0;
-    font-size: clamp(54px, 19vw, 100px);
+    font-size: clamp(40.5px, 14.25vw, 75px);
     line-height: 0.92;
   }
 }

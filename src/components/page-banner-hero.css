@@ -137,12 +137,12 @@
 .page-hero__title {
   margin: 0;
   color: #ffffff;
-  font-family: var(--_font-family---primary-font, "Cormorant SC", Georgia, serif);
+  font-family: var(--font-heading);
   font-size: clamp(48px, 9.2vw, 138px);
-  font-weight: 400;
+  font-weight: var(--heading-weight);
   line-height: 0.98;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  letter-spacing: var(--heading-tracking);
+  text-transform: var(--heading-transform);
   text-shadow: 0 6px 28px rgba(10, 18, 30, 0.38);
   animation: lpHeroTitleRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
 }

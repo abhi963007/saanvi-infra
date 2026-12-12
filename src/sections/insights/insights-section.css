@@ -99,15 +99,16 @@
 }
 
 .blog-box .blog-title {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--font-heading) !important;
   font-size: 1.2rem !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.01em !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.4 !important;
   color: #1c1c1a !important;
   margin-bottom: 0 !important;
   flex-grow: 1 !important;
   transition: color 0.25s ease !important;
+  text-transform: var(--heading-transform);
 }
 
 .blog-box:hover .blog-title {
@@ -617,13 +618,14 @@
 }
 
 .ins-more-heading {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
-  font-size: clamp(1.35rem, 2.2vw, 1.85rem) !important;
-  font-weight: 400 !important;
-  letter-spacing: -0.015em !important;
+  font-family: var(--font-heading) !important;
+  font-size: clamp(1.1rem, 1.65vw, 1.39rem) !important;
+  font-weight: var(--heading-weight) !important;
+  letter-spacing: var(--heading-tracking) !important;
   line-height: 1.22 !important;
   color: #1c1c1a !important;
   margin: 0 0 24px !important;
+  text-transform: var(--heading-transform);
 }
 
 .ins-reader__actions {
