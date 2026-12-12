@@ -11,7 +11,7 @@
   --color-body: #444444;
   --font-sans: "Lato", "Inter Tight", sans-serif;
   /* Keep in sync with --font-heading in :root below (Tailwind `font-display` = heading font). */
-  --font-display: "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
+  --font-display: "Michroma", "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
 }
 
 :root {
@@ -23,15 +23,18 @@
   --_font-weight---regular: 400;
   /*
    * Shared heading typography (single source of truth).
-   * Approximates the small "INFRA PROPERTIES" lettering in the Saanvi logo:
-   * wide, uppercase, geometric sans. Montserrat Medium is the closest
-   * open-licence (SIL OFL) match — an approximation, NOT a verified original.
+   * Matches the small "INFRA PROPERTIES" lettering in the Saanvi logo: an extended
+   * (very wide), uppercase sans with squared-round bowls. Michroma (SIL OFL, Google
+   * Fonts) is the closest open-licence match found — an APPROXIMATION, not a verified
+   * original. Michroma ships one weight, so a hairline text-stroke adds the logo's
+   * medium stroke weight without faux-bold or CSS stretching.
    */
-  --font-heading: "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
-  --heading-weight: 500;
+  --font-heading: "Michroma", "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
+  --heading-weight: 400;
   --heading-transform: uppercase;
-  --heading-tracking: 0.08em;
-  --heading-tracking-tight: 0.04em;
+  --heading-tracking: 0.02em;
+  --heading-tracking-tight: 0.01em;
+  --heading-stroke: 0.022em;
   --_font-family---primary-font: var(--font-heading);
   --_font-size---h1: 56px;
   --_line-height---small: 115%;
@@ -172,7 +175,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   h2 {
   font-family: var(--font-heading);
@@ -185,7 +189,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   h3 {
   font-family: var(--font-heading);
@@ -198,7 +203,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   h4 {
   font-family: var(--font-heading);
@@ -211,7 +217,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   h5 {
   font-family: var(--font-heading);
@@ -224,7 +231,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   h6 {
   font-family: var(--font-heading);
@@ -237,7 +245,8 @@
     overflow-wrap: break-word;
     margin-top: 0;
     margin-bottom: 10px;
-  }
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
 
   p {
   font-family: var(--_font-family---secondary-font);
@@ -1033,6 +1042,7 @@ margin-bottom: var(--_layout---spacing--24);
   color: var(--light);
   font-size: var(--_font-size---h6);
   line-height: var(--_line-height---medium);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .main-footer {
@@ -1472,6 +1482,7 @@ margin-bottom: var(--_layout---spacing--0);
   color: var(--dark-two);
   font-size: var(--_font-size---h5);
   line-height: var(--_line-height---medium);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .work-icon-box {

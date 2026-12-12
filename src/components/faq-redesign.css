@@ -70,6 +70,7 @@
   color: #0f2744;
   text-wrap: balance;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .fqx-heading em {
   font-style: normal;
@@ -158,6 +159,7 @@
   color: #0f2744;
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s ease;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .fqx-trigger:hover .fqx-q {
   transform: translateX(6px);

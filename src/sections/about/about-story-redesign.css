@@ -67,6 +67,7 @@
   color: #0f2744 !important;
   text-wrap: balance;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-story__lead {
@@ -155,6 +156,7 @@
   color: #0f2744 !important;
   text-transform: var(--heading-transform);
   letter-spacing: var(--heading-tracking);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .abt-story__value-text {
   margin: 0;

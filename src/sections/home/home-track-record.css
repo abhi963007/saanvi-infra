@@ -91,6 +91,7 @@
   letter-spacing: var(--heading-tracking);
   color: #0f2744;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .tr-line-mask {
   display: block;

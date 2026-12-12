@@ -111,6 +111,7 @@
   color: #0f2744 !important;
   margin: 4px 0 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-founder__subtitle {

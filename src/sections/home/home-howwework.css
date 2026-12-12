@@ -76,6 +76,7 @@
   letter-spacing: var(--heading-tracking) !important;
   transition: color 0.3s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hww-step-card:hover .hww-step-title {

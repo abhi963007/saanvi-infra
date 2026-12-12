@@ -98,6 +98,7 @@
   color: #ffffff !important;
   margin: 0 0 14px 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-aside-desc {
@@ -497,6 +498,7 @@
   color: var(--dark-two, #1c1c1a) !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-map-subtitle {
@@ -608,7 +610,7 @@
 }
 
 .contact-page-section .contact-directory-primary {
-  font-family: var(--_font-family---primary-font, Rubik, sans-serif) !important;
+  font-family: var(--_font-family---secondary-font, "Lato", sans-serif) !important;
   font-size: 19px !important;
   font-weight: 400 !important;
   letter-spacing: -0.01em !important;
@@ -711,6 +713,7 @@
   margin: 4px 0 0 0 !important;
   line-height: 1.25 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-office-address {

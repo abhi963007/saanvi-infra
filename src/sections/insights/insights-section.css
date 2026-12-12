@@ -109,6 +109,7 @@
   flex-grow: 1 !important;
   transition: color 0.25s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .blog-box:hover .blog-title {
@@ -626,6 +627,7 @@
   color: #1c1c1a !important;
   margin: 0 0 24px !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .ins-reader__actions {

@@ -199,6 +199,7 @@
   margin-bottom: 8px !important;
   transition: color 0.2s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .home-properties-section .property-box:hover .property-name {
@@ -1098,6 +1099,7 @@
   text-transform: var(--heading-transform);
   letter-spacing: var(--heading-tracking);
   overflow-wrap: anywhere;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .home-proj-logo-img {
@@ -1120,6 +1122,7 @@
   color: #183860;
   line-height: 1.25;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .home-proj-logo-sub {

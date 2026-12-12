@@ -71,6 +71,7 @@
   text-transform: var(--heading-transform);
   font-variant: normal;
   color: #fff;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .lm-grid {
@@ -145,6 +146,7 @@
   letter-spacing: var(--heading-tracking);
   text-transform: var(--heading-transform);
   color: #0f2744;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .lm-route {
   margin: 5px 0 0;

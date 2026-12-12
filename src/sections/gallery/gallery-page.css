@@ -79,6 +79,7 @@
   color: #1c1c1a !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .gal-subtitle {
@@ -299,6 +300,7 @@
   color: #ffffff !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .gal-card__sub {
@@ -348,6 +350,7 @@
   color: #ffffff !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .gal-cta__text {
@@ -487,6 +490,7 @@
   margin: 0 0 2px !important;
   text-transform: var(--heading-transform);
   letter-spacing: var(--heading-tracking);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .gal-lightbox__sub {
@@ -1038,6 +1042,7 @@
   font-weight: var(--heading-weight) !important;
   letter-spacing: var(--heading-tracking) !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .gal-cta__kicker {
   color: #e7c98a;

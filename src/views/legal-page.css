@@ -88,6 +88,7 @@
   color: #0f2238 !important;
   margin: 0 0 12px !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-intro-text {
@@ -138,6 +139,7 @@
   color: #0f2238 !important;
   margin: 0 0 8px !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-clause-body {
@@ -180,6 +182,7 @@
   color: #ffffff !important;
   margin: 0 0 8px !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-contact-meta {

@@ -169,6 +169,7 @@
   color: #111827 !important;
   transition: color 0.25s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .about-process-section .process-box:hover .process-title {
@@ -243,6 +244,7 @@
   color: #111827 !important;
   transition: color 0.25s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .about-process-section .process-box:hover .process-title {

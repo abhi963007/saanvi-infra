@@ -178,6 +178,7 @@ export function WebflowScripts() {
             'Cormorant SC:300,400,500,600',
             'Lato:300,400,700',
             'Montserrat:400,500',
+            'Michroma:400',
           ],
         },
       });

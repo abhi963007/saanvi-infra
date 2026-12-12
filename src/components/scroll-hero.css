@@ -103,6 +103,7 @@
   opacity: 0;
   visibility: hidden;
   will-change: opacity, transform;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .scroll-hero__content {

@@ -230,6 +230,7 @@
   color: #1c1c1a !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .prop-detail__overview {
@@ -350,6 +351,7 @@
   color: #1c1c1a !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .prop-detail__plans-hint {
@@ -625,6 +627,7 @@
   color: #1c1c1a !important;
   margin: 4px 0 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .prop-carousel__arrows {

@@ -80,6 +80,7 @@
   text-align: center !important;
   margin: 0 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-process__sub {
@@ -264,6 +265,7 @@
   margin: 0 !important;
   line-height: 1.25 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-process__card-text {

@@ -63,6 +63,7 @@
   letter-spacing: var(--heading-tracking) !important;
   color: #1c1c1a !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .faq-sec__lead {
@@ -125,6 +126,7 @@
   letter-spacing: var(--heading-tracking) !important;
   color: #1c1c1a !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .faq-sec__aside-text {
@@ -233,6 +235,7 @@
   letter-spacing: var(--heading-tracking);
   color: #1c1c1a;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .faq-sec__toggle-icon {

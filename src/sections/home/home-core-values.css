@@ -100,6 +100,7 @@
   color: #fff;
   text-shadow: 0 6px 30px rgba(8, 20, 38, 0.45);
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .cv-lead {
@@ -212,6 +213,7 @@
   white-space: nowrap;
   color: #fff;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .cv-small-img {

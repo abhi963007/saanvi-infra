@@ -140,6 +140,7 @@
   letter-spacing: var(--heading-tracking) !important;
   transition: color 0.3s ease !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .portfolio-cat-card:hover .portfolio-cat-title {
@@ -371,6 +372,7 @@
   background-clip: text;
   color: transparent;
   filter: drop-shadow(0 2px 12px rgba(255, 246, 224, 0.48));
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-luxury-divider {
@@ -475,6 +477,7 @@
   letter-spacing: var(--heading-tracking) !important;
   color: #0f2238 !important;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-end-title-link {
@@ -759,6 +762,7 @@
   letter-spacing: var(--heading-tracking);
   color: #0f2238;
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-lead-subtitle {
@@ -863,6 +867,7 @@
   color: #183860;
   text-transform: var(--heading-transform);
   letter-spacing: var(--heading-tracking);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-lead-success-desc {
@@ -949,6 +954,7 @@
   color: #ffffff;
   filter: none;
   text-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-luxury-headline-accent {
@@ -1026,6 +1032,7 @@
   font-weight: var(--heading-weight) !important;
   letter-spacing: var(--heading-tracking) !important;
   color: #ffffff !important;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .hero-end-title-link:hover {

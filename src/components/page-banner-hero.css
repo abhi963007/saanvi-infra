@@ -145,6 +145,7 @@
   text-transform: var(--heading-transform);
   text-shadow: 0 6px 28px rgba(10, 18, 30, 0.38);
   animation: lpHeroTitleRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .page-hero__title--project {

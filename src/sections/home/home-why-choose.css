@@ -159,6 +159,7 @@
   transform-origin: 0 100%;
   transition: opacity 0.7s ease 0.35s, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.2s,
     font-size 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 /* description + button only while open; fixed width so text never reflows mid-animation */
@@ -314,6 +315,7 @@
   transform: translateY(100%) rotate(0deg);
   opacity: 0;
   transition: opacity 0.4s ease, transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .home-why-item:not(.is-open) .home-why-label {
@@ -359,19 +361,20 @@
 }
 .home-why-eyebrow-label {
   font-family: var(--font-heading);
-  font-size: clamp(24px, 2.2vw, 34px);
+  font-size: clamp(16px, 2.2vw, 34px);
   font-weight: var(--heading-weight);
   letter-spacing: var(--heading-tracking);
   line-height: 1;
   text-shadow: 0 3px 18px rgba(8, 20, 38, 0.45);
   text-transform: var(--heading-transform);
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 @media screen and (max-width: 767px) {
   .home-why-num {
     font-size: 24px;
   }
   .home-why-eyebrow-label {
-    font-size: 22px;
+    font-size: clamp(14px, 5vw, 22px);
   }
 }
 .home-why-eyebrow {

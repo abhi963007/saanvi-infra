@@ -114,7 +114,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&family=Cormorant+SC:wght@300;400;500;600&family=Lato:wght@300;400;700&family=Limelight&family=Montserrat:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&family=Cormorant+SC:wght@300;400;500;600&family=Lato:wght@300;400;700&family=Limelight&family=Michroma&family=Montserrat:wght@400;500&display=swap"
           rel="stylesheet"
         />
       </head>
