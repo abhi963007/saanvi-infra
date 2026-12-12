@@ -3,6 +3,8 @@ interface SaanviLogoProps {
   variant?: 'dark' | 'light';
   /** Compact (navbar) uses the version without the tagline so it stays readable at small sizes. */
   compact?: boolean;
+  /** Override the rendered height in px. */
+  height?: number;
 }
 
 const BASE = '/images/saanvi/brand';
@@ -14,12 +16,12 @@ const LOGOS = {
 } as const;
 
 /** Official Saanvi Infra Properties logo, transparent PNG versions of the original artwork. */
-export function SaanviLogo({ variant = 'dark', compact = false }: SaanviLogoProps) {
+export function SaanviLogo({ variant = 'dark', compact = false, height: heightProp }: SaanviLogoProps) {
   const logo =
     variant === 'light'
       ? compact ? LOGOS.whiteCompact : LOGOS.white
       : compact ? LOGOS.colorCompact : LOGOS.color;
-  const height = compact ? 34 : 58;
+  const height = heightProp ?? (compact ? 34 : 58);
 
   return (
     <span className="inline-flex items-center select-none" style={{ lineHeight: 0 }}>

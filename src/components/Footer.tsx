@@ -63,7 +63,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                 aria-label="Saanvi Infra Properties Home"
                 className={`footer-brand-link w-inline-block${isHome ? ' w--current' : ''}`}
               >
-                <SaanviLogo variant="light" />
+                <SaanviLogo variant="dark" compact height={52} />
               </Link>
               <p className="footer-tagline">
                 Trust, It&apos;s What We Build — Boutique &amp; Gated 3 BHK Communities across Kokapet, Narsingi &amp; Manchirevula.
