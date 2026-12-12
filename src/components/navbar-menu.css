@@ -159,10 +159,11 @@
   }
 
   .lp-header .desktop-nav-link {
-    font-family: var(--_font-family---secondary-font, "Lato", sans-serif);
-    font-size: 14.5px;
-    font-weight: 400;
-    letter-spacing: 0.015em;
+    font-family: var(--font-heading);
+    font-size: clamp(10px, 0.85vw, 11.5px);
+    font-weight: var(--heading-weight);
+    letter-spacing: 0.04em;
+    text-transform: var(--heading-transform);
     color: #0f2744;
     text-decoration: none;
     white-space: nowrap;
