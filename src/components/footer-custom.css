@@ -676,3 +676,58 @@
 .main-footer .footer-legal-link {
   font-size: 0.62rem !important;
 }
+
+/* ── Brand block + newsletter in the heading font (Michroma), small & uppercase ── */
+.main-footer .footer-tagline {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  font-size: 0.64rem !important;
+  line-height: 1.9 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: var(--heading-transform) !important;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
+
+.main-footer .newsletter-input,
+.main-footer .newsletter-input::placeholder,
+.main-footer .primary-button.newsletter {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  font-size: 0.62rem !important;
+  letter-spacing: 0.05em !important;
+  text-transform: var(--heading-transform) !important;
+}
+
+/* Very narrow phones (≤ 360px): let the wide heading font wrap inside the viewport */
+@media screen and (max-width: 360px) {
+  .main-footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .main-footer .footer-box,
+  .main-footer .footer-links-wrap.footer-links-cols {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .main-footer .footer-links-wrap.footer-links-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .main-footer .footer-tagline {
+    max-width: 100% !important;
+    letter-spacing: 0.02em !important;
+    overflow-wrap: anywhere;
+  }
+
+  .main-footer .footer-col-items .footer-link:not([href^="mailto:"]):not([href^="tel:"]) {
+    font-size: 0.58rem !important;
+    letter-spacing: 0.01em !important;
+    overflow-wrap: anywhere;
+  }
+
+  .main-footer .footer-col-label,
+  .main-footer .footer-title-two {
+    letter-spacing: 0.06em !important;
+  }
+}
