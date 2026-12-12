@@ -268,14 +268,15 @@
   }
 
   .nav-dropdown-cat {
-    font-family: "Inter Tight", sans-serif;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.13em;
+    font-family: var(--font-heading);
+    font-size: 9.5px;
+    font-weight: var(--heading-weight);
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: #b88848;
     padding: 2px 10px 4px;
     white-space: nowrap;
+    -webkit-text-stroke: var(--heading-stroke) currentColor;
   }
 
   .nav-dropdown-list {
@@ -297,12 +298,15 @@
     gap: 10px;
     padding: 8px 10px;
     border-radius: 8px;
-    font-family: "Inter Tight", sans-serif;
-    font-size: 14px;
-    font-weight: 500;
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: var(--heading-weight);
     color: #0f2238;
     text-decoration: none;
     transition: background-color 0.18s ease, color 0.18s ease;
+    -webkit-text-stroke: var(--heading-stroke) currentColor;
+    letter-spacing: 0.04em;
+    text-transform: var(--heading-transform);
   }
 
   .nav-dropdown-sublink:hover,
@@ -334,9 +338,9 @@
   }
 
   .nav-dropdown-badge {
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
+    font-size: 8.5px;
+    font-weight: var(--heading-weight);
+    letter-spacing: 0.06em;
     line-height: 1.2;
     text-transform: uppercase;
     white-space: nowrap;
@@ -345,13 +349,16 @@
     background-color: rgba(184, 136, 72, 0.1);
     color: #b88848;
     flex-shrink: 0;
+    font-family: var(--font-heading);
+    -webkit-text-stroke: var(--heading-stroke) currentColor;
   }
 
   .nav-dropdown-footer {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 8px 12px;
     padding: 10px 6px 0;
   }
 
@@ -366,13 +373,16 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    font-family: "Inter Tight", sans-serif;
-    font-size: 12.5px;
-    font-weight: 600;
+    font-family: var(--font-heading);
+    font-size: 10px;
+    font-weight: var(--heading-weight);
     color: #b88848;
     text-decoration: none;
     white-space: nowrap;
     transition: transform 0.2s ease;
+    -webkit-text-stroke: var(--heading-stroke) currentColor;
+    letter-spacing: 0.05em;
+    text-transform: var(--heading-transform);
   }
 
   .nav-dropdown-all:hover {

@@ -561,12 +561,12 @@
 
 /* ── Balanced columns: first starts at the left edge, last ends at the right edge ── */
 .main-footer .footer-links-wrap.footer-links-cols {
-  grid-template-columns: repeat(4, auto) !important;
+  grid-template-columns: repeat(4, minmax(0, auto)) !important;
   justify-content: space-between !important;
-  column-gap: clamp(24px, 3vw, 56px) !important;
+  column-gap: clamp(12px, 1.6vw, 32px) !important;
 }
 .main-footer .footer-col-group {
-  padding-left: clamp(24px, 2.6vw, 44px);
+  padding-left: clamp(16px, 1.8vw, 32px);
 }
 .main-footer .footer-contact-note {
   margin: 4px 0 0;
@@ -650,4 +650,29 @@
 /* White PNG social icons → navy on the cream footer (inline SVGs already follow currentColor) */
 .main-footer img.social-two-icon {
   filter: brightness(0) saturate(100%) invert(11%) sepia(25%) saturate(2776%) hue-rotate(178deg) brightness(93%) contrast(95%);
+}
+
+/* ── Heading font (Michroma) for footer labels & links; contact data stays in body font ── */
+.main-footer .footer-col-label,
+.main-footer .footer-title-two {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  font-size: 0.66rem !important;
+  letter-spacing: 0.1em !important;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
+
+.main-footer .footer-col-items .footer-link:not([href^="mailto:"]):not([href^="tel:"]),
+.main-footer .footer-col-items--social .social-two-text,
+.main-footer .footer-legal-link {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--heading-weight) !important;
+  font-size: 0.64rem !important;
+  letter-spacing: 0.03em !important;
+  text-transform: var(--heading-transform) !important;
+  -webkit-text-stroke: var(--heading-stroke) currentColor;
+}
+
+.main-footer .footer-legal-link {
+  font-size: 0.62rem !important;
 }
