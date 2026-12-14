@@ -1287,55 +1287,7 @@
 }
 
 
-/* ═══ Project card pictures: show the whole building (no cropping) ═══
-   Desktop cards keep the photo in its own frame above the text, so the photo is fitted
-   inside the frame and any spare space is filled with a soft blur of the same photo.
-   (Tablet/mobile cards place the text over a full-bleed photo, so they keep the fill.) */
-.home-properties-section .prop-card-slider__slide .property-gallery-bg {
-  display: none;
-}
-
-@media screen and (min-width: 992px) {
-  .home-properties-section .prop-card-slider__slide {
-    position: relative;
-    overflow: hidden;
-    background: #e9e4da;
-  }
-
-  .home-properties-section .prop-card-slider__slide .property-gallery-bg {
-    display: block;
-    position: absolute;
-    top: -14px;
-    left: -14px;
-    width: calc(100% + 28px) !important;
-    height: calc(100% + 28px) !important;
-    min-height: 0 !important;
-    object-fit: cover !important;
-    filter: blur(14px) saturate(1.05);
-    opacity: 0.9;
-    pointer-events: none;
-    transform: none !important;
-  }
-
-  .home-properties-section .prop-card-slider__slide .property-gallery-image {
-    position: relative;
-    z-index: 1;
-    object-fit: contain !important;
-  }
-
-  /* very wide banners: keep the fill look so the building stays large */
-  .home-properties-section .prop-card-slider__slide[data-wide="1"] .property-gallery-image {
-    object-fit: cover !important;
-  }
-  .home-properties-section .prop-card-slider__slide[data-wide="1"] .property-gallery-bg {
-    display: none;
-  }
-
-  /* dark night renders: gentle lift so the building is easier to see */
-  .home-properties-section .prop-card-slider__slide[data-dark="1"] .property-gallery-image {
-    filter: brightness(1.3) contrast(1.04) saturate(1.05);
-  }
-}
+/* Project card pictures: all images share one 16:9 ratio, so plain cover fill is used (no blur/contain tricks). */
 
 /* ═══ Home projects — phones: dropdown filter, overlay arrows, swipe, counter ═══ */
 .home-proj-dd,

@@ -129,7 +129,7 @@
 .prop-detail__main-stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   border-radius: 18px;
   overflow: hidden;
   border: 1px solid rgba(24, 56, 96, 0.1);
@@ -177,7 +177,7 @@
   flex: 0 1 calc(25% - 8px);
   max-width: 140px;
   min-width: 82px;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   border-radius: 12px;
   overflow: hidden;
   padding: 0;
