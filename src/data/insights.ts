@@ -23,7 +23,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'From 5-minute ORR connectivity and Neopolis IT hubs to premier international schools, discover why Kokapet–Narsingi commands long-term value.',
     body: [
       'Positioned beside Neopolis, the Outer Ring Road, and the Financial District, Kokapet and Narsingi have emerged as Hyderabad’s most sought-after residential destinations for families and professionals.',
-      'Since 2012, Saanvi Infra Properties has delivered 15 residential projects across Kokapet, Narsingi, Manchirevula, and Alkapur Township—totaling over 600,000+ sq. ft. of completed space.',
+      'Since 2012, Saanvi Infra Properties has delivered 20 residential projects across Kokapet, Narsingi, Manchirevula, and Alkapur Township—totaling over 600,000+ sq. ft. of completed space.',
       'With flagship launches like Saanvi Altius (TG-RERA: P02400010511) alongside Avigna, Altrix, Anvaya, and Antalya, homeowners enjoy low-density neighborhood serenity paired with rapid workplace and airport connectivity.',
     ],
     image: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',

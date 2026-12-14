@@ -115,7 +115,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     handover: 'Ongoing · Block A & B',
     rera: 'TG-RERA: P02400010399 / P02400010435',
     overview:
-      'Thoughtfully crafted 2-block boutique community on Osman Sagar Road, Manchirevula, featuring 20 spacious 1,977 Sft 3 BHK residences (East & West facing). Equipped with gymnasium, multipurpose hall, walking track, Varmora vitrified flooring, and Grohe/Jaquar sanitaryware.',
+      'Thoughtfully crafted 2-block boutique community on Osman Sagar Road, Manchirevula, featuring 20 spacious 1,977 Sft 3 BHK residences (East & West facing). Equipped with gymnasium, multipurpose hall, Varmora vitrified flooring, and Grohe/Jaquar sanitaryware.',
     highlights: [
       'TG-RERA: P02400010399 / 10435',
       '20 Homes · 2 Flats/Floor/Block',
@@ -146,7 +146,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     handover: 'Ongoing · Kokapet',
     rera: 'TG-RERA: P02400009258',
     overview:
-      'A limited-edition boutique project of 15 luxury 3 BHK apartments (1,881, 2,360 & 2,400 Sft) positioned at the junction of 60 ft and 40 ft wide roads in Kokapet. Featuring East, North & West facings, Tot-Lot play zone, and rapid access to Financial District.',
+      'A limited-edition boutique project of 15 luxury 3 BHK apartments (1,881, 2,360 & 2,400 Sft) positioned at the junction of 60 ft and 40 ft wide roads in Kokapet. All units are East facing, with a Tot-Lot play zone and rapid access to Financial District.',
     highlights: [
       'TG-RERA: P02400009258',
       '1,881 – 2,400 Sft 3 BHK',
@@ -189,7 +189,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     floorPlans: [
       { label: 'East Facing — 2,540 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.webp' },
-      { label: 'North Facing — 2,556 Sft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-north-facing-2556-scaled.webp' },
     ],
   },
   {
@@ -206,7 +205,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     handover: 'Ready / Near Handover',
     rera: 'TG-RERA: P02400008864 / P02400008820',
     overview:
-      'Well-connected 3 BHK East-facing residences at Snehita Hills, Peeramcheru (Appa Junction), designed by Design G Architects. Features landscaped central play area, 10 minutes to Gachibowli Financial District, and 15 minutes to Rajiv Gandhi International Airport.',
+      'Well-connected 3 BHK East-facing residences at Snehita Hills, Peeramcheru (Appa Junction), designed by Design G Architects. Located 10 minutes to Gachibowli Financial District and 15 minutes to Rajiv Gandhi International Airport.',
     highlights: [
       'TG-RERA: P02400008864 / 08820',
       '2,025 & 2,030 Sft East Facing',
@@ -219,7 +218,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     floorPlans: [
       { label: 'East Facing — 2,025 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.webp' },
-      { label: 'East Facing — 2,030 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.jpg-scaled.webp' },
+      { label: 'East Facing — 2,030 Sft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.webp' },
     ],
   },
   {
@@ -286,8 +285,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-sri-nilayam/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Sri Nilayam — Floor Plan 1', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
-      { label: 'Saanvi Sri Nilayam — Floor Plan 2', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-1-scaled.webp' },
+      { label: 'Saanvi Sri Nilayam — Typical Floor Plan (2,394 & 2,430 Sft)', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
     ],
   },
   {

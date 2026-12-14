@@ -18,6 +18,7 @@ const DEFAULT_SUBTITLES: Record<string, string> = {
   Blogs: 'Insights, Real Estate Trends & Kokapet–Narsingi Market Analysis.',
   'Contact Us': 'Visit our Kokapet headquarters or connect directly with our advisory team.',
   'Channel Partner': 'Register as a Saanvi Infra Properties channel partner and grow with our West Hyderabad portfolio.',
+  Careers: 'Grow your career with a West Hyderabad builder trusted by families since 2012.',
   Disclaimer: 'Important legal disclosures, project representation terms, and TG-RERA compliance notices.',
   'Privacy Policy': 'How Saanvi Infra Properties collects, safeguards, and uses your inquiry information.',
 };
@@ -31,6 +32,7 @@ const PAGE_HERO_IMAGES: Record<string, string> = {
   Blogs: '/images/heroes/blogs-hero.webp',
   'Contact Us': '/images/heroes/contact-hero.webp',
   'Channel Partner': '/images/heroes/contact-hero.webp',
+  Careers: '/images/heroes/about-hero.webp',
   Disclaimer: '/images/heroes/about-hero.webp',
   'Privacy Policy': '/images/heroes/contact-hero.webp',
 };
@@ -43,6 +45,7 @@ const PAGE_HERO_VIDEOS: Record<string, string> = {
   Insights: '/video/blog-hero.mp4',
   Blogs: '/video/blog-hero.mp4',
   'Contact Us': '/video/contact-hero.mp4',
+  Careers: '/video/about-hero.mp4',
   Disclaimer: '/video/about-hero.mp4',
   'Privacy Policy': '/video/contact-hero.mp4',
 };

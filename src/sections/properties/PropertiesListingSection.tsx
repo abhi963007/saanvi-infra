@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { ZoomableImage } from '../../components/ZoomableImage';
 import { useParams, usePathname } from 'next/navigation';
 import {
   ArrowLeft,
@@ -146,6 +147,7 @@ export function PropertyCard({
               <div className="property-price-box property-text-card__footer">
                 <p className="property-price">{property.price}</p>
                 {property.sublabel && <p className="property-price-info">{property.sublabel}</p>}
+                {property.rera && <p className="property-price-info property-rera">{property.rera}</p>}
               </div>
             </div>
           </div>
@@ -249,6 +251,7 @@ export function PropertyCard({
                   {property.price}
                 </p>
                 {property.sublabel && <p className="property-price-info">{property.sublabel}</p>}
+                {property.rera && <p className="property-price-info property-rera">{property.rera}</p>}
               </div>
             </div>
           </>
@@ -931,7 +934,8 @@ export function PropertiesListingSection({
                   </button>
                 )}
 
-                <img
+                <ZoomableImage
+                  key={lightbox.items[lightbox.index].src}
                   src={lightbox.items[lightbox.index].src}
                   alt={lightbox.items[lightbox.index].label}
                   className="prop-lightbox__img"

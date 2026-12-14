@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blogs',
     '/contact-us',
     '/channel-partner',
+    '/careers',
     '/disclaimer',
     '/privacy-policy',
     '/category/ongoing',

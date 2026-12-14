@@ -1177,3 +1177,60 @@ button.prop-detail__back {
     max-width: none;
   }
 }
+
+/* Lightbox zoom in / zoom out */
+.prop-lightbox__stage .zoom-img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+.zoom-img__frame {
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  border-radius: 10px;
+  cursor: zoom-in;
+  touch-action: none;
+  user-select: none;
+}
+.zoom-img__frame.is-zoomed { cursor: grab; }
+.zoom-img__frame.is-zoomed:active { cursor: grabbing; }
+.zoom-img__frame img {
+  transform-origin: center center;
+  transition: transform 160ms ease-out;
+  will-change: transform;
+}
+.zoom-img__frame.is-zoomed img { max-height: 66vh; }
+.prop-lightbox__stage .zoom-img .prop-lightbox__img { max-height: 66vh; }
+.zoom-img__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 999px;
+  background: #f3efe6;
+  border: 1px solid rgba(24, 56, 96, 0.15);
+}
+.zoom-img__controls button {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 0;
+  background: #183860;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.zoom-img__controls button:disabled { opacity: 0.35; cursor: default; }
+.zoom-img__controls .zoom-img__reset { font-size: 12px; letter-spacing: 0.04em; }
+.zoom-img__level {
+  min-width: 46px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #183860;
+}

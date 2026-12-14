@@ -122,6 +122,7 @@ export const FOOTER_LINKS: { label: string; to: string }[] = [
   { label: 'Blogs', to: '/blogs' },
   { label: 'Contact Us', to: '/contact-us' },
   { label: 'Channel Partner', to: '/channel-partner' },
+  { label: 'Careers', to: '/careers' },
 ];
 
 export const FOOTER_CATEGORY_LINKS: { label: string; to: string }[] = [

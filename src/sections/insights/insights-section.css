@@ -1013,3 +1013,35 @@
     margin-top: 24px;
   }
 }
+
+/* "Read More": one consistent brand-blue button on every card and screen size */
+.blog-box .primary-button.blog,
+.section.insight .blog-box .primary-button.blog {
+  background-color: #183860 !important;
+  border: none !important;
+  color: #ffffff !important;
+  transition: background-color 0.25s ease !important;
+}
+.blog-box:hover .primary-button.blog,
+.blog-box .primary-button.blog:hover {
+  background-color: #0f2744 !important;
+}
+.blog-box .primary-button.blog .primary-button-text,
+.blog-box .primary-button.blog .primary-button-text-hover,
+.section.insight .blog-box .primary-button.blog .primary-button-text,
+.section.insight .blog-box .primary-button.blog .primary-button-text-hover {
+  color: #ffffff !important;
+}
+.blog-box .primary-button.blog .primary-button-arrow,
+.blog-box .primary-button.blog .primary-button-arrow-hover {
+  filter: brightness(0) invert(1) !important;
+}
+@media screen and (min-width: 992px) {
+  .blog-box .primary-button.blog {
+    align-self: stretch !important;
+    width: auto !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+    margin: auto 24px 20px !important;
+  }
+}
