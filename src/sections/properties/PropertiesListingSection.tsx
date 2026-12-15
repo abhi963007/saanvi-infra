@@ -388,12 +388,6 @@ export function PropertiesListingSection({
     onCategoryChange?.(categorySlug);
   };
 
-  const handleSelect = (projectSlug: string) => {
-    setInlineSlug(projectSlug);
-    setActiveSlideIdx(0);
-    setLightbox(null);
-  };
-
   useEffect(() => {
     if (!inlineSlug) return;
     const el = detailRef.current;
@@ -789,7 +783,6 @@ export function PropertiesListingSection({
                               key={property.slug}
                               property={property}
                               variant="properties"
-                              onSelect={handleSelect}
                             />
                           ))}
                         </div>
@@ -801,7 +794,6 @@ export function PropertiesListingSection({
                               key={property.slug}
                               property={property}
                               variant="properties"
-                              onSelect={handleSelect}
                             />
                           ))}
                         </div>
@@ -817,7 +809,6 @@ export function PropertiesListingSection({
                               key={property.slug}
                               property={property}
                               variant="properties"
-                              onSelect={handleSelect}
                             />
                     ))}
                   </div>
