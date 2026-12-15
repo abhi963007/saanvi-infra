@@ -180,7 +180,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     handover: 'Ongoing · Nearing completion',
     rera: 'TG-RERA: P02400007820 / P02400007869',
     overview:
-      'Expansive 3 BHK luxury residences across Block A and Block B in Kokapet / Narsingi, offering generous 2,540 & 2,556 sq ft floor plans across 5 floors with 7-ft wide corridors, 6-ft wide balconies, and full security & power backup.',
+      'Expansive 3 BHK luxury residences across Block A and Block B in Kokapet, Narsingi, offering generous 2,540 & 2,556 sq ft floor plans across 5 floors with 7-ft wide corridors, 6-ft wide balconies, and full security & power backup.',
     highlights: [
       'TG-RERA: P02400007820 / P02400007869',
       '2,540 & 2,556 sq ft 3 BHK',
@@ -289,7 +289,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       'TG-RERA: P02400008186',
       'Delivered Sep 2025',
       '1,308 & 1,663 sq ft',
-      'Manchirevula / Narsingi',
+      'Manchirevula, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aurora-homes/card-01.webp'),

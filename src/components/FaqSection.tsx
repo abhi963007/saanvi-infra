@@ -23,7 +23,7 @@ const FAQ_ITEMS: FaqItem[] = [
     chips: [
       '4,547 sq yds',
       '11 Floors',
-      '88 Flats',
+      '88 Homes',
       '3 BHK · 2,440–2,800 sq ft',
     ],
   },

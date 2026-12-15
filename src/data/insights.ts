@@ -87,7 +87,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'Why families seeking low-density 20-unit communities like Saanvi Altrix Homes and Arena Homes are choosing Osman Sagar Road and Puppalaguda.',
     body: [
       'While mega high-rise clusters continue expanding, discerning families increasingly value low-density boutique apartments with fewer neighbors, generous light, and peaceful surroundings.',
-      'Projects such as Saanvi Altrix Homes (20 units, 1,977 sq ft) and Saanvi Arena Homes (20 units, 2,025–2,030 sq ft) pair private-floor layouts with modern club amenities right along Osman Sagar Road and Narsingi.',
+      'Projects such as Saanvi Altrix Homes (20 homes, 1,977 sq ft) and Saanvi Arena Homes (20 homes, 2,025–2,030 sq ft) pair private-floor layouts with modern club amenities right along Osman Sagar Road and Narsingi.',
       'Residents reach the Outer Ring Road, Financial District, and Gachibowli in under 15 minutes while returning home to breezy greenery.',
     ],
     image: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.webp',

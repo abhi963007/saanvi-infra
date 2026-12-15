@@ -571,7 +571,7 @@ export function ContactFormSection() {
               </p>
             </div>
             <a
-              href="https://maps.google.com/?q=Saanvi+Srinilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
+              href="https://maps.google.com/?q=Saanvi+SriNilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
               target="_blank"
               rel="noreferrer"
               className="contact-map-cta"
@@ -583,7 +583,7 @@ export function ContactFormSection() {
           <div className="contact-map-iframe-wrap">
             <iframe
               title="Saanvi Infra Properties Kokapet Location Map"
-              src="https://www.google.com/maps?q=Saanvi+Srinilayam+Beside+Allu+Studios+Kokapet+Hyderabad+500075&z=15&output=embed"
+              src="https://www.google.com/maps?q=Saanvi+SriNilayam+Beside+Allu+Studios+Kokapet+Hyderabad+500075&z=15&output=embed"
               className="contact-map-iframe"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -662,7 +662,7 @@ export function ContactFormSection() {
                 Guided walkthroughs across Kokapet, Narsingi &amp; Manchirevula communities.
               </p>
               <a
-                href="https://maps.google.com/?q=Saanvi+Srinilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
+                href="https://maps.google.com/?q=Saanvi+SriNilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-directory-action"
