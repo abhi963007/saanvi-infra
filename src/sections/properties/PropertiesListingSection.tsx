@@ -333,8 +333,22 @@ export function PropertiesListingSection({
     setInlineSlug(null);
     setQuery('');
     if (isDetailRoute) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
+      // Land on the project details (just below the hero banner), not the top of the page.
+      const toDetails = () => {
+        const el = detailRef.current;
+        if (!el) return;
+        const top = el.getBoundingClientRect().top + window.scrollY - 110;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+      };
+      const raf = requestAnimationFrame(toDetails);
+      // Next.js resets scroll to the top right after navigation; apply again once it has.
+      const t1 = window.setTimeout(toDetails, 120);
+      const t2 = window.setTimeout(toDetails, 450);
+      return () => {
+        cancelAnimationFrame(raf);
+        window.clearTimeout(t1);
+        window.clearTimeout(t2);
+      };
     }
     if (slug) {
       setActiveCategory(normalizeCategorySlug(slug));
