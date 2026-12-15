@@ -24,7 +24,7 @@ const CATEGORY_BANNER_META: Record<string, { title: string; subtitle: string }> 
   completed: {
     title: 'Completed Projects',
     subtitle:
-      '20+ delivered and occupied residential projects crafted by Saanvi Infra Properties since 2012.',
+      '12 delivered and occupied residential projects crafted by Saanvi Infra Properties since 2012.',
   },
 };
 

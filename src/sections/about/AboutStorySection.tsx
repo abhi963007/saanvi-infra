@@ -8,29 +8,29 @@ const STATS = [
     label: 'Building HMDA & TG-RERA compliant homes since 2012',
   },
   {
-    num: '500',
+    num: '250',
     suffix: '+',
     unit: 'Families',
     label: 'Homeowners across Kokapet, Narsingi & Manchirevula',
   },
   {
-    num: '600',
+    num: '400',
     suffix: 'K+',
-    unit: 'Sq. Ft. Delivered',
-    label: 'Across 20+ delivered residential projects',
+    unit: 'sq ft Delivered',
+    label: 'Across 12 delivered residential projects',
   },
   {
-    num: '150',
+    num: '250',
     suffix: 'K+',
-    unit: 'Sq. Ft. Underway',
-    label: 'Led by Saanvi Altius, Avigna & Altrix',
+    unit: 'sq ft Ongoing',
+    label: 'Across 6 ongoing projects, plus 350K+ sq ft upcoming',
   },
 ];
 
 const IMAGES = [
   {
     src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
-    alt: 'Saanvi Sri Nilayam beside Allu Studios, Kokapet — front elevation',
+    alt: 'Saanvi SriNilayam beside Allu Studios, Kokapet — front elevation',
     tall: true,
   },
 ];
@@ -68,13 +68,13 @@ export function AboutStorySection() {
             </p>
             <p className="abt-story__body">
               Every community we plan and build follows strict HMDA and TG-RERA statutory norms,
-              combining thoughtful architecture, Karimnagar red-brick RCC craftsmanship, and
+              combining thoughtful architecture, RCC-framed structures with Karimnagar red-brick masonry, and
               punctual handovers. Across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda,
               Manikonda, and Alkapur Township, each home is planned for natural daylight, cross-ventilation, and lasting
               structural integrity.
             </p>
             <p className="abt-story__body">
-              From boutique neighbourhoods like Saanvi Sri Nilayam and Saanvi Anvaya Homes to our
+              From boutique neighbourhoods like Saanvi SriNilayam and Saanvi Anvaya Homes to our
               flagship gated community Saanvi Altius in Kokapet, we work alongside leading
               architectural partners with transparent documentation, clean legal titles, and
               hands-on supervision from foundation to possession.

@@ -46,7 +46,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g1',
     title: 'Saanvi Altius — Signature Corner Elevation',
-    subtitle: 'Kokapet / Narsingi · 11-Floor Luxury 3 BHK Towers',
+    subtitle: 'Kokapet, Hyderabad · 11-Floor Luxury 3 BHK Tower',
     category: 'Elevations & Views',
     project: 'Saanvi Altius',
     src: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
@@ -62,7 +62,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g3',
     title: 'Saanvi Avigna Homes — Contemporary Elevation',
-    subtitle: 'Kokapet / Narsingi · Boutique 3 BHK Community',
+    subtitle: 'Manchirevula, Narsingi · 10 Homes · 3 BHK',
     category: 'Elevations & Views',
     project: 'Saanvi Avigna',
     src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-homes-feature.webp',
@@ -70,7 +70,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g4',
     title: 'Saanvi Altrix Homes — Two-Block Architectural View',
-    subtitle: 'Osman Sagar Rd, Manchirevula · 1,977 Sft 3 BHK',
+    subtitle: 'Manchirevula, Narsingi · 1,977 sq ft 3 BHK',
     category: 'Elevations & Views',
     project: 'Saanvi Altrix',
     src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.webp',
@@ -86,7 +86,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g6',
     title: 'Saanvi Antalya Homes — Dual-Block Showcase',
-    subtitle: 'Kokapet / Narsingi · 2,540–2,556 Sft Residences',
+    subtitle: 'Kokapet, Narsingi · 2,540–2,556 sq ft Residences',
     category: 'Elevations & Views',
     project: 'Saanvi Antalya',
     src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-feature.webp',
@@ -94,7 +94,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g7',
     title: 'Saanvi Altius — Swimming Pool & Leisure Deck',
-    subtitle: 'Podium Clubhouse Amenity · Kokapet / Narsingi',
+    subtitle: 'Podium Clubhouse Amenity · Kokapet',
     category: 'Amenities & Landscapes',
     project: 'Saanvi Altius',
     src: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp',
@@ -142,14 +142,14 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g13',
     title: 'Saanvi Aurelia — Completed Narsingi Landmark',
-    subtitle: 'Delivered · 3 & 4 BHK Luxury Apartments',
+    subtitle: 'Delivered · 2 & 3 BHK Luxury Apartments',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',
   },
   {
     id: 'g14',
-    title: 'Saanvi Sri Nilayam — Kokapet Headquarters & Residences',
+    title: 'Saanvi SriNilayam — Kokapet Headquarters & Residences',
     subtitle: 'Beside Allu Studios, Kokapet · Delivered',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
@@ -158,7 +158,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g15',
     title: 'Saanvi Athena Homes — Completed Elevation',
-    subtitle: 'Narsingi · Delivered Community',
+    subtitle: 'Alkapur Township, Manikonda · Delivered Community',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.webp',
@@ -174,7 +174,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g17',
     title: 'Saanvi Avasa — Completed Residential Tower',
-    subtitle: 'Alkapuri · Delivered',
+    subtitle: 'Alkapur Township, Manikonda · Delivered',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp',
@@ -430,6 +430,7 @@ export function GalleryShowcaseSection() {
                   onClick={() => setLightboxIndex(idx)}
                 >
                   <img src={item.src} alt={item.title} loading="lazy" className="gal-card__img" />
+                  {item.category !== 'Completed Landmarks' && <span className="render-caption">Artist’s impression</span>}
                   <div className="gal-card__scrim" />
                   <div className="gal-card__top">
                     <span className="gal-card__tag">

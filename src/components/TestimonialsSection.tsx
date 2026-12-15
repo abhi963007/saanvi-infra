@@ -16,11 +16,11 @@ interface TestimonialItem {
 const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'naresh',
-    projectTag: 'Verified Homeowner',
-    text: 'We have purchased a flat from Mr. Madhu, Saanvi Properties. The quality is really good and the material used was of high quality. He is a genuine builder. I have referred this to one of my best friends.',
+    projectTag: 'Quality Construction',
+    text: 'We have purchased a flat from Mr. Madhu, Saanvi Infra Properties. The quality is really good and the material used was of high quality. He is a genuine builder. I have referred this to one of my best friends.',
     name: 'Kokkula Naresh',
     initials: 'KN',
-    designation: 'Homeowner · Saanvi Properties',
+    designation: 'Homeowner · Saanvi Infra Properties',
   },
   {
     id: 'ramaraju',
@@ -94,7 +94,7 @@ export function TestimonialsSection({
           </div>
 
           <p className="abt-testimonials__lead">
-            Real stories from 500+ happy families living across Saanvi Infra Properties communities in Kokapet, Narsingi, and Alkapur Township.
+            Real stories from 250+ happy families living across Saanvi Infra Properties communities in Kokapet, Narsingi, and Alkapur Township.
           </p>
         </div>
 

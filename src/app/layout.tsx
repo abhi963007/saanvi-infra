@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import type { ReactNode } from 'react';
 import { WebflowScripts } from '@/components/WebflowScripts';
+import { UtmCapture } from '@/components/UtmCapture';
+import { JsonLd } from '@/components/JsonLd';
+import { SAANVI_CONTACT } from '@/types/site';
 import './globals.css';
 import './page-width.css';
 
@@ -12,21 +15,23 @@ export const metadata: Metadata = {
     template: '%s | Saanvi Infra Properties',
   },
   description:
-    'Saanvi Infra Properties — Trust, It’s What We Build. 14+ years, 20+ delivered residential projects, and ongoing signature apartments led by Saanvi Altius in Kokapet, Narsingi & Manchirevula, West Hyderabad.',
+    'Saanvi Infra Properties: 14+ years and 12 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
   keywords:
     'Saanvi Infra Properties, Saanvi Altius, 3 BHK Apartments in Kokapet, Luxury Apartments in Narsingi, Saanvi Avigna, Saanvi Altrix, Saanvi Anvaya, Saanvi Antalya, Saanvi Arena, Hyderabad Real Estate',
   openGraph: {
     title: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
-    description:
-      'Explore TG-RERA registered luxury 3 BHK apartments in Kokapet, Narsingi & Manchirevula by Saanvi Infra Properties.',
-    images: ['/images/saanvi/brand/saanvi-properties-web-logo.jpg'],
+    description: 'Saanvi Infra Properties: 14+ years and 12 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
+    url: '/',
+    siteName: 'Saanvi Infra Properties',
+    images: [{ url: '/og/home.jpg', width: 1200, height: 630, alt: 'Saanvi Altius, Kokapet' }],
     type: 'website',
+    locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
-    description:
-      'Explore TG-RERA registered luxury 3 BHK apartments in Kokapet, Narsingi & Manchirevula by Saanvi Infra Properties.',
+    description: 'Saanvi Infra Properties: 14+ years and 12 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
+    images: ['/og/home.jpg'],
   },
   icons: {
     icon: [
@@ -125,7 +130,30 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div id="root" className="page-wrapper">
           {children}
         </div>
+        <JsonLd
+          data={{
+            '@context': 'https://schema.org',
+            '@type': 'RealEstateAgent',
+            name: 'Saanvi Infra Properties',
+            url: process.env.NEXT_PUBLIC_SITE_URL || 'https://saanviproperties.com',
+            logo: '/images/saanvi/brand/saanvi-logo-color.png',
+            slogan: SAANVI_CONTACT.tagline,
+            foundingDate: '2012',
+            email: SAANVI_CONTACT.email,
+            telephone: SAANVI_CONTACT.phoneSecondary,
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: 'Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet',
+              addressLocality: 'Hyderabad',
+              addressRegion: 'Telangana',
+              postalCode: '500075',
+              addressCountry: 'IN',
+            },
+            sameAs: Object.values(SAANVI_CONTACT.social),
+          }}
+        />
         <WebflowScripts />
+        <UtmCapture />
       </body>
     </html>
   );

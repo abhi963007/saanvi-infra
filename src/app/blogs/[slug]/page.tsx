@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { shortDescription, social } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { INSIGHT_ARTICLES } from '@/data/insights';
 import { InsightsPage } from '@/views/InsightsPage';
@@ -13,7 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!article) notFound();
   return {
     title: article.title,
-    description: article.summary.slice(0, 160),
+    description: shortDescription(article.summary),
+    ...social(article.title, shortDescription(article.summary), `/og/blog-${article.slug}.jpg`, `/blogs/${article.slug}`),
     alternates: { canonical: `/blogs/${article.slug}` },
   };
 }

@@ -1,0 +1,55 @@
+.proj-enq {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 28px;
+  align-items: center;
+  margin: 40px 0 8px;
+  padding: 28px;
+  border-radius: 18px;
+  background: #f6f1e7;
+  border: 1px solid rgba(184, 136, 72, 0.35);
+  scroll-margin-top: 120px;
+}
+.proj-enq__title {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 1.6vw, 22px);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: #0f2744;
+}
+.proj-enq__sub { margin: 0; color: #3b4a5e; font-size: 15px; line-height: 1.5; }
+.proj-enq__form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.proj-enq__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.proj-enq__field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #0f2744; }
+.proj-enq__field input {
+  height: 46px; padding: 0 14px; border-radius: 10px; border: 1px solid rgba(24, 56, 96, 0.2);
+  background: #fff; font-size: 15px; color: #0f2744;
+}
+.proj-enq__consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: #3b4a5e; line-height: 1.45; }
+.proj-enq__consent input { margin-top: 3px; }
+.proj-enq__error { grid-column: 1 / -1; margin: 0; color: #b42318; font-size: 13px; }
+.proj-enq__btn {
+  grid-column: 1 / -1; justify-self: start; height: 46px; padding: 0 26px; border: 0; border-radius: 999px;
+  background: #183860; color: #fff; font-size: 15px; cursor: pointer;
+}
+.proj-enq__btn:disabled { opacity: 0.6; cursor: default; }
+
+.proj-enq__sticky {
+  position: fixed; right: 20px; bottom: 92px; z-index: 60;
+  padding: 12px 20px; border-radius: 999px; background: #183860; color: #fff !important;
+  font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 8px 24px rgba(15, 39, 68, 0.25);
+}
+.proj-enq__wa {
+  position: fixed; right: 20px; bottom: 24px; z-index: 60;
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: #25d366; color: #fff !important; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 767px) {
+  .proj-enq { grid-template-columns: 1fr; padding: 20px; gap: 16px; }
+  .proj-enq__form { grid-template-columns: 1fr; }
+  .proj-enq__btn { justify-self: stretch; }
+  .proj-enq__sticky { right: 72px; bottom: 16px; padding: 12px 18px; font-size: 13px; }
+  .proj-enq__wa { bottom: 12px; right: 12px; width: 48px; height: 48px; }
+}

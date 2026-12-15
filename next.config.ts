@@ -4,8 +4,20 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      { source: '/blogs/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twelve-delivered-projects', permanent: true },
+      { source: '/insights/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twelve-delivered-projects', permanent: true },
+    ];
+  },
   async headers() {
     return [
+      {
+        // Keep the Vercel preview / staging domain out of search results.
+        source: '/:path*',
+        has: [{ type: 'host', value: '(?<host>.*)\\.vercel\\.app' }],
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
       {
         // Page-hero clips: cache for a week so repeat visits don't re-download them.
         source: '/video/:file(.*-hero\\.mp4)',

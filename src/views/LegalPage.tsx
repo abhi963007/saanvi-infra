@@ -47,7 +47,7 @@ const DISCLAIMER_CONFIG: LegalPageConfig = {
     {
       num: '03',
       title: 'TG-RERA & HMDA Statutory Compliance',
-      body: 'Saanvi Infra Properties develops residential communities in compliance with applicable HMDA / GHMC approvals and Telangana Real Estate Regulatory Authority (TG-RERA) registrations. Prospective buyers are encouraged to verify official project registration numbers, sanctioned plan copies, and milestone schedules directly with our Kokapet office prior to booking.',
+      body: 'Saanvi Infra Properties develops residential communities in compliance with applicable HMDA / GHMC approvals and Telangana Real Estate Regulatory Authority (TG-RERA) registrations. Verify registration numbers and project details on the official TG-RERA portal.',
     },
     {
       num: '04',
@@ -218,7 +218,7 @@ function LegalPageLayout({ config }: { config: LegalPageConfig }) {
                 Email: <a href="mailto:saanviinfrasales@gmail.com">saanviinfrasales@gmail.com</a> · Phone:{' '}
                 <a href="tel:+919000111485">+91 90001 11485</a> / <a href="tel:+919908480222">+91 99084 80222</a>
                 <br />
-                Head Office: Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
+                Head Office: Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
               </p>
             </div>
             <Link href="/contact-us" className="legal-contact-btn">

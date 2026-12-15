@@ -3,7 +3,7 @@ import './founder-spotlight.css';
 
 const LEADERSHIP_PILLARS = [
   { value: '2012', label: 'Established · Kokapet HQ' },
-  { value: '20+', label: 'Delivered Projects' },
+  { value: '12', label: 'Delivered Projects' },
   { value: '100%', label: 'HMDA & TG-RERA Compliant' },
   { value: 'Design G', label: 'Architects Partner' },
   { value: 'Udbhava', label: 'Architects Partner' },
@@ -19,7 +19,7 @@ export function FounderSpotlightSection() {
             <div className="abt-founder__photo-frame">
               <img
                 src="/images/saanvi/about/madhu-saddukuti-md.jpg"
-                alt="Madhu Saddukuti — Founder & Managing Partner, Saanvi Infra Properties"
+                alt="Madhu Saddikuti — Founder & Managing Partner, Saanvi Infra Properties"
                 className="abt-founder__photo"
                 loading="lazy"
               />
@@ -29,7 +29,7 @@ export function FounderSpotlightSection() {
               <p className="abt-founder__tagline">
                 Saanvi Infra Properties
                 <br />
-                Trust, It&apos;s What We Build
+                Trust, It’s What We Build
               </p>
             </div>
           </div>
@@ -42,17 +42,17 @@ export function FounderSpotlightSection() {
               <p className="abt-story__pill-text">Founder &amp; Leadership</p>
             </div>
 
-            <h2 className="abt-founder__name">Madhu Saddukuti</h2>
+            <h2 className="abt-founder__name">Madhu Saddikuti</h2>
             <p className="abt-founder__subtitle">
               Founder &amp; Managing Partner – Saanvi Infra Properties
             </p>
 
             <div className="abt-founder__paragraphs">
               <p>
-                Led by Founder &amp; Managing Partner Madhu Saddukuti alongside Partner Madhavi Saddikuti, Saanvi Infra Properties has built over 14 years of homeowner trust across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda, and Alkapur Township.
+                Led by Founder &amp; Managing Partner Madhu Saddikuti alongside Partner Madhavi Saddikuti, Saanvi Infra Properties has built over 14 years of homeowner trust across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda, and Alkapur Township.
               </p>
               <p>
-                With 20+ delivered projects—even maintaining uninterrupted on-time handovers through pandemic lockdowns—the leadership team combines direct site supervision, clear TG-RERA governance, and personal buyer transparency.
+                With 12 delivered projects—even maintaining uninterrupted on-time handovers through pandemic lockdowns—the leadership team combines direct site supervision, clear TG-RERA governance, and personal buyer transparency.
               </p>
               <p>
                 Working alongside premier architectural practices including Design G Architects (Kondapur) and Udbhava Architects &amp; Interior Designers (Habsiguda), Saanvi is scaling boutique craftsmanship into landmark gated communities led by Saanvi Altius in Kokapet.

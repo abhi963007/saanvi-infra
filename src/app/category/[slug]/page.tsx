@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { social } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { PropertiesPage } from '@/views/PropertiesPage';
 
@@ -23,6 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!label) notFound();
   return {
     title: `${label} Projects`,
+    description: `${label} gated apartment projects by Saanvi Infra Properties in Kokapet, Narsingi and Manchirevula, Hyderabad.`,
+    ...social(`${label} Projects | Saanvi Infra Properties`, `${label} gated apartment projects by Saanvi Infra Properties in Kokapet, Narsingi and Manchirevula, Hyderabad.`, '/og/projects.jpg', `/category/${label.toLowerCase()}`),
     alternates: { canonical: `/category/${label.toLowerCase()}` },
   };
 }

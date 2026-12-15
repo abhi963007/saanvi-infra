@@ -1,18 +1,21 @@
 'use client';
 
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
+import Link from 'next/link';
 import { ArrowRight, Building2, Check, ChevronDown, MapPin } from 'lucide-react';
 import { PAGE_META } from '../../types/site';
 import './contact-cards.css';
+import { useRouter } from 'next/navigation';
+import { utmLine } from '../../lib/utm';
 
 const PROPERTY_INTERESTS = [
-  'Saanvi Altius — Kokapet / Narsingi (New Launch · 3 BHK)',
-  'Saanvi Avigna Homes — Kokapet / Narsingi (3 BHK)',
-  'Saanvi Altrix Homes — Osman Sagar Rd, Manchirevula (3 BHK)',
-  'Saanvi Anvaya Homes — Kokapet (3 BHK)',
-  'Saanvi Antalya Homes — Kokapet / Narsingi (3 BHK)',
-  'Saanvi Arena Homes — Osman Sagar Rd, Narsingi (3 BHK)',
-  'Upcoming Projects — The Niravana / Manchirevula',
+  'Saanvi Altius — Kokapet (New Launch · 3 BHK)',
+  'Saanvi Avigna Homes — Manchirevula, Narsingi (3 BHK)',
+  'Saanvi Altrix Homes — Manchirevula, Narsingi (3 BHK)',
+  'Saanvi Anvaya Homes — Kokapet, Narsingi (3 BHK)',
+  'Saanvi Antalya Homes — Kokapet, Narsingi (3 BHK)',
+  'Saanvi Arena Homes — Snehita Hills, Appa Junction (3 BHK)',
+  'Upcoming Projects — Bandlaguda Enclave / Manchirevula Residences',
 ] as const;
 
 type FieldErrors = Partial<
@@ -132,6 +135,7 @@ function ContactDropdown({ id, labelId, value, options, onChange }: ContactDropd
 }
 
 export function ContactFormSection() {
+  const router = useRouter();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
@@ -220,7 +224,7 @@ export function ContactFormSection() {
           email,
           phone,
           interest,
-          message,
+          message: `${message}${utmLine() ? `\n\n[Source: ${utmLine()}]` : ''}`,
           consent,
           website,
         }),
@@ -236,6 +240,7 @@ export function ContactFormSection() {
         setInterest(PROPERTY_INTERESTS[0]);
         setMessage('');
         setConsent(false);
+        router.push('/thank-you?form=contact');
       }
     } catch {
       setStatus('error');
@@ -290,7 +295,7 @@ export function ContactFormSection() {
                     saanviinfrasales@gmail.com
                   </a>
                   <a
-                    href="https://wa.link/c321dg"
+                    href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
                     target="_blank"
                     rel="noreferrer"
                     className="contact-aside-wa"
@@ -510,7 +515,7 @@ export function ContactFormSection() {
                       }}
                     />
                     <span className="checkbox-label w-form-label">
-                      I agree to let Saanvi Infra Properties contact me regarding this inquiry.
+                      I agree to be contacted about this enquiry. See our <Link href="/privacy-policy" className="consent-privacy-link">Privacy Policy</Link>.
                     </span>
                   </label>
                   {errors.consent && (
@@ -560,7 +565,7 @@ export function ContactFormSection() {
           <div className="contact-map-header">
             <div className="contact-map-heading-wrap">
               <span className="contact-map-eyebrow">Location &amp; Directions</span>
-              <h3 className="contact-map-title">Visit Saanvi Srinilayam, Kokapet</h3>
+              <h3 className="contact-map-title">Visit Saanvi SriNilayam, Kokapet</h3>
               <p className="contact-map-subtitle">
                 Beside Allu Studios, Kokapet · 5 min from Outer Ring Road &amp; Financial District
               </p>
@@ -610,7 +615,7 @@ export function ContactFormSection() {
                 +91 99084 80222
               </a>
               <a
-                href="https://wa.link/c321dg"
+                href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-directory-action"
@@ -633,9 +638,6 @@ export function ContactFormSection() {
             <span className="contact-directory-kicker">Email &amp; Online Desk</span>
             <div className="contact-directory-body">
               <a href="mailto:saanviinfrasales@gmail.com" className="contact-directory-primary">
-                saanviinfrasales@gmail.com
-              </a>
-              <a href="mailto:saanviinfrasales@gmail.com" className="contact-directory-secondary">
                 saanviinfrasales@gmail.com
               </a>
               <p className="contact-directory-note">
@@ -689,13 +691,13 @@ export function ContactFormSection() {
               </div>
             </div>
             <p className="contact-office-address">
-              Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
+              Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
             </p>
             <p className="contact-office-status">
               Leadership, approvals, and project advisory desk open Monday to Sunday.
             </p>
             <a href="tel:+919908480222" className="contact-directory-action">
-              <span>Schedule an Appointment</span>
+              <span>Call to schedule</span>
               <ArrowIcon />
             </a>
           </article>
@@ -711,13 +713,13 @@ export function ContactFormSection() {
               </div>
             </div>
             <p className="contact-office-address">
-              Kokapet / Narsingi Corridor (40 ft &amp; 60 ft Corner Plot), West Hyderabad — minutes from Financial District &amp; ORR.
+              Kokapet, Hyderabad 500075 (40 ft &amp; 60 ft corner plot) — minutes from Financial District &amp; ORR.
             </p>
             <p className="contact-office-status">
-              Book private walkthroughs for Altius, Avigna, Altrix, Anvaya &amp; Antalya Homes.
+              Book private walkthroughs for Altius, Avigna, Altrix, Anvaya, Antalya &amp; Arena Homes.
             </p>
             <a
-              href="https://wa.link/c321dg"
+              href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
               target="_blank"
               rel="noreferrer"
               className="contact-directory-action"

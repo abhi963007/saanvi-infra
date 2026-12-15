@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { Plus } from 'lucide-react';
 import './faq-redesign.css';
+import { JsonLd } from './JsonLd';
 
 interface FaqSectionProps {
   variant?: 'home' | 'about';
@@ -18,12 +19,12 @@ interface FaqItem {
 const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'Where is Saanvi Altius located and what configurations does it offer?',
-    a: 'Saanvi Altius is our flagship gated 3 BHK residential community located in Kokapet (Puppalaguda / Narsingi border), Hyderabad. Spread across 4,547 sq. yards (11 Floors), it offers 88 East & West facing 3 BHK apartments ranging from 2,440 Sft to 2,800 Sft.',
+    a: 'Saanvi Altius is our flagship gated 3 BHK residential community located in Kokapet, Hyderabad 500075. Spread across 4,547 sq yds (11 Floors), it offers 88 East & West facing 3 BHK apartments ranging from 2,440 sq ft to 2,800 sq ft.',
     chips: [
-      '4,547 Sq. Yards',
+      '4,547 sq yds',
       '11 Floors',
       '88 Flats',
-      '3 BHK · 2,440–2,800 Sft',
+      '3 BHK · 2,440–2,800 sq ft',
     ],
   },
   {
@@ -36,7 +37,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'How can I schedule a site visit or connect with Saanvi Infra Properties?',
-    a: 'You can submit an enquiry through our Contact page, call +91 99084 80222 / +91 90001 11485, or visit our Kokapet Headquarters at Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Hyderabad – 500075 (9:30 AM – 7:00 PM).',
+    a: 'You can submit an enquiry through our Contact page, call +91 99084 80222 / +91 90001 11485, or visit our Kokapet Headquarters at Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Hyderabad – 500075 (9:30 AM – 7:00 PM).',
   },
 ];
 
@@ -89,6 +90,17 @@ export function FaqSection({ variant: _variant = 'home', ptZero = false }: FaqSe
       aria-labelledby="faq-sec-heading"
       className={`fqx-section${ptZero ? ' fqx-section--pt-zero' : ''}`}
     >
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: FAQ_ITEMS.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }}
+      />
       <span className="fqx-mark" aria-hidden="true">
         FAQ
       </span>

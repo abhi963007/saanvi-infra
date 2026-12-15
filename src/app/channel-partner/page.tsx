@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { social } from '@/lib/seo';
 import { ChannelPartnerPage } from '@/views/ChannelPartnerPage';
 
 export const metadata: Metadata = {
+  description: 'Register as a Saanvi Infra Properties channel partner and earn on Saanvi Altius and our other West Hyderabad projects.',
+  ...social('Channel Partner Registration | Saanvi Infra Properties', 'Register as a Saanvi Infra Properties channel partner and earn on Saanvi Altius and our other West Hyderabad projects.', '/og/contact.jpg', '/channel-partner'),
   title: 'Channel Partner Registration',
-  description:
-    'Register as a channel partner with Saanvi Infra Properties for Saanvi Altius and other projects in Kokapet, Narsingi & Manchirevula.',
   alternates: { canonical: '/channel-partner' },
 };
 

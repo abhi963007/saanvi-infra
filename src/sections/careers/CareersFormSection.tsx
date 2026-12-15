@@ -1,9 +1,12 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { SAANVI_CONTACT } from '../../types/site';
 import '../contact/contact-cards.css';
+import { useRouter } from 'next/navigation';
+import { utmLine } from '../../lib/utm';
 
 type FieldKey = 'firstName' | 'lastName' | 'email' | 'phone' | 'role' | 'experience' | 'consent';
 type FieldErrors = Partial<Record<FieldKey, string>>;
@@ -61,6 +64,7 @@ const ROLES = [
 ];
 
 export function CareersFormSection() {
+  const router = useRouter();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
@@ -118,12 +122,17 @@ export function CareersFormSection() {
       const res = await fetch('/api/careers', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ firstName, lastName, email, phone, role, experience, resumeLink, message, consent, website }),
+        body: JSON.stringify({
+          firstName, lastName, email, phone, role, experience, resumeLink,
+          message: `${message}${utmLine() ? `\n\n[Source: ${utmLine()}]` : ''}`,
+          consent, website,
+        }),
       });
       if (!res.ok) {
         setStatus('error');
       } else {
         setStatus('success');
+        router.push('/thank-you?form=careers');
         setFirstName('');
         setLastName('');
         setEmail('');
@@ -153,7 +162,7 @@ export function CareersFormSection() {
               </div>
               <h2 className="contact-aside-title">Build Homes That Families Trust</h2>
               <p className="contact-aside-desc">
-                Since 2012, Saanvi Infra Properties has delivered 20+ residential projects across Kokapet, Narsingi &amp;
+                Since 2012, Saanvi Infra Properties has delivered 12 residential projects across Kokapet, Narsingi &amp;
                 Manchirevula. If you care about quality and want to grow with a focused team, send us your details and
                 our team will contact you when a suitable role opens.
               </p>
@@ -262,7 +271,7 @@ export function CareersFormSection() {
                       }}
                     />
                     <span className="checkbox-label w-form-label">
-                      I agree to let Saanvi Infra Properties contact me about job opportunities.
+                      I agree to be contacted about this application. See our <Link href="/privacy-policy" className="consent-privacy-link">Privacy Policy</Link>.
                     </span>
                   </label>
                   {errors.consent && (

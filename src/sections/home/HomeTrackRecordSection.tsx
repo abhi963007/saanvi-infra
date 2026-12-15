@@ -17,13 +17,6 @@ interface StatCardConfig {
   from: { x: number; y: number; rot: number };
 }
 
-const AUTHOR_AVATARS = [
-  { src: '/images/saanvi/pages/naresh-testimonial.jpeg' },
-  { src: '/images/saanvi/pages/ramaraju-testimonial.jpg' },
-  { src: '/images/69e9e6a9e0392815c0a32cca_3.avif' },
-  { src: '/images/69e9e6a6782c6deb7cb4d09d_4.avif' },
-  { src: '/images/69e9e6a7f57e9021ae28555e_5.avif' },
-];
 
 const STAT_CARDS: StatCardConfig[] = [
   {
@@ -36,7 +29,7 @@ const STAT_CARDS: StatCardConfig[] = [
     from: { x: -34, y: -32, rot: -13 },
   },
   {
-    target: 500,
+    target: 250,
     suffix: '+',
     label: 'Happy Customers',
     description: 'Families across Kokapet, Narsingi & Alkapur Township.',
@@ -45,19 +38,19 @@ const STAT_CARDS: StatCardConfig[] = [
     from: { x: 30, y: -38, rot: 11 },
   },
   {
-    target: 600,
+    target: 400,
     suffix: 'K+',
-    label: 'Sq. Ft. Developed',
-    description: 'Boutique and gated homes handed over on schedule.',
+    label: 'sq ft Delivered',
+    description: 'Gated apartment communities handed over on schedule.',
     icon: Ruler,
     variant: 'light',
     from: { x: -30, y: 36, rot: 9 },
   },
   {
-    target: 150,
+    target: 250,
     suffix: 'K+',
-    label: 'Sq. Ft. Underway',
-    description: 'Saanvi Altius, Avigna & Altrix.',
+    label: 'sq ft Ongoing',
+    description: 'Altius, Avigna, Altrix, Anvaya, Antalya & Arena · plus 350K+ sq ft upcoming.',
     icon: HardHat,
     variant: 'dark',
     badge: 'Ongoing',
@@ -199,7 +192,7 @@ export function HomeTrackRecordSection() {
               </h2>
 
               <p className="tr-text tr-fade" style={{ transitionDelay: '0.4s' }}>
-                20+ delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
+                12 delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
               </p>
 
               <Link
@@ -212,18 +205,13 @@ export function HomeTrackRecordSection() {
               </Link>
 
               <div className="tr-trust tr-fade" style={{ transitionDelay: '0.7s' }}>
-                <div className="tr-avatars" aria-hidden="true">
-                  {AUTHOR_AVATARS.map((avatar, i) => (
-                    <img key={i} src={avatar.src} loading="lazy" alt="" />
-                  ))}
-                </div>
                 <div className="tr-trust-copy">
                   <div className="tr-stars" aria-label="5 out of 5 stars">
                     {[0, 1, 2, 3, 4].map((i) => (
                       <Star key={i} size={14} aria-hidden="true" />
                     ))}
                   </div>
-                  <p>Trusted by 500+ families</p>
+                  <p>Trusted by 250+ families</p>
                 </div>
               </div>
             </div>

@@ -66,7 +66,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                 <SaanviLogo variant="dark" compact height={52} />
               </Link>
               <p className="footer-tagline">
-                Trust, It&apos;s What We Build — Boutique &amp; Gated 3 BHK Communities across Kokapet, Narsingi &amp; Manchirevula.
+                Trust, It’s What We Build — Gated apartment communities across Kokapet, Narsingi &amp; Manchirevula.
               </p>
               <p className="footer-title-two">Property Alerts</p>
               <div className="newsletter-form-block w-form">
@@ -177,6 +177,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                     href={SAANVI_CONTACT.social.facebook}
                     target="_blank"
                     rel="noreferrer"
+                    aria-label="Facebook"
                     className="social-box-two w-inline-block"
                   >
                     <img
@@ -191,6 +192,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                     href={SAANVI_CONTACT.social.instagram}
                     target="_blank"
                     rel="noreferrer"
+                    aria-label="Instagram"
                     className="social-box-two w-inline-block"
                   >
                     <img
@@ -205,6 +207,7 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
                     href={SAANVI_CONTACT.social.youtube}
                     target="_blank"
                     rel="noreferrer"
+                    aria-label="YouTube"
                     className="social-box-two w-inline-block"
                   >
                     <svg

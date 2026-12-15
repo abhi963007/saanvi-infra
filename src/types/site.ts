@@ -139,10 +139,10 @@ export const CATEGORY_LINKS: { label: string; to: string }[] = [
 
 export const SAANVI_CONTACT = {
   brandName: 'Saanvi Infra Properties',
-  shortName: 'Saanvi Properties',
-  tagline: "Trust, It's What We Build",
+  shortName: 'Saanvi Infra Properties',
+  tagline: 'Trust, It’s What We Build',
   hqAddress:
-    'Flat No. 601, Saanvi Srinilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075',
+    'Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075',
   phonePrimary: '+91 99084 80222',
   phonePrimaryHref: 'tel:+919908480222',
   phoneSecondary: '+91 90001 11485',
@@ -152,8 +152,8 @@ export const SAANVI_CONTACT = {
   email: 'saanviinfrasales@gmail.com',
   salesEmail: 'saanviinfrasales@gmail.com',
   hours: 'Mon – Sun · 9:30 AM – 7:00 PM',
-  whatsappPrimary: 'https://wa.link/c321dg',
-  whatsappSecondary: 'https://wa.link/iqpim7',
+  whatsappPrimary: 'https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius',
+  whatsappSecondary: 'https://wa.me/919908480222?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Infra%20Properties',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Saanvi+Srinilayam+Beside+Allu+Studios+Kokapet+Hyderabad+500075',
   social: {
     facebook: 'https://www.facebook.com/people/Saanvi-Infra/pfbid02LKiiYLbG4uASHJ6c5X26UaHRAayUQxBDXCJx9k2Mdzmm3b3M77dxeD6wEwUN1FUtl/',

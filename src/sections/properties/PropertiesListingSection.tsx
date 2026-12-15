@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { ZoomableImage } from '../../components/ZoomableImage';
+import { ProjectEnquiry } from '../../components/ProjectEnquiry';
 import { useParams, usePathname } from 'next/navigation';
 import {
   ArrowLeft,
@@ -158,6 +159,7 @@ export function PropertyCard({
                 {property.badge}
               </div>
               <div className="prop-card-slider">
+                {property.categorySlug !== 'completed' && <span className="render-caption">Artist’s impression</span>}
                 <div
                   className="prop-card-slider__track"
                   style={{ transform: `translate3d(-${safeIdx * 100}%, 0, 0)` }}
@@ -167,7 +169,7 @@ export function PropertyCard({
                       <img
                         loading="lazy"
                         src={slide.src}
-                        alt={`${property.name} — view ${idx + 1}`}
+                        alt={`${property.name}, ${property.location} — ${property.categorySlug === 'completed' ? 'project image' : 'artist’s impression'} ${idx + 1} of ${totalSlides}`}
                         sizes={sizes}
                         srcSet={slide.srcSet}
                         className="property-gallery-image"
@@ -459,9 +461,12 @@ export function PropertiesListingSection({
                   >
                     <img
                       src={selectedProperty.slides[safeSlideIdx].src}
-                      alt={`${selectedProperty.name} view ${safeSlideIdx + 1}`}
+                      alt={`${selectedProperty.name}, ${selectedProperty.location} — ${selectedProperty.categorySlug === 'completed' ? 'project image' : 'artist’s impression'} ${safeSlideIdx + 1} of ${selectedProperty.slides.length}`}
                       className="prop-detail__main-img"
                     />
+                    {selectedProperty.categorySlug !== 'completed' && (
+                      <span className="render-caption">Artist’s impression</span>
+                    )}
                     <span className="prop-detail__zoom-pill">Click to Zoom</span>
                   </button>
                   <div className="prop-detail__thumbs">
@@ -475,7 +480,7 @@ export function PropertiesListingSection({
                       >
                         <img
                           src={s.src}
-                          alt={`${selectedProperty.name} thumbnail ${i + 1}`}
+                          alt=""
                           className="prop-detail__thumb-img"
                           loading="lazy"
                         />
@@ -498,8 +503,14 @@ export function PropertiesListingSection({
                   )}
                   {selectedProperty.sqft && (
                     <div>
-                      <span className="prop-detail__spec-label">Area / Size</span>
+                      <span className="prop-detail__spec-label">Super built-up area</span>
                       <span className="prop-detail__spec-val">{selectedProperty.sqft}</span>
+                    </div>
+                  )}
+                  {selectedProperty.carpetArea && (
+                    <div>
+                      <span className="prop-detail__spec-label">Carpet area</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.carpetArea}</span>
                     </div>
                   )}
                   <div>
@@ -507,11 +518,23 @@ export function PropertiesListingSection({
                     <span className="prop-detail__spec-val">{selectedProperty.scale}</span>
                   </div>
                   <div>
-                    <span className="prop-detail__spec-label">Approvals / Handover</span>
+                    <span className="prop-detail__spec-label">TG-RERA</span>
                     <span className="prop-detail__spec-val">
-                      {selectedProperty.rera || selectedProperty.handover}
+                      {(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '')}
                     </span>
                   </div>
+                  <div>
+                    <span className="prop-detail__spec-label">Status</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.handover}</span>
+                  </div>
+                  {selectedProperty.reraCompletion && (
+                    <div>
+                      <span className="prop-detail__spec-label">
+                        {selectedProperty.categorySlug === 'ongoing' ? 'RERA completion date' : 'Possession'}
+                      </span>
+                      <span className="prop-detail__spec-val">{selectedProperty.reraCompletion}</span>
+                    </div>
+                  )}
                 </div>
 
                 <div className="prop-detail__chips">
@@ -582,6 +605,8 @@ export function PropertiesListingSection({
                 </div>
               </div>
             )}
+
+            {routeProperty && <ProjectEnquiry projectName={routeProperty.name} />}
           </div>
         )}
 

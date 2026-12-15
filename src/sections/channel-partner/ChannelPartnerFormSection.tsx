@@ -1,9 +1,12 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { SAANVI_CONTACT } from '../../types/site';
 import '../contact/contact-cards.css';
+import { useRouter } from 'next/navigation';
+import { utmLine } from '../../lib/utm';
 
 type FieldKey = 'firstName' | 'lastName' | 'company' | 'email' | 'phone' | 'city' | 'consent';
 type FieldErrors = Partial<Record<FieldKey, string>>;
@@ -51,6 +54,7 @@ function TextField({ id, label, value, onChange, error, placeholder, type = 'tex
 }
 
 export function ChannelPartnerFormSection() {
+  const router = useRouter();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [company, setCompany] = useState('');
@@ -108,12 +112,17 @@ export function ChannelPartnerFormSection() {
       const res = await fetch('/api/channel-partner', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ firstName, lastName, company, email, phone, city, reraNumber, message, consent, website }),
+        body: JSON.stringify({
+          firstName, lastName, company, email, phone, city, reraNumber,
+          message: `${message}${utmLine() ? `\n\n[Source: ${utmLine()}]` : ''}`,
+          consent, website,
+        }),
       });
       if (!res.ok) {
         setStatus('error');
       } else {
         setStatus('success');
+        router.push('/thank-you?form=channel-partner');
         setFirstName('');
         setLastName('');
         setCompany('');
@@ -226,7 +235,7 @@ export function ChannelPartnerFormSection() {
                       }}
                     />
                     <span className="checkbox-label w-form-label">
-                      I agree to let Saanvi Infra Properties contact me about the channel partner program.
+                      I agree to be contacted about this enquiry. See our <Link href="/privacy-policy" className="consent-privacy-link">Privacy Policy</Link>.
                     </span>
                   </label>
                   {errors.consent && (

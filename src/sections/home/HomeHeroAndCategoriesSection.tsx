@@ -6,8 +6,11 @@ import Link from 'next/link';
 import { ArrowRight, X } from 'lucide-react';
 import { ScrollHero } from '../../components/ScrollHero';
 import './home-portfolio.css';
+import { useRouter } from 'next/navigation';
+import { utmLine } from '../../lib/utm';
 
 export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactNode }) {
+  const router = useRouter();
   const [modalOpen, setModalOpen] = useState(false);
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
@@ -72,8 +75,8 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
           phone: trimmedPhone,
           interest: 'Saanvi Altius — Kokapet (Flagship 3 BHK)',
           message:
-            message.trim() ||
-            'Interested in Saanvi Altius gated 3 BHK luxury apartments in Kokapet.',
+            (message.trim() || 'Interested in Saanvi Altius gated 3 BHK luxury apartments in Kokapet.') +
+            (utmLine() ? `\n\n[Source: ${utmLine()}]` : ''),
           consent: true,
           website,
         }),
@@ -83,6 +86,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
         throw new Error(data?.error || 'Could not submit inquiry. Please try again.');
       }
       setStatus('success');
+      router.push('/thank-you?form=altius');
       setFullName('');
       setPhone('');
       setEmail('');
@@ -115,7 +119,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
               TG-RERA P02400010511
             </span>
             <span className="hero-luxury-desc">
-              Gated 3 BHK Luxury Residences · 2,440 – 2,800 Sft
+              Gated 3 BHK Luxury Residences · 2,440 – 2,800 sq ft
             </span>
             <span className="hero-luxury-headline">
               <span>Saanvi</span>
@@ -178,7 +182,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
                   Saanvi Altius
                 </h2>
                 <p className="hero-lead-subtitle">
-                  Register your interest for Saanvi Altius 3 BHK gated residences in Kokapet (2,440 – 2,800 Sft).
+                  Register your interest for Saanvi Altius 3 BHK gated residences in Kokapet (2,440 – 2,800 sq ft).
                 </p>
               </div>
 
@@ -240,7 +244,7 @@ export function HomeHeroAndCategoriesSection({ afterHero }: { afterHero?: ReactN
                     <textarea
                       id="hero-lead-msg"
                       rows={3}
-                      placeholder="Preferred flat size (2440–2800 Sft) or site visit time..."
+                      placeholder="Preferred flat size (2440–2800 sq ft) or site visit time..."
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                     />

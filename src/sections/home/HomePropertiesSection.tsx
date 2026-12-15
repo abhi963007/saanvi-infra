@@ -25,11 +25,11 @@ const FEATURED_CORRIDOR_MARKS: {
   logo?: string;
 }[] = [
   { name: 'Saanvi Altius', micro: 'Kokapet · Flagship', href: '/property/saanvi-altius', logo: `${LOGO_DIR}/saanvi-altius-logo.png` },
-  { name: 'Saanvi Avigna', micro: 'Manchirevula', href: '/property/saanvi-avigna-homes' },
-  { name: 'Saanvi Altrix', micro: 'Narsingi Belt', href: '/property/saanvi-altrix-homes', logo: `${LOGO_DIR}/saanvi-altrix-logo.png` },
+  { name: 'Saanvi Avigna', micro: 'Manchirevula, Narsingi', href: '/property/saanvi-avigna-homes' },
+  { name: 'Saanvi Altrix', micro: 'Manchirevula, Narsingi', href: '/property/saanvi-altrix-homes', logo: `${LOGO_DIR}/saanvi-altrix-logo.png` },
   { name: 'Saanvi Anvaya', micro: 'Kokapet', href: '/property/saanvi-anvaya-homes' },
-  { name: 'Saanvi Antalya', micro: 'Kokapet · Narsingi', href: '/property/saanvi-antalya-homes', logo: `${LOGO_DIR}/saanvi-antalya-logo.png` },
-  { name: 'Saanvi Sri Nilayam', micro: 'Kokapet HQ', href: '/property/saanvi-sri-nilayam', logo: `${LOGO_DIR}/saanvi-sri-nilayam-logo.png` },
+  { name: 'Saanvi Antalya', micro: 'Kokapet, Narsingi', href: '/property/saanvi-antalya-homes', logo: `${LOGO_DIR}/saanvi-antalya-logo.png` },
+  { name: 'Saanvi Arena', micro: 'Snehita Hills, Appa Junction', href: '/property/saanvi-arena-homes' },
 ];
 
 export function HomePropertiesSection() {
