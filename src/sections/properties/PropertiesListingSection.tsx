@@ -333,22 +333,12 @@ export function PropertiesListingSection({
     setInlineSlug(null);
     setQuery('');
     if (isDetailRoute) {
-      // Land on the project details (just below the hero banner), not the top of the page.
-      const toDetails = () => {
-        const el = detailRef.current;
-        if (!el) return;
-        const top = el.getBoundingClientRect().top + window.scrollY - 110;
-        window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
-      };
-      const raf = requestAnimationFrame(toDetails);
-      // Next.js resets scroll to the top right after navigation; apply again once it has.
-      const t1 = window.setTimeout(toDetails, 120);
-      const t2 = window.setTimeout(toDetails, 450);
-      return () => {
-        cancelAnimationFrame(raf);
-        window.clearTimeout(t1);
-        window.clearTimeout(t2);
-      };
+      // Open a project at its hero banner (project name, details and photo).
+      const toTop = () => window.scrollTo({ top: 0, behavior: 'auto' });
+      toTop();
+      // Next.js resets scroll after navigation; make sure the hero is what stays in view.
+      const t1 = window.setTimeout(toTop, 120);
+      return () => window.clearTimeout(t1);
     }
     if (slug) {
       setActiveCategory(normalizeCategorySlug(slug));
