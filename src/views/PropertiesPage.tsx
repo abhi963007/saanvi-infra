@@ -90,6 +90,7 @@ export function PropertiesPage() {
         subtitle={bannerSubtitle}
         image={bannerImage}
         singleLine={Boolean(selectedProperty || categoryMeta)}
+        hideMetaOnSmall={Boolean(selectedProperty)}
       />
       <PropertiesListingSection onCategoryChange={setPickedCategory} />
       <Footer variant="base" wfPageId={PAGE_META.properties.wfPage} />

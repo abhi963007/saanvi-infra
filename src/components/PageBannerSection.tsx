@@ -6,6 +6,8 @@ interface PageBannerSectionProps {
   eyebrow?: string;
   image?: string;
   singleLine?: boolean;
+  /** On tablet and phone, show only the title (the details are repeated right below). */
+  hideMetaOnSmall?: boolean;
 }
 
 const DEFAULT_SUBTITLES: Record<string, string> = {
@@ -60,6 +62,7 @@ export function PageBannerSection({
   eyebrow,
   image,
   singleLine = false,
+  hideMetaOnSmall = false,
 }: PageBannerSectionProps) {
   const resolvedSubtitle = subtitle ?? DEFAULT_SUBTITLES[title] ?? '';
   const resolvedImage = image || PAGE_HERO_IMAGES[title] || FALLBACK_POSTER;
@@ -75,7 +78,7 @@ export function PageBannerSection({
         : '';
 
   return (
-    <section className="page-hero">
+    <section className={`page-hero${hideMetaOnSmall ? ' page-hero--hide-meta-small' : ''}`}>
       <div key={title} className="page-hero__box">
         <img
           className="page-hero__video"

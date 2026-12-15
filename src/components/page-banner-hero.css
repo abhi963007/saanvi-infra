@@ -303,3 +303,24 @@
   padding-bottom: 0.62em;
   margin-bottom: 0.1em;
 }
+
+/* Project pages on tablet/phone: only the project name in the hero; location, units and RERA are in the details below */
+@media (max-width: 1023px) {
+  .page-hero--hide-meta-small .page-hero__eyebrow,
+  .page-hero--hide-meta-small .page-hero__subtitle {
+    display: none;
+  }
+}
+
+/* Project pages on desktop: project name first, then the location chip and RERA line beneath it */
+@media (min-width: 1024px) {
+  .page-hero--hide-meta-small .page-hero__title-mask { order: 1; }
+  .page-hero--hide-meta-small .page-hero__eyebrow {
+    order: 2;
+    margin: clamp(10px, 1.6vh, 18px) 0 0;
+  }
+  .page-hero--hide-meta-small .page-hero__subtitle {
+    order: 3;
+    margin: clamp(12px, 1.8vh, 18px) 0 0;
+  }
+}
