@@ -168,17 +168,8 @@ export function WebflowScripts() {
       win.WebFont?.load({
         google: {
           families: [
-            'Inter Tight:400,500,600,700',
-            'Rubik:400,500,600,700',
-            'Big Shoulders Display:700,800',
-            'Limelight:400',
-            'Cinzel:400,500,600,700',
-            'Cinzel Decorative:400,700',
-            'Cormorant Garamond:500,600',
             'Cormorant SC:300,400,500,600',
             'Lato:300,400,700',
-            'Montserrat:400,500',
-            'Michroma:400',
           ],
         },
       });

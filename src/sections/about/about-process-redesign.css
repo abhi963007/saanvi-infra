@@ -61,7 +61,7 @@
 }
 
 .abt-process__pill-text {
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: 0.78rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -72,19 +72,17 @@
 
 .abt-process__heading {
   font-family: var(--font-heading) !important;
-  font-size: clamp(1.58rem, 2.4vw, 2.17rem) !important;
-  font-weight: var(--heading-weight) !important;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem) !important;
+  font-weight: 500 !important;
   line-height: 1.15 !important;
-  letter-spacing: var(--heading-tracking) !important;
+  letter-spacing: -0.03em !important;
   color: #1c1c1a !important;
   text-align: center !important;
   margin: 0 !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-process__sub {
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: clamp(0.95rem, 1.2vw, 1.05rem) !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
@@ -107,7 +105,7 @@
   display: flex !important;
   align-items: center !important;
   gap: 10px !important;
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
 }
 
 .abt-process__node-num {
@@ -194,7 +192,7 @@
 }
 
 .abt-process__step-badge {
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: 0.78rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.06em !important;
@@ -208,9 +206,9 @@
 }
 
 .abt-process__step-watermark {
-  font-family: Rubik, sans-serif !important;
+  font-family: var(--font-heading) !important;
   font-size: 1.6rem !important;
-  font-weight: 300 !important;
+  font-weight: 500 !important;
   color: rgba(24, 56, 96, 0.18) !important;
   letter-spacing: -0.04em !important;
 }
@@ -258,18 +256,16 @@
 
 .abt-process__card-title {
   font-family: var(--font-heading) !important;
-  font-size: 1.32rem !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
   color: #1c1c1a !important;
   margin: 0 !important;
   line-height: 1.25 !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-process__card-text {
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: 0.93rem !important;
   font-weight: 400 !important;
   line-height: 1.62 !important;
@@ -287,7 +283,7 @@
   background: rgba(24, 56, 96, 0.05) !important;
   border: 1px solid rgba(24, 56, 96, 0.08) !important;
   width: fit-content !important;
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: 0.78rem !important;
   font-weight: 600 !important;
   color: #183860 !important;
@@ -309,7 +305,7 @@
 }
 
 .abt-process__card-link {
-  font-family: "Inter Tight", sans-serif !important;
+  font-family: var(--font-body) !important;
   font-size: 0.88rem !important;
   font-weight: 600 !important;
   color: #183860 !important;
@@ -411,7 +407,7 @@
     gap: 10px !important;
   }
   .abt-process__heading {
-    font-size: 1.24rem !important;
+    font-size: 1.65rem !important;
   }
   .abt-process__sub {
     font-size: 0.9rem !important;

@@ -48,7 +48,7 @@
   filter: invert(1) brightness(2);
 }
 .abt-story__pill-text {
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -60,19 +60,17 @@
 .abt-story__heading {
   margin: 0 !important;
   font-family: var(--font-heading) !important;
-  font-size: clamp(27px, 3.15vw, 45px) !important;
-  font-weight: var(--heading-weight) !important;
+  font-size: clamp(36px, 4.2vw, 60px) !important;
+  font-weight: 500 !important;
   line-height: 1.06 !important;
-  letter-spacing: var(--heading-tracking) !important;
+  letter-spacing: 0 !important;
   color: #0f2744 !important;
   text-wrap: balance;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .abt-story__lead {
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-body);
   font-size: clamp(21px, 1.8vw, 26px);
   font-weight: 500;
   line-height: 1.4;
@@ -82,7 +80,7 @@
 .abt-story__body {
   margin: 0;
   max-width: 62ch;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 16.5px;
   line-height: 1.75;
   color: #4a4a48;
@@ -143,24 +141,22 @@
 .abt-story__value-num {
   display: block;
   margin-bottom: 18px;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-family: var(--font-heading);
   font-size: 18px;
   color: #b88848;
 }
 .abt-story__value-title {
   margin: 0 0 12px !important;
   font-family: var(--font-heading) !important;
-  font-size: clamp(19.5px, 1.65vw, 24px) !important;
-  font-weight: var(--heading-weight) !important;
+  font-size: clamp(26px, 2.2vw, 32px) !important;
+  font-weight: 500 !important;
   line-height: 1.1 !important;
   color: #0f2744 !important;
-  text-transform: var(--heading-transform);
-  letter-spacing: var(--heading-tracking);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .abt-story__value-text {
   margin: 0;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.7;
   color: #4a4a48;
@@ -191,7 +187,7 @@
 }
 .abt-story__stat-unit {
   order: 2;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -200,7 +196,7 @@
 }
 .abt-story__stat-num {
   order: 1;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: clamp(44px, 4.4vw, 64px);
   font-weight: 500;
   line-height: 1;
@@ -211,7 +207,7 @@
 }
 .abt-story__stat-label {
   order: 3;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.72);

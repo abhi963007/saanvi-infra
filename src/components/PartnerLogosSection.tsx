@@ -80,7 +80,7 @@ export function PartnerLogosSection({ pZero = false }: PartnerLogosSectionProps)
 
         <h2
           id="associated-brands-heading"
-          className="font-display text-[clamp(24px,2.8vw,38px)] font-normal uppercase leading-[1.2] tracking-[0.02em] [-webkit-text-stroke:0.022em_currentColor] text-white mb-3 break-words"
+          className="font-display text-[clamp(32px,3.6vw,48px)] font-normal leading-[1.15] tracking-[-0.02em] text-white mb-3"
         >
           Trusted Material Partners
         </h2>

@@ -35,7 +35,7 @@
   position: absolute;
   right: -2vw;
   bottom: -0.12em;
-  font-family: "Cormorant SC", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: clamp(180px, 30vw, 520px);
   line-height: 0.9;
   letter-spacing: 0.02em;
@@ -69,7 +69,7 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 16px;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -85,13 +85,11 @@
 .tr-heading {
   margin: 0 0 18px;
   font-family: var(--font-heading);
-  font-weight: var(--heading-weight);
-  font-size: clamp(27px, 3.15vw, 48px);
+  font-weight: 500;
+  font-size: clamp(36px, 4.2vw, 64px);
   line-height: 1.08;
-  letter-spacing: var(--heading-tracking);
+  letter-spacing: -0.01em;
   color: #0f2744;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 .tr-line-mask {
   display: block;
@@ -109,7 +107,7 @@
 .tr-text {
   margin: 0 0 24px;
   max-width: 420px;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.6;
   color: #4a5568;
@@ -123,7 +121,7 @@
   border-radius: 999px;
   background: #0f2744;
   color: #fff;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
@@ -177,7 +175,7 @@
 }
 .tr-trust-copy p {
   margin: 2px 0 0;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   font-weight: 500;
   color: #10243e;
@@ -275,7 +273,7 @@
   border-radius: 999px;
   background: rgba(184, 136, 72, 0.2);
   border: 1px solid rgba(184, 136, 72, 0.4);
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -293,7 +291,7 @@
   display: flex;
   align-items: baseline;
   margin: 0 0 8px;
-  font-family: "Cormorant SC", Georgia, serif;
+  font-family: var(--font-heading);
   font-weight: 500;
   font-size: clamp(46px, 6.6vh, 68px);
   line-height: 1;
@@ -323,7 +321,7 @@
 
 .tr-label {
   margin: 0 0 8px;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -336,7 +334,7 @@
 }
 .tr-desc {
   margin: 0;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.55;
   color: #5a6472;
@@ -378,7 +376,7 @@
     max-width: 520px;
   }
   .tr-heading {
-    font-size: clamp(25.5px, 4.5vw, 39px);
+    font-size: clamp(34px, 6vw, 52px);
   }
   .tr-eyebrow {
     margin-bottom: 12px;

@@ -96,7 +96,7 @@
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: #faf8f4;
-  font-family: var(--_font-family---secondary-font, "Lato", sans-serif);
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -112,7 +112,7 @@
   margin: 0 0 clamp(14px, 2vh, 24px);
   max-width: 680px;
   color: rgba(255, 255, 255, 0.94);
-  font-family: var(--_font-family---secondary-font, "Lato", sans-serif);
+  font-family: var(--font-body);
   font-size: clamp(16px, 1.45vw, 24px);
   font-weight: 300;
   line-height: 1.35;
@@ -139,13 +139,12 @@
   color: #ffffff;
   font-family: var(--font-heading);
   font-size: clamp(48px, 9.2vw, 138px);
-  font-weight: var(--heading-weight);
+  font-weight: 500;
   line-height: 0.98;
-  letter-spacing: var(--heading-tracking);
-  text-transform: var(--heading-transform);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
   text-shadow: 0 6px 28px rgba(10, 18, 30, 0.38);
   animation: lpHeroTitleRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .page-hero__title--project {
@@ -163,7 +162,7 @@
 .page-hero__title--single {
   font-size: clamp(
     32px,
-    min(7.2vw, calc((min(100vw, 1440px) - 112px) / var(--hero-title-chars, 18) * 1.02)),
+    min(7.2vw, calc((min(100vw, 1440px) - 112px) / var(--hero-title-chars, 18) * 1.4)),
     96px
   );
   line-height: 1.02;
@@ -177,7 +176,7 @@
     white-space: normal;
     text-wrap: balance;
     overflow-wrap: normal;
-    font-size: clamp(24px, 4.2vw, 40px);
+    font-size: clamp(32px, 6vw, 58px);
     line-height: 1.14;
     letter-spacing: 0.015em;
   }
@@ -256,7 +255,7 @@
 
   .page-hero__title.page-hero__title--single {
     /* small, minimal heading on phones; the longest word (MANCHIREVULA) still fits on one line */
-    font-size: clamp(17px, 5.2vw, 28px);
+    font-size: clamp(27px, 8.4vw, 40px);
     white-space: normal;
     overflow-wrap: normal;
     word-break: normal;
@@ -322,5 +321,12 @@
   .page-hero--hide-meta-small .page-hero__subtitle {
     order: 3;
     margin: clamp(12px, 1.8vh, 18px) 0 0;
+  }
+}
+
+/* Phones: keep the project name above the floating Enquire / WhatsApp buttons */
+@media (max-width: 767px) {
+  .page-hero--hide-meta-small .page-hero__content {
+    padding-bottom: 104px;
   }
 }

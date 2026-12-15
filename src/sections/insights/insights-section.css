@@ -90,7 +90,7 @@
 }
 
 .blog-box .blog-date {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.85rem !important;
   font-weight: 500 !important;
   color: #71717a !important;
@@ -100,16 +100,14 @@
 
 .blog-box .blog-title {
   font-family: var(--font-heading) !important;
-  font-size: 1.2rem !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: 1.45rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
   line-height: 1.4 !important;
   color: #1c1c1a !important;
   margin-bottom: 0 !important;
   flex-grow: 1 !important;
   transition: color 0.25s ease !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .blog-box:hover .blog-title {
@@ -277,7 +275,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 400;
     color: #1c1c1a;
@@ -332,7 +330,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 500;
     color: #1c1c1a;
@@ -535,7 +533,7 @@
   border-radius: 999px;
   background: #faf8f4;
   color: #183860;
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 13.5px;
   font-weight: 600;
   text-decoration: none;
@@ -548,7 +546,7 @@
 }
 
 .ins-reader__pill {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 12.5px;
   font-weight: 600;
   color: #475569;
@@ -598,7 +596,7 @@
 }
 
 .ins-reader__body p {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.72;
   color: #27272a;
@@ -620,14 +618,12 @@
 
 .ins-more-heading {
   font-family: var(--font-heading) !important;
-  font-size: clamp(1.1rem, 1.65vw, 1.39rem) !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em !important;
   line-height: 1.22 !important;
   color: #1c1c1a !important;
   margin: 0 0 24px !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .ins-reader__actions {
@@ -647,7 +643,7 @@
   gap: 10px;
   height: 48px;
   border-radius: 999px;
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 14.5px;
   font-weight: 500;
   text-decoration: none;
@@ -882,7 +878,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 400;
     color: #1c1c1a;
@@ -944,7 +940,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 500;
     color: #1c1c1a;

@@ -81,7 +81,7 @@
 }
 
 .contact-page-section .contact-pill-text {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 11px !important;
   font-weight: 600 !important;
   letter-spacing: 0.09em !important;
@@ -91,18 +91,16 @@
 
 .contact-page-section .contact-aside-title {
   font-family: var(--font-heading) !important;
-  font-size: clamp(19.5px, 1.88vw, 25.5px) !important;
-  font-weight: var(--heading-weight) !important;
+  font-size: clamp(26px, 2.5vw, 34px) !important;
+  font-weight: 500 !important;
   line-height: 1.18 !important;
-  letter-spacing: var(--heading-tracking) !important;
+  letter-spacing: -0.02em !important;
   color: #ffffff !important;
   margin: 0 0 14px 0 !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-aside-desc {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 15px !important;
   line-height: 1.65 !important;
   color: rgba(255, 255, 255, 0.78) !important;
@@ -124,7 +122,7 @@
 }
 
 .contact-page-section .contact-aside-kicker {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 11px !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -141,7 +139,7 @@
 }
 
 .contact-page-section .contact-aside-link {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 16px !important;
   font-weight: 500 !important;
   color: #ffffff !important;
@@ -162,7 +160,7 @@
   border-radius: 999px !important;
   background-color: rgba(255, 255, 255, 0.12) !important;
   color: #ffffff !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13px !important;
   font-weight: 500 !important;
   text-decoration: none !important;
@@ -174,7 +172,7 @@
 }
 
 .contact-page-section .contact-aside-note {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13.5px !important;
   line-height: 1.55 !important;
   color: rgba(255, 255, 255, 0.78) !important;
@@ -211,7 +209,7 @@
 }
 
 .contact-page-section .contact-field-label {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13px !important;
   font-weight: 600 !important;
   letter-spacing: 0.01em !important;
@@ -228,7 +226,7 @@
   border-radius: 12px !important;
   border: 1px solid rgba(24, 56, 96, 0.16) !important;
   background-color: #faf8f4 !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 15px !important;
   color: var(--dark-two, #1c1c1a) !important;
   box-sizing: border-box !important;
@@ -331,7 +329,7 @@
   border-radius: 9px !important;
   background: transparent !important;
   text-align: left !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 14px !important;
   font-weight: 500 !important;
   line-height: 1.4 !important;
@@ -364,7 +362,7 @@
 }
 
 .contact-page-section .contact-field-error {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 12.5px !important;
   color: #b42318 !important;
   margin: 0 !important;
@@ -402,7 +400,7 @@
 }
 
 .contact-page-section .checkbox-label {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13.5px !important;
   line-height: 1.45 !important;
   color: var(--text-color, #52525b) !important;
@@ -420,7 +418,7 @@
   border-radius: 999px !important;
   background-color: var(--primary-color, #183860) !important;
   color: var(--light, #ffffff) !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 15px !important;
   font-weight: 500 !important;
   cursor: pointer !important;
@@ -481,7 +479,7 @@
 
 .contact-page-section .contact-map-eyebrow {
   display: block !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 11px !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -492,17 +490,15 @@
 
 .contact-page-section .contact-map-title {
   font-family: var(--font-heading) !important;
-  font-size: 22px !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: 26px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em !important;
   color: var(--dark-two, #1c1c1a) !important;
   margin: 0 !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-map-subtitle {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 14px !important;
   color: var(--text-color, #52525b) !important;
   margin: 4px 0 0 0 !important;
@@ -517,7 +513,7 @@
   background-color: #faf8f4 !important;
   border: 1px solid rgba(24, 56, 96, 0.16) !important;
   color: var(--primary-color, #183860) !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 14px !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -593,7 +589,7 @@
 }
 
 .contact-page-section .contact-directory-kicker {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 11.5px !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -610,7 +606,7 @@
 }
 
 .contact-page-section .contact-directory-primary {
-  font-family: var(--_font-family---secondary-font, "Lato", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 19px !important;
   font-weight: 400 !important;
   letter-spacing: -0.01em !important;
@@ -624,7 +620,7 @@
 }
 
 .contact-page-section .contact-directory-secondary {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 16px !important;
   font-weight: 500 !important;
   color: var(--text-color, #444444) !important;
@@ -637,7 +633,7 @@
 }
 
 .contact-page-section .contact-directory-office-title {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13.5px !important;
   font-weight: 600 !important;
   color: var(--dark-two, #1c1c1a) !important;
@@ -645,7 +641,7 @@
 }
 
 .contact-page-section .contact-directory-note {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 14px !important;
   line-height: 1.55 !important;
   color: var(--text-color, #52525b) !important;
@@ -658,7 +654,7 @@
   gap: 6px !important;
   margin-top: auto !important;
   padding-top: 8px !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 14.5px !important;
   font-weight: 600 !important;
   color: var(--primary-color, #183860) !important;
@@ -706,18 +702,16 @@
 
 .contact-page-section .contact-office-title {
   font-family: var(--font-heading) !important;
-  font-size: 20px !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
   color: var(--dark-two, #1c1c1a) !important;
   margin: 4px 0 0 0 !important;
   line-height: 1.25 !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .contact-page-section .contact-office-address {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 15px !important;
   line-height: 1.6 !important;
   color: var(--dark-two, #1c1c1a) !important;
@@ -725,7 +719,7 @@
 }
 
 .contact-page-section .contact-office-status {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 13.5px !important;
   line-height: 1.5 !important;
   color: var(--text-color, #52525b) !important;

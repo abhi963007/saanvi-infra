@@ -64,7 +64,7 @@ export function PropertiesPage() {
       : undefined;
 
   const bannerSubtitle = selectedProperty
-    ? `${selectedProperty.scale} · ${selectedProperty.rera || selectedProperty.handover}`
+    ? [selectedProperty.sqft, selectedProperty.rera || selectedProperty.handover].filter(Boolean).join(' · ')
     : categoryMeta?.subtitle;
 
   const bannerImage = selectedProperty

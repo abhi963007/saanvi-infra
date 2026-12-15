@@ -113,7 +113,7 @@
   align-items: center;
   gap: 12px;
   margin: 0;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -123,7 +123,7 @@
 }
 
 .home-why-num {
-  font-family: "Cormorant SC", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: 24px;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -148,18 +148,17 @@
 .home-why-title {
   margin: 0;
   font-family: var(--font-heading);
-  font-weight: var(--heading-weight);
-  font-size: clamp(25.5px, 2.7vw, 43.5px);
+  font-weight: 500;
+  font-size: clamp(34px, 3.6vw, 58px);
   line-height: 1.04;
-  letter-spacing: var(--heading-tracking);
-  text-transform: var(--heading-transform);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
   color: #fff;
-  max-width: 16em;
+  max-width: 11em;
   text-shadow: 0 4px 22px rgba(8, 20, 38, 0.4);
   transform-origin: 0 100%;
   transition: opacity 0.7s ease 0.35s, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.2s,
     font-size 0.9s cubic-bezier(0.65, 0, 0.35, 1);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 /* description + button only while open; fixed width so text never reflows mid-animation */
@@ -187,7 +186,7 @@
   margin: 0;
   flex: 1 1 auto;
   max-width: 480px;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.92);
@@ -202,7 +201,7 @@
   border-radius: 10px;
   background: #fff;
   color: #0f2744;
-  font-family: "Lato", "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
@@ -263,7 +262,7 @@
     display: none;
   }
   .home-why-title {
-    font-size: clamp(21px, 6vw, 28.5px);
+    font-size: clamp(28px, 8vw, 38px);
     max-width: 100%;
   }
   .home-why-item:not(.is-open) .home-why-title {
@@ -303,11 +302,11 @@
   bottom: 32px;
   z-index: 1;
   font-family: var(--font-heading);
-  font-size: clamp(18px, 1.5vw, 22px);
-  font-weight: var(--heading-weight);
+  font-size: clamp(20px, 1.6vw, 24px);
+  font-weight: 600;
   line-height: 1.1;
-  letter-spacing: var(--heading-tracking);
-  text-transform: var(--heading-transform);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: #fff;
   white-space: nowrap;
   pointer-events: none;
@@ -315,7 +314,6 @@
   transform: translateY(100%) rotate(0deg);
   opacity: 0;
   transition: opacity 0.4s ease, transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .home-why-item:not(.is-open) .home-why-label {
@@ -361,20 +359,18 @@
 }
 .home-why-eyebrow-label {
   font-family: var(--font-heading);
-  font-size: clamp(16px, 2.2vw, 34px);
-  font-weight: var(--heading-weight);
-  letter-spacing: var(--heading-tracking);
+  font-size: clamp(24px, 2.2vw, 34px);
+  font-weight: 500;
+  letter-spacing: 0.06em;
   line-height: 1;
   text-shadow: 0 3px 18px rgba(8, 20, 38, 0.45);
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 @media screen and (max-width: 767px) {
   .home-why-num {
     font-size: 24px;
   }
   .home-why-eyebrow-label {
-    font-size: clamp(14px, 5vw, 22px);
+    font-size: 22px;
   }
 }
 .home-why-eyebrow {

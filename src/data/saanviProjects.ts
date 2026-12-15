@@ -8,6 +8,13 @@ export interface PropertyFloorPlan {
   src: string;
 }
 
+/**
+ * Every project uses the same fields in the same style, with Saanvi Altius as the model:
+ * - scale: homes · blocks/floors · land area
+ * - overview: what and where, then homes and sizes, then design, amenities and access
+ * - highlights: RERA number, size and BHK, features, location
+ * Leave a field empty when it is not confirmed; the detail page prints "To be announced".
+ */
 export interface PropertyItem {
   slug: string;
   aliases?: string[];
@@ -52,11 +59,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Altius',
     price: 'Kokapet',
     sublabel: 'Ongoing · New Launch · 88 homes',
-    scale: '4,547 sq yds · 88 Gated 3 BHK Residences',
+    scale: '88 homes · 11 floors · 4,547 sq yds',
     handover: 'Ongoing · New Launch',
     rera: 'TG-RERA: P02400010511',
     overview:
-      'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 Floors, it offers 88 spacious East & West-facing 3 BHK luxury apartments (2,440 – 2,800 sq ft) designed by Design G Architects—complete with swimming pool, party lawn, covered deck, and rapid access to the Financial District & Neopolis.',
+      'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 floors, it offers 88 East & West-facing 3 BHK apartments of 2,440 – 2,800 sq ft. Designed by Design G Architects, it includes a swimming pool, party lawn and covered deck, with quick access to the Financial District and Neopolis.',
     highlights: [
       'TG-RERA: P02400010511',
       '2,440 – 2,800 sq ft 3 BHK',
@@ -84,17 +91,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Avigna Homes',
     price: 'Manchirevula',
     sublabel: 'Ongoing · 10 homes',
-    scale: 'Standalone Boutique Enclave · 10 Exclusive 3 BHK Homes',
+    scale: '10 homes · 5 floors',
     handover: 'Ongoing',
     rera: 'TG-RERA: P02400010424',
     overview:
-      'An exclusive low-density boutique residential enclave of just 10 spacious 3 BHK apartments across 5 floors (1,682 sq ft each) in Manchirevula, Narsingi. Designed by Udbhava Architects along a 50-ft approach road with East & West facing options, zero shared walls, and seamless connectivity to Financial District and Gachibowli.',
+      'Saanvi Avigna Homes is a standalone boutique residential project in Manchirevula, Narsingi. It offers 10 spacious 3 BHK apartments of 1,682 sq ft each across 5 floors, with East & West-facing options and zero shared walls. Designed by Udbhava Architects on a 50 ft approach road, it has solar fencing and power backup, and connects easily to the Financial District and Gachibowli.',
     highlights: [
       'TG-RERA: P02400010424',
-      '10 Boutique 3 BHK Homes · 5 Floors',
-      '50 ft Wide Road Approach',
-      '100% Vaastu & Cross-Ventilation',
-      'Solar Fencing & Power Backup',
+      '1,682 sq ft 3 BHK',
+      '50 ft Wide Approach Road',
+      '100% Vaastu · East & West',
+      'Manchirevula, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-avigna-homes/card-01.webp'),
@@ -115,16 +122,16 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Altrix Homes',
     price: 'Manchirevula',
     sublabel: 'Ongoing · 20 homes',
-    scale: '1,311 sq yds · 20 Luxury 3 BHK Homes',
+    scale: '20 homes · 2 blocks · 1,311 sq yds',
     handover: 'Ongoing',
     rera: 'TG-RERA: A Block P02400010399 · B Block P02400010435',
     overview:
-      'Thoughtfully crafted 2-block boutique community on Osman Sagar Road, Manchirevula, featuring 20 spacious 1,977 sq ft 3 BHK residences (East & West facing). Equipped with gymnasium, multipurpose hall, Varmora vitrified flooring, and Grohe/Jaquar sanitaryware.',
+      'Saanvi Altrix Homes is a boutique 2-block community on Osman Sagar Road in Manchirevula, Narsingi. Spread across 1,311 sq yds, it offers 20 East & West-facing 3 BHK apartments of 1,977 sq ft, with 2 homes per floor in each block. Designed by Udbhava Architects, it includes a gymnasium and multipurpose hall, with Varmora vitrified flooring and Grohe/Jaquar sanitaryware.',
     highlights: [
       'TG-RERA: A Block P02400010399 · B Block P02400010435',
-      '20 Homes · 2 Homes/Floor/Block',
+      '1,977 sq ft 3 BHK',
       'Gymnasium & Multipurpose Hall',
-      'Udbhava Architects Design',
+      '2 Homes per Floor per Block',
       'Minutes to Narsingi & ORR',
     ],
     slides: [
@@ -146,17 +153,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Anvaya Homes',
     price: 'Kokapet',
     sublabel: 'Ongoing · 15 homes',
-    scale: '15 Limited-Edition 3 BHK Residences in Kokapet',
+    scale: '15 homes',
     handover: 'Ongoing',
     rera: 'TG-RERA: P02400009258',
     overview:
-      'A limited-edition boutique project of 15 luxury 3 BHK apartments (1,881, 2,360 & 2,400 sq ft) positioned at the junction of 60 ft and 40 ft wide roads in Kokapet. All units are East facing, with a Tot-Lot play zone and rapid access to Financial District.',
+      'Saanvi Anvaya Homes is a limited-edition boutique project in Kokapet, Narsingi. It offers 15 East-facing 3 BHK apartments in sizes of 1,881, 2,360 and 2,400 sq ft. Set at the junction of 60 ft and 40 ft wide roads, it includes a tot-lot play zone and has quick access to the Financial District.',
     highlights: [
       'TG-RERA: P02400009258',
       '1,881 – 2,400 sq ft 3 BHK',
       '60 ft & 40 ft Wide Corner Roads',
-      '15 Exclusive Units',
-      'Prime Kokapet Address',
+      'All Homes East Facing',
+      'Kokapet, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-anvaya-homes/card-01.webp'),
@@ -176,16 +183,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Antalya Homes',
     price: 'Kokapet',
     sublabel: 'Ongoing · Nearing completion · 20 homes',
-    scale: '2-Block Community · 20 Spacious 3 BHK Apartments',
+    scale: '20 homes · 2 blocks · 5 floors',
     handover: 'Ongoing · Nearing completion',
     rera: 'TG-RERA: P02400007820 / P02400007869',
     overview:
-      'Expansive 3 BHK luxury residences across Block A and Block B in Kokapet, Narsingi, offering generous 2,540 & 2,556 sq ft floor plans across 5 floors with 7-ft wide corridors, 6-ft wide balconies, and full security & power backup.',
+      'Saanvi Antalya Homes is a 2-block residential community in Kokapet, Narsingi. It offers 20 spacious 3 BHK apartments of 2,540 and 2,556 sq ft across 5 floors. The homes have 6 ft wide balconies and 7 ft wide corridors, with full security and power backup.',
     highlights: [
       'TG-RERA: P02400007820 / P02400007869',
-      '2,540 & 2,556 sq ft 3 BHK',
-      '6 ft Wide Balconies & 7 ft Corridors',
-      '20 Residences · 5 Floors',
+      '2,540 – 2,556 sq ft 3 BHK',
+      '6 ft Balconies & 7 ft Corridors',
+      'Security & Power Backup',
+      'Kokapet, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-antalya-homes/card-01.webp'),
@@ -205,16 +213,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Arena Homes',
     price: 'Appa Junction',
     sublabel: 'Ongoing · Nearing handover · 20 homes',
-    scale: '2-Block Community · 20 East-Facing 3 BHK Homes',
+    scale: '20 homes · 2 blocks',
     handover: 'Ongoing · Nearing handover',
     rera: 'TG-RERA: A Block P02400008864 · B Block P02400008820',
     overview:
-      'Well-connected 3 BHK East-facing residences at Snehita Hills, Peeramcheru (Appa Junction), designed by Design G Architects. Located 10 minutes to Gachibowli Financial District and 15 minutes to Rajiv Gandhi International Airport.',
+      'Saanvi Arena Homes is a 2-block residential community at Snehita Hills, Peeramcheru, near Appa Junction. It offers 20 East-facing 3 BHK apartments of 2,025 and 2,030 sq ft. Designed by Design G Architects, it is 10 minutes from the Gachibowli Financial District and 15 minutes from Rajiv Gandhi International Airport.',
     highlights: [
       'TG-RERA: A Block P02400008864 · B Block P02400008820',
-      '2,025 & 2,030 sq ft East Facing',
-      'Design G Architects',
+      '2,025 – 2,030 sq ft 3 BHK',
+      'All Homes East Facing',
       '10 Min to Financial District',
+      'Snehita Hills, Appa Junction',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-arena-homes/card-01.webp'),
@@ -235,15 +244,16 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Bandlaguda Enclave',
     price: 'Bandlaguda Jagir',
     sublabel: '',
-    scale: 'Upcoming Residential Community in Bandlaguda Jagir',
+    scale: '',
     handover: 'Upcoming · Pre-launch',
     rera: 'TG-RERA: P02400010797',
     overview:
-      'Upcoming boutique residential development in Bandlaguda Jagir, Gandipet corridor, with swift access to ORR and Financial District. Project details will be shared soon.',
+      'Saanvi Bandlaguda Enclave is an upcoming boutique residential development in Bandlaguda Jagir, in the Gandipet corridor. The location has swift access to the ORR and the Financial District. Project details will be shared soon.',
     highlights: [
       'TG-RERA: P02400010797',
-      'Upcoming Launch · Bandlaguda',
       'Seamless ORR & Gandipet Access',
+      'Minutes to Financial District',
+      'Bandlaguda Jagir, Gandipet',
     ],
     slides: [],
   },
@@ -257,16 +267,16 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Manchirevula Residences',
     price: 'Manchirevula',
     sublabel: '',
-    scale: 'Upcoming Boutique Community along Manchirevula Corridor',
+    scale: '',
     handover: 'Upcoming · Pre-launch',
     rera: 'HMDA & TG-RERA Under Filing',
     overview:
-      'Following the success of Saanvi Avigna and Saanvi Altrix in Manchirevula, our upcoming enclave brings Vaastu-compliant 3 BHK residences with modern clubhouse conveniences minutes from Kokapet, Narsingi, and ORR Exit 2.',
+      'Saanvi Manchirevula Residences is an upcoming boutique residential community in Manchirevula, West Hyderabad. It follows Saanvi Avigna and Saanvi Altrix in the same neighbourhood, with Vaastu-compliant homes and modern clubhouse conveniences. The location is minutes from Kokapet, Narsingi and ORR Exit 2. Project details will be shared soon.',
     highlights: [
       'HMDA & TG-RERA Under Filing',
-      'Upcoming · Manchirevula Belt',
       '100% Vaastu Compliant',
-      'High-Growth Narsingi Corridor',
+      'Minutes to Kokapet & ORR Exit 2',
+      'Manchirevula, West Hyderabad',
     ],
     slides: [],
   },
@@ -280,15 +290,16 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Aurora Homes',
     price: 'Manchirevula',
     sublabel: 'Delivered Sep 2025 · 15 homes',
-    scale: 'Ready-to-Move 2 & 3 BHK Residences in Manchirevula',
+    scale: '15 homes',
     handover: 'Delivered · Sep 2025',
     rera: 'TG-RERA: P02400008186',
     overview:
-      'Delivered residential enclave in Manchirevula featuring 15 thoughtfully planned 2 & 3 BHK apartments (1,308 & 1,663 sq ft) minutes from ORR and Financial District.',
+      'Saanvi Aurora Homes is a completed residential project in Manchirevula, Narsingi, delivered in September 2025. It offers 15 thoughtfully planned 2 & 3 BHK apartments of 1,308 and 1,663 sq ft. The ORR and the Financial District are minutes away.',
     highlights: [
       'TG-RERA: P02400008186',
+      '1,308 – 1,663 sq ft 2 & 3 BHK',
       'Delivered Sep 2025',
-      '1,308 & 1,663 sq ft',
+      'Minutes to ORR',
       'Manchirevula, Narsingi',
     ],
     slides: [
@@ -309,16 +320,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Aranya Homes',
     price: 'Alkapur Township',
     sublabel: 'Delivered Mar 2025 · 10 homes',
-    scale: '10 Exclusive 3 BHK Homes in Alkapur Township',
+    scale: '10 homes',
     handover: 'Delivered · Mar 2025',
     rera: 'TG-RERA: P02400007511',
     overview:
-      'Completed boutique 3 BHK residential building in Alkapur Township, Manikonda with 1,575 and 1,590 sq ft layouts, solar fencing, and lift backup.',
+      'Saanvi Aranya Homes is a completed boutique residential project in Alkapur Township, Manikonda, delivered in March 2025. It offers 10 exclusive 3 BHK apartments of 1,575 and 1,590 sq ft. The building has solar fencing and lift backup.',
     highlights: [
       'TG-RERA: P02400007511',
+      '1,575 – 1,590 sq ft 3 BHK',
       'Delivered Mar 2025',
-      '1,575 & 1,590 sq ft 3 BHK',
-      'Alkapur Township',
+      'Solar Fencing & Lift Backup',
+      'Alkapur Township, Manikonda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aranya-homes/card-01.webp'),
@@ -338,16 +350,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Athena Homes',
     price: 'Alkapur Township',
     sublabel: 'Delivered Dec 2024 · 25 homes',
-    scale: '25 Homes across 2 Blocks in Alkapur Township',
+    scale: '25 homes · 2 blocks',
     handover: 'Delivered · Dec 2024',
     rera: 'TG-RERA: A Block P02400007112 · B Block P02400007659',
     overview:
-      'Delivered 2-block community offering 2 & 3 BHK apartments (1,230 – 2,085 sq ft) in Alkapur Township, Neknampur / Manikonda.',
+      'Saanvi Athena Homes is a completed 2-block residential community in Alkapur Township, Manikonda, delivered in December 2024. It offers 25 apartments in 2 & 3 BHK layouts of 1,230 – 2,085 sq ft.',
     highlights: [
       'TG-RERA: A Block P02400007112 · B Block P02400007659',
+      '1,230 – 2,085 sq ft 2 & 3 BHK',
       'Delivered Dec 2024',
-      '25 Residences · 2 Blocks',
-      '1,230 – 2,085 sq ft',
+      '2 Residential Blocks',
+      'Alkapur Township, Manikonda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-athena-homes/card-01.webp'),
@@ -368,16 +381,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Aura Homes',
     price: 'Narsingi',
     sublabel: 'Delivered Jul 2024 · 10 homes',
-    scale: '10 Boutique 2 & 3 BHK Apartments in Narsingi',
+    scale: '10 homes',
     handover: 'Delivered · Jul 2024',
     rera: 'TG-RERA: P02400006410',
     overview:
-      'Completed boutique residential building in Narsingi featuring 10 apartments (1,290 – 1,600 sq ft) with Vaastu-compliant planning.',
+      'Saanvi Aura Homes is a completed boutique residential project in Narsingi, Hyderabad, delivered in July 2024. It offers 10 apartments in 2 & 3 BHK layouts of 1,290 – 1,600 sq ft, with Vaastu-compliant planning.',
     highlights: [
       'TG-RERA: P02400006410',
+      '1,290 – 1,600 sq ft 2 & 3 BHK',
       'Delivered Jul 2024',
-      '1,290 – 1,600 sq ft',
-      'Narsingi Locale',
+      'Vaastu-Compliant Planning',
+      'Narsingi, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aura-homes/card-01.webp'),
@@ -397,16 +411,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Auroville Homes',
     price: 'Manikonda',
     sublabel: 'Delivered Jun 2024 · 40 homes',
-    scale: '40 Residences across 2 Blocks in Manikonda',
+    scale: '40 homes · 2 blocks',
     handover: 'Delivered · Jun 2024',
     rera: 'TG-RERA: A Block P02400006216 · B Block P02400006399',
     overview:
-      'Completed and occupied 2-block apartment project in Manikonda with 40 well-proportioned 2 & 3 BHK homes.',
+      'Saanvi Auroville Homes is a completed and occupied 2-block residential community in Manikonda, Hyderabad, delivered in June 2024. It offers 40 well-proportioned 2 & 3 BHK apartments of 1,360 – 1,605 sq ft.',
     highlights: [
       'TG-RERA: A Block P02400006216 · B Block P02400006399',
+      '1,360 – 1,605 sq ft 2 & 3 BHK',
       'Delivered Jun 2024',
-      '40 Homes · 2 Blocks',
-      '1,360 – 1,605 sq ft',
+      '2 Residential Blocks',
+      'Manikonda, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-auroville-homes/card-01.webp'),
@@ -427,16 +442,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Advaitha Homes',
     price: 'Alkapur Township',
     sublabel: 'Delivered May 2024 · 15 homes',
-    scale: '15 Residences in Alkapur Township',
+    scale: '15 homes',
     handover: 'Delivered · May 2024',
     rera: 'TG-RERA: P02400005848',
     overview:
-      'Delivered residential enclave of 15 well-crafted 2 & 2.5 BHK apartments (1,255 – 1,485 sq ft) in Alkapur Township, Neknampur.',
+      'Saanvi Advaitha Homes is a completed and occupied residential project in Alkapur Township, Manikonda, delivered in May 2024. It offers 15 well-crafted 2 & 2.5 BHK apartments of 1,255 – 1,485 sq ft.',
     highlights: [
       'TG-RERA: P02400005848',
+      '1,255 – 1,485 sq ft 2 & 2.5 BHK',
       'Delivered May 2024',
-      '1,255 – 1,485 sq ft',
-      '15 Families Occupied',
+      'Fully Occupied',
+      'Alkapur Township, Manikonda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-advaitha/card-01.webp'),
@@ -456,17 +472,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Aurelia Homes',
     price: 'Narsingi',
     sublabel: 'Delivered Mar 2023 · 40 homes',
-    scale: '40 Residences across 2 Phases in Narsingi',
+    scale: '40 homes · 2 phases',
     handover: 'Delivered · Mar 2023',
     rera: 'TG-RERA: A Block P02400004944 · B Block P02400004924',
     overview:
-      'Established 2-phase residential community in Narsingi delivered in March 2023 with 40 families enjoying peaceful living minutes from Financial District.',
+      'Saanvi Aurelia Homes is a completed and occupied 2-phase residential community in Narsingi, Hyderabad, delivered in March 2023. It offers 40 apartments in 2 & 3 BHK layouts of 1,204 – 1,400 sq ft. The Financial District is minutes away.',
     highlights: [
       'TG-RERA: A Block P02400004944 · B Block P02400004924',
+      '1,204 – 1,400 sq ft 2 & 3 BHK',
       'Delivered Mar 2023',
-      '40 Homes · 2 Phases',
-      '1,204 – 1,400 sq ft',
-      'Narsingi',
+      'Minutes to Financial District',
+      'Narsingi, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aurelia/card-01.webp'),
@@ -484,15 +500,16 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Aastha',
     price: 'Narsingi',
     sublabel: 'Delivered Jun 2022 · 15 homes',
-    scale: '15 Occupied Residences in Narsingi',
+    scale: '15 homes',
     handover: 'Delivered · Jun 2022',
     rera: 'TG-RERA: P02400004330',
     overview:
-      'Completed 15-unit residential project in Marva Township, Narsingi delivered in June 2022.',
+      'Saanvi Aastha is a completed and occupied residential project in Marva Township, Narsingi, delivered in June 2022. It offers 15 apartments in 2 & 3 BHK layouts of 1,275 – 1,652 sq ft.',
     highlights: [
       'TG-RERA: P02400004330',
+      '1,275 – 1,652 sq ft 2 & 3 BHK',
       'Delivered Jun 2022',
-      '1,275 – 1,652 sq ft',
+      'Fully Occupied',
       'Marva Township, Narsingi',
     ],
     slides: [
@@ -514,14 +531,14 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Avasa',
     price: 'Alkapur Township',
     sublabel: 'Delivered Feb 2021 · 15 homes',
-    scale: '15 Occupied Homes in Alkapur Township, Manikonda',
+    scale: '15 homes',
     handover: 'Delivered · Feb 2021',
     overview:
-      'Completed boutique residential project in Alkapur Township, Manikonda, handed over on schedule in February 2021.',
+      'Saanvi Avasa is a completed and occupied boutique residential project in Alkapur Township, Manikonda, handed over on schedule in February 2021. It offers 15 apartments in 2 & 3 BHK layouts of 1,216 – 1,603 sq ft.',
     highlights: [
+      '1,216 – 1,603 sq ft 2 & 3 BHK',
       'Delivered Feb 2021',
-      '1,216 – 1,603 sq ft',
-      '15 Residences',
+      'Fully Occupied',
       'Alkapur Township, Manikonda',
     ],
     slides: [
@@ -543,16 +560,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi SriNilayam',
     price: 'Kokapet',
     sublabel: 'Delivered · 10 homes',
-    scale: '10 Exclusive 3 BHK Apartments Beside Allu Studios',
+    scale: '10 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400007308',
     overview:
-      'Landmark Kokapet residential project beside Allu Studios that also houses Saanvi Infra Properties headquarters—featuring expansive 2,394 & 2,430 sq ft 3 BHK homes.',
+      'Saanvi SriNilayam is a completed residential project in Kokapet, Hyderabad, beside Allu Studios. It offers 10 exclusive 3 BHK apartments of 2,394 and 2,430 sq ft. The building also houses the Saanvi Infra Properties headquarters.',
     highlights: [
       'TG-RERA: P02400007308',
-      'Delivered · Kokapet',
       '2,394 – 2,430 sq ft 3 BHK',
       'Beside Allu Studios',
+      'Home to Our Head Office',
+      'Kokapet, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-sri-nilayam/card-01.webp'),
@@ -572,16 +590,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Ambience Homes',
     price: 'Manikonda',
     sublabel: 'Delivered · 20 homes',
-    scale: '20 Luxury 3 BHK Residences in Manikonda',
+    scale: '20 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400008789',
     overview:
-      'Crafted by Design G Architects, Saanvi Ambience Homes offers 1,755, 1,890, and 2,000 sq ft 3 BHK homes in Manikonda / Puppalguda with quick connectivity to Jubilee Hills and Financial District.',
+      'Saanvi Ambience Homes is a completed residential project in Puppalguda, Manikonda. It offers 20 apartments in 3 BHK layouts of 1,755, 1,890 and 2,000 sq ft. Designed by Design G Architects, it connects quickly to Jubilee Hills and the Financial District.',
     highlights: [
       'TG-RERA: P02400008789',
       '1,755 – 2,000 sq ft 3 BHK',
-      'Design G Architects',
-      '20 Exclusive Flats',
+      'Designed by Design G Architects',
+      'Quick Access to Jubilee Hills',
+      'Puppalguda, Manikonda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-ambience-homes/card-01.webp'),
@@ -603,16 +622,17 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     name: 'Saanvi Ayla Homes',
     price: 'Puppalguda',
     sublabel: 'Delivered · 10 homes',
-    scale: '10 Spacious 3 BHK Apartments in Puppalguda',
+    scale: '10 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400008144',
     overview:
-      'Boutique 10-unit residential apartment community in Puppalguda offering well-ventilated 1,490 and 1,615 sq ft 3 BHK layouts close to Narsingi & Financial District.',
+      'Saanvi Ayla Homes is a completed boutique residential project in Puppalguda, Narsingi. It offers 10 well-ventilated 3 BHK apartments of 1,490 and 1,615 sq ft, close to Narsingi and the Financial District.',
     highlights: [
       'TG-RERA: P02400008144',
-      '1,490 & 1,615 sq ft 3 BHK',
-      '10 Boutique Residences',
-      'Prime Puppalguda Locale',
+      '1,490 – 1,615 sq ft 3 BHK',
+      'Well-Ventilated Layouts',
+      'Close to Financial District',
+      'Puppalguda, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-ayla-homes/card-01.webp'),
@@ -628,4 +648,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
 export function findPropertyBySlug(slug?: string): PropertyItem | undefined {
   if (!slug) return undefined;
   return PROPERTIES_DATA.find((p) => p.slug === slug || p.aliases?.includes(slug));
+}
+
+/** Google Maps link for a project. Upcoming sites are not on the map yet, so they open the locality. */
+export function projectMapUrl(item: PropertyItem): string {
+  if (item.mapUrl) return item.mapUrl;
+  const query = item.categorySlug === 'upcoming' ? item.location : `${item.name}, ${item.location}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }

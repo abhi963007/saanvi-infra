@@ -67,7 +67,7 @@
 }
 
 .main-footer .footer-brand-name {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+  font-family: var(--font-body);
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -76,7 +76,7 @@
 }
 
 .main-footer .footer-brand-sub {
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+  font-family: var(--font-body);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.28em;
@@ -88,7 +88,7 @@
 .main-footer .footer-tagline {
   margin: 14px 0 0;
   max-width: 340px;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif);
+  font-family: var(--font-body);
   font-size: 0.9rem;
   line-height: 1.5;
   color: rgba(15, 39, 68, 0.68);
@@ -96,7 +96,7 @@
 
 .main-footer .footer-title-two {
   margin: 26px 0 10px !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -188,7 +188,7 @@
 
 .main-footer .footer-col-label {
   margin: 0 0 16px !important;
-  font-family: var(--_font-family---secondary-font, "Inter Tight", sans-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.78rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;
@@ -561,12 +561,12 @@
 
 /* ── Balanced columns: first starts at the left edge, last ends at the right edge ── */
 .main-footer .footer-links-wrap.footer-links-cols {
-  grid-template-columns: repeat(4, minmax(0, auto)) !important;
+  grid-template-columns: repeat(4, auto) !important;
   justify-content: space-between !important;
-  column-gap: clamp(12px, 1.6vw, 32px) !important;
+  column-gap: clamp(24px, 3vw, 56px) !important;
 }
 .main-footer .footer-col-group {
-  padding-left: clamp(16px, 1.8vw, 32px);
+  padding-left: clamp(24px, 2.6vw, 44px);
 }
 .main-footer .footer-contact-note {
   margin: 4px 0 0;
@@ -650,84 +650,4 @@
 /* White PNG social icons → navy on the cream footer (inline SVGs already follow currentColor) */
 .main-footer img.social-two-icon {
   filter: brightness(0) saturate(100%) invert(11%) sepia(25%) saturate(2776%) hue-rotate(178deg) brightness(93%) contrast(95%);
-}
-
-/* ── Heading font (Michroma) for footer labels & links; contact data stays in body font ── */
-.main-footer .footer-col-label,
-.main-footer .footer-title-two {
-  font-family: var(--font-heading) !important;
-  font-weight: var(--heading-weight) !important;
-  font-size: 0.66rem !important;
-  letter-spacing: 0.1em !important;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
-
-.main-footer .footer-col-items .footer-link:not([href^="mailto:"]):not([href^="tel:"]),
-.main-footer .footer-col-items--social .social-two-text,
-.main-footer .footer-legal-link {
-  font-family: var(--font-heading) !important;
-  font-weight: var(--heading-weight) !important;
-  font-size: 0.64rem !important;
-  letter-spacing: 0.03em !important;
-  text-transform: var(--heading-transform) !important;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
-
-.main-footer .footer-legal-link {
-  font-size: 0.62rem !important;
-}
-
-/* ── Brand block + newsletter in the heading font (Michroma), small & uppercase ── */
-.main-footer .footer-tagline {
-  font-family: var(--font-heading) !important;
-  font-weight: var(--heading-weight) !important;
-  font-size: 0.64rem !important;
-  line-height: 1.9 !important;
-  letter-spacing: 0.04em !important;
-  text-transform: var(--heading-transform) !important;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
-
-.main-footer .newsletter-input,
-.main-footer .newsletter-input::placeholder,
-.main-footer .primary-button.newsletter {
-  font-family: var(--font-heading) !important;
-  font-weight: var(--heading-weight) !important;
-  font-size: 0.62rem !important;
-  letter-spacing: 0.05em !important;
-  text-transform: var(--heading-transform) !important;
-}
-
-/* Very narrow phones (≤ 360px): let the wide heading font wrap inside the viewport */
-@media screen and (max-width: 360px) {
-  .main-footer .footer-grid {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .main-footer .footer-box,
-  .main-footer .footer-links-wrap.footer-links-cols {
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
-
-  .main-footer .footer-links-wrap.footer-links-cols {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-
-  .main-footer .footer-tagline {
-    max-width: 100% !important;
-    letter-spacing: 0.02em !important;
-    overflow-wrap: anywhere;
-  }
-
-  .main-footer .footer-col-items .footer-link:not([href^="mailto:"]):not([href^="tel:"]) {
-    font-size: 0.58rem !important;
-    letter-spacing: 0.01em !important;
-    overflow-wrap: anywhere;
-  }
-
-  .main-footer .footer-col-label,
-  .main-footer .footer-title-two {
-    letter-spacing: 0.06em !important;
-  }
 }

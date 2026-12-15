@@ -33,7 +33,7 @@
   border-radius: 999px;
   background-color: #ffffff;
   border: 1px solid rgba(25, 29, 25, 0.14);
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.86rem;
   font-weight: 500;
   color: #0f2238;
@@ -53,7 +53,7 @@
 }
 
 .legal-updated {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.84rem;
   font-weight: 500;
   color: #52525b;
@@ -70,7 +70,7 @@
 
 .legal-intro-eyebrow {
   display: inline-block;
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -81,18 +81,16 @@
 
 .legal-intro-heading {
   font-family: var(--font-heading) !important;
-  font-size: clamp(1.1rem, 1.88vw, 1.42rem) !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em !important;
   line-height: 1.25 !important;
   color: #0f2238 !important;
   margin: 0 0 12px !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-intro-text {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.65;
   color: #3f3f46;
@@ -122,9 +120,9 @@
   border-radius: 12px;
   background-color: #faf8f4;
   color: #b88848;
-  font-family: Rubik, sans-serif;
+  font-family: var(--font-heading);
   font-size: 0.96rem;
-  font-weight: 600;
+  font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -132,18 +130,16 @@
 
 .legal-clause-title {
   font-family: var(--font-heading) !important;
-  font-size: 1.15rem !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: 1.4rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em !important;
   line-height: 1.3 !important;
   color: #0f2238 !important;
   margin: 0 0 8px !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-clause-body {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.96rem;
   line-height: 1.68;
   color: #3f3f46;
@@ -164,7 +160,7 @@
 
 .legal-contact-kicker {
   display: inline-block;
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -175,18 +171,16 @@
 
 .legal-contact-title {
   font-family: var(--font-heading) !important;
-  font-size: clamp(1.2rem, 2.1vw, 1.5rem) !important;
-  font-weight: var(--heading-weight) !important;
-  letter-spacing: var(--heading-tracking) !important;
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em !important;
   line-height: 1.25 !important;
   color: #ffffff !important;
   margin: 0 0 8px !important;
-  text-transform: var(--heading-transform);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .legal-contact-meta {
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.92rem;
   line-height: 1.6;
   color: rgba(250, 248, 244, 0.84);
@@ -207,7 +201,7 @@
   border-radius: 999px;
   background-color: #faf8f4;
   color: #183860;
-  font-family: "Inter Tight", sans-serif;
+  font-family: var(--font-body);
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
@@ -256,7 +250,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 400;
     color: #1c1c1a;
@@ -310,7 +304,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 500;
     color: #1c1c1a;
@@ -369,7 +363,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 400;
     color: #1c1c1a;
@@ -424,7 +418,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-family: "Inter Tight", sans-serif;
+    font-family: var(--font-body);
     font-size: 13.5px;
     font-weight: 500;
     color: #1c1c1a;

@@ -12,8 +12,9 @@
 }
 .proj-enq__title {
   margin: 0 0 8px;
+  font-weight: 600;
   font-family: var(--font-heading);
-  font-size: clamp(18px, 1.6vw, 22px);
+  font-size: clamp(24px, 2vw, 30px);
   text-transform: uppercase;
   letter-spacing: 0.02em;
   color: #0f2744;

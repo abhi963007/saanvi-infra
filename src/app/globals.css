@@ -9,41 +9,34 @@
   --color-gold-hover: #9e7136;
   --color-ink: #10243e;
   --color-body: #444444;
-  --font-sans: "Lato", "Inter Tight", sans-serif;
-  /* Keep in sync with --font-heading in :root below (Tailwind `font-display` = heading font). */
-  --font-display: "Michroma", "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
+  --font-sans: "Lato", Arial, sans-serif; /* same as --font-body below */
+  --font-display: "Cormorant SC", Georgia, serif; /* same as --font-heading below */
 }
 
 :root {
 --gray: #faf8f4;
-  --_font-family---secondary-font: "Lato", "Inter Tight", sans-serif;
+  /*
+   * The only two font families on the site. Change a font here and nowhere else:
+   * every stylesheet uses var(--font-heading) or var(--font-body).
+   */
+  --font-heading: "Cormorant SC", Georgia, serif;
+  --font-body: "Lato", Arial, sans-serif;
+  /* Full-height digits: Cormorant's default figures are small and uneven */
+  font-variant-numeric: lining-nums;
+  --_font-family---secondary-font: var(--font-body);
   --dark-two: #1c1c1a;
   --_font-size---paragraph: 18px;
   --_line-height---xlarge: 160%;
   --_font-weight---regular: 400;
-  /*
-   * Shared heading typography (single source of truth).
-   * Matches the small "INFRA PROPERTIES" lettering in the Saanvi logo: an extended
-   * (very wide), uppercase sans with squared-round bowls. Michroma (SIL OFL, Google
-   * Fonts) is the closest open-licence match found — an APPROXIMATION, not a verified
-   * original. Michroma ships one weight, so a hairline text-stroke adds the logo's
-   * medium stroke weight without faux-bold or CSS stretching.
-   */
-  --font-heading: "Michroma", "Montserrat", "Lato", "Inter Tight", Arial, sans-serif;
-  --heading-weight: 400;
-  --heading-transform: uppercase;
-  --heading-tracking: 0.02em;
-  --heading-tracking-tight: 0.01em;
-  --heading-stroke: 0.022em;
   --_font-family---primary-font: var(--font-heading);
-  --_font-size---h1: 56px;
-  --_line-height---small: 115%;
-  --_font-size---h2: 44px;
-  --_line-height---medium: 125%;
-  --_font-size---h3: 34px;
-  --_font-size---h4: 28px;
-  --_font-size---h5: 22px;
-  --_font-size---h6: 18px;
+  --_font-size---h1: 80px;
+  --_line-height---small: 100%;
+  --_font-size---h2: 64px;
+  --_line-height---medium: 110%;
+  --_font-size---h3: 48px;
+  --_font-size---h4: 36px;
+  --_font-size---h5: 28px;
+  --_font-size---h6: 24px;
   --text-color: #444;
   --_layout---spacing--24: 1.5rem;
   --_layout---spacing--20: 1.25rem;
@@ -71,20 +64,20 @@
   --_layout---spacing--80: 5rem;
   --_layout---spacing--0: 0rem;
   --_font-size---count-number: 64px;
-  --_font-size---cta-title: 52px;
-  --_font-size---card-title: 22px;
+  --_font-size---cta-title: 76px;
+  --_font-size---card-title: 30px;
   --_border-radius---radius-xs: 6px;
   --_font-size---big-paragraph: 20px;
   --_font-weight---medium: 500;
   --_line-height---large: 140%;
   --transparent: transparent;
-  --_font-size---property-detail-title: 40px;
+  --_font-size---property-detail-title: 60px;
   --_font-size---property-detail-price: 44px;
   --_font-size---big-paragraph\<deleted\|variable-4e4ddcbd-2803-5085-d42e-79bd9e9806bd\>: 18px;
   --_font-size---process-count: 92px;
   --_font-size---error-title: 20vw;
   --border-color: #ccc;
-  --_font-size---team-detail-title: 26px;
+  --_font-size---team-detail-title: 36px;
   --_layout---spacing--160: 10rem;
   --_font-size---mobile-menu-link: 64px;
   --_font-weight---semi-bold: 600;
@@ -95,10 +88,10 @@
   --_font-weight---bold: 700;
   --dark: black;
   --_font-size---property-price: 36px;
-  --_font-size---property-list-title: 26px;
+  --_font-size---property-list-title: 36px;
   --_layout---section-padding--large: 10rem;
-  --_font-size---contact-title: 34px;
-  --_font-size---service-title: 26px;
+  --_font-size---contact-title: 48px;
+  --_font-size---service-title: 36px;
   --_layout---container--large: 100rem;
 }
 
@@ -133,35 +126,35 @@
 
   body {
   background-color: var(--gray);
-    font-family: var(--_font-family---secondary-font);
+    font-family: var(--font-body);
     color: var(--dark-two);
     font-size: var(--_font-size---paragraph);
     line-height: var(--_line-height---xlarge);
     font-weight: var(--_font-weight---regular);
     --_font-size---paragraph: 18px;
-    --_font-size---h1: 56px;
-    --_font-size---h2: 44px;
-    --_font-size---h3: 34px;
-    --_font-size---h4: 28px;
-    --_font-size---h5: 22px;
-    --_font-size---h6: 18px;
+    --_font-size---h1: 80px;
+    --_font-size---h2: 64px;
+    --_font-size---h3: 48px;
+    --_font-size---h4: 36px;
+    --_font-size---h5: 28px;
+    --_font-size---h6: 24px;
     --_font-size---small-paragraph: 16px;
     --_font-size---xsmall-paragraph: 14px;
     --_font-size---count-number: 64px;
-    --_font-size---cta-title: 52px;
-    --_font-size---card-title: 22px;
+    --_font-size---cta-title: 76px;
+    --_font-size---card-title: 30px;
     --_font-size---big-paragraph: 20px;
-    --_font-size---property-detail-title: 40px;
+    --_font-size---property-detail-title: 60px;
     --_font-size---property-detail-price: 44px;
     --_font-size---big-paragraph\<deleted\|variable-4e4ddcbd-2803-5085-d42e-79bd9e9806bd\>: 18px;
     --_font-size---process-count: 92px;
     --_font-size---error-title: 20vw;
-    --_font-size---team-detail-title: 26px;
+    --_font-size---team-detail-title: 36px;
     --_font-size---mobile-menu-link: 64px;
     --_font-size---property-price: 36px;
-    --_font-size---property-list-title: 26px;
-    --_font-size---contact-title: 34px;
-    --_font-size---service-title: 26px;
+    --_font-size---property-list-title: 36px;
+    --_font-size---contact-title: 48px;
+    --_font-size---service-title: 36px;
   }
 
   h1 {
@@ -169,87 +162,66 @@
     color: var(--dark-two);
     font-size: var(--_font-size---h1);
     line-height: var(--_line-height---small);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
+    letter-spacing: -.15rem;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   h2 {
   font-family: var(--font-heading);
     color: var(--dark-two);
     font-size: var(--_font-size---h2);
     line-height: var(--_line-height---medium);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
+    letter-spacing: -.15rem;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   h3 {
   font-family: var(--font-heading);
     color: var(--dark-two);
     font-size: var(--_font-size---h3);
     line-height: var(--_line-height---medium);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
+    letter-spacing: -.15rem;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   h4 {
   font-family: var(--font-heading);
     color: var(--dark-two);
     font-size: var(--_font-size---h4);
     line-height: var(--_line-height---medium);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   h5 {
   font-family: var(--font-heading);
     color: var(--dark-two);
     font-size: var(--_font-size---h5);
     line-height: var(--_line-height---medium);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   h6 {
   font-family: var(--font-heading);
     color: var(--dark-two);
     font-size: var(--_font-size---h6);
     line-height: var(--_line-height---medium);
-    font-weight: var(--heading-weight);
-    letter-spacing: var(--heading-tracking);
-    text-transform: var(--heading-transform);
-    overflow-wrap: break-word;
+    font-weight: 500;
     margin-top: 0;
     margin-bottom: 10px;
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
-}
+  }
 
   p {
-  font-family: var(--_font-family---secondary-font);
+  font-family: var(--font-body);
     color: var(--text-color);
     font-size: var(--_font-size---paragraph);
     line-height: var(--_line-height---xlarge);
@@ -258,7 +230,7 @@
   }
 
   a {
-  font-family: var(--_font-family---secondary-font);
+  font-family: var(--font-body);
     color: var(--text-color);
     font-size: var(--_font-size---paragraph);
     line-height: var(--_line-height---xlarge);
@@ -662,7 +634,7 @@ padding: var(--_layout---spacing--10) var(--_layout---spacing--24);
   grid-row-gap: var(--_layout---spacing--16);
   border-radius: var(--_layout---spacing--8);
   background-color: var(--accent-color);
-  font-family: var(--_font-family---secondary-font);
+  font-family: var(--font-body);
   color: var(--light);
   font-size: var(--_font-size---paragraph);
   line-height: var(--_line-height---xlarge);
@@ -1035,14 +1007,11 @@ display: block;
 
 .footer-title {
 margin-bottom: var(--_layout---spacing--24);
+  font-weight: 500;
   font-family: var(--font-heading);
-  font-weight: var(--heading-weight);
-  letter-spacing: var(--heading-tracking);
-  text-transform: var(--heading-transform);
   color: var(--light);
   font-size: var(--_font-size---h6);
   line-height: var(--_line-height---medium);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .main-footer {
@@ -1369,11 +1338,11 @@ margin-top: var(--_layout---spacing--12);
 }
 
 .marquee-text {
-font-family: var(--_font-family---primary-font);
+font-family: var(--font-heading);
   color: var(--light);
   font-size: var(--_font-size---h3);
   line-height: var(--_line-height---small);
-  font-weight: var(--_font-weight---medium);
+  font-weight: 500;
   text-transform: uppercase;
   flex: none;
   margin-bottom: 0;
@@ -1475,14 +1444,11 @@ background-color: var(--transparent);
 
 .work-title {
 margin-bottom: var(--_layout---spacing--0);
+  font-weight: 500;
   font-family: var(--font-heading);
-  font-weight: var(--heading-weight);
-  letter-spacing: var(--heading-tracking);
-  text-transform: var(--heading-transform);
   color: var(--dark-two);
   font-size: var(--_font-size---h5);
   line-height: var(--_line-height---medium);
-  -webkit-text-stroke: var(--heading-stroke) currentColor;
 }
 
 .work-icon-box {
@@ -2082,7 +2048,8 @@ width: 100%;
   max-width: 170px;
   padding: var(--_layout---spacing--8);
   background-color: var(--dark-two);
-  font-family: var(--_font-family---primary-font);
+  font-weight: 500;
+  font-family: var(--font-heading);
   color: var(--light);
   font-size: var(--_font-size---big-paragraph);
   line-height: var(--_line-height---large);
@@ -2196,29 +2163,29 @@ padding-right: var(--_layout---spacing--48);
 @media screen and (max-width: 991px) {
 body {
 --_font-size---paragraph: 18px;
-    --_font-size---h1: 46px;
-    --_font-size---h2: 38px;
-    --_font-size---h3: 30px;
-    --_font-size---h4: 24px;
-    --_font-size---h5: 20px;
-    --_font-size---h6: 17px;
+    --_font-size---h1: 64px;
+    --_font-size---h2: 56px;
+    --_font-size---h3: 42px;
+    --_font-size---h4: 34px;
+    --_font-size---h5: 28px;
+    --_font-size---h6: 24px;
     --_font-size---small-paragraph: 16px;
     --_font-size---xsmall-paragraph: 14px;
     --_font-size---count-number: 64px;
-    --_font-size---cta-title: 44px;
-    --_font-size---card-title: 22px;
+    --_font-size---cta-title: 64px;
+    --_font-size---card-title: 30px;
     --_font-size---big-paragraph: 20px;
-    --_font-size---property-detail-title: 36px;
+    --_font-size---property-detail-title: 48px;
     --_font-size---property-detail-price: 36px;
     --_font-size---big-paragraph\<deleted\|variable-4e4ddcbd-2803-5085-d42e-79bd9e9806bd\>: 18px;
     --_font-size---process-count: 72px;
     --_font-size---error-title: 24vw;
-    --_font-size---team-detail-title: 24px;
+    --_font-size---team-detail-title: 32px;
     --_font-size---mobile-menu-link: 60px;
     --_font-size---property-price: 36px;
-    --_font-size---property-list-title: 26px;
-    --_font-size---contact-title: 32px;
-    --_font-size---service-title: 26px;
+    --_font-size---property-list-title: 36px;
+    --_font-size---contact-title: 48px;
+    --_font-size---service-title: 36px;
     --_layout---spacing--24: 1.5rem;
     --_layout---spacing--20: 1.25rem;
     --_layout---section-padding--medium: 6rem;
@@ -2418,29 +2385,29 @@ width: 100%;
 @media screen and (max-width: 767px) {
 body {
 --_font-size---paragraph: 18px;
-    --_font-size---h1: 38px;
-    --_font-size---h2: 32px;
-    --_font-size---h3: 26px;
-    --_font-size---h4: 22px;
-    --_font-size---h5: 19px;
-    --_font-size---h6: 16px;
+    --_font-size---h1: 56px;
+    --_font-size---h2: 48px;
+    --_font-size---h3: 38px;
+    --_font-size---h4: 32px;
+    --_font-size---h5: 28px;
+    --_font-size---h6: 24px;
     --_font-size---small-paragraph: 16px;
     --_font-size---xsmall-paragraph: 14px;
     --_font-size---count-number: 64px;
-    --_font-size---cta-title: 36px;
-    --_font-size---card-title: 20px;
+    --_font-size---cta-title: 56px;
+    --_font-size---card-title: 30px;
     --_font-size---big-paragraph: 20px;
-    --_font-size---property-detail-title: 30px;
+    --_font-size---property-detail-title: 42px;
     --_font-size---property-detail-price: 36px;
     --_font-size---big-paragraph\<deleted\|variable-4e4ddcbd-2803-5085-d42e-79bd9e9806bd\>: 18px;
     --_font-size---process-count: 64px;
     --_font-size---error-title: 24vw;
-    --_font-size---team-detail-title: 22px;
+    --_font-size---team-detail-title: 30px;
     --_font-size---mobile-menu-link: 55px;
     --_font-size---property-price: 34px;
-    --_font-size---property-list-title: 24px;
-    --_font-size---contact-title: 28px;
-    --_font-size---service-title: 24px;
+    --_font-size---property-list-title: 36px;
+    --_font-size---contact-title: 48px;
+    --_font-size---service-title: 36px;
     --_layout---spacing--24: 1.5rem;
     --_layout---spacing--20: 1.25rem;
     --_layout---section-padding--medium: 5rem;
@@ -2544,29 +2511,29 @@ margin-bottom: var(--_layout---spacing--16);
 @media screen and (max-width: 479px) {
 body {
 --_font-size---paragraph: 18px;
-    --_font-size---h1: 30px;
-    --_font-size---h2: 26px;
-    --_font-size---h3: 22px;
-    --_font-size---h4: 20px;
-    --_font-size---h5: 18px;
-    --_font-size---h6: 15px;
+    --_font-size---h1: 52px;
+    --_font-size---h2: 44px;
+    --_font-size---h3: 34px;
+    --_font-size---h4: 30px;
+    --_font-size---h5: 28px;
+    --_font-size---h6: 24px;
     --_font-size---small-paragraph: 16px;
     --_font-size---xsmall-paragraph: 14px;
     --_font-size---count-number: 44px;
-    --_font-size---cta-title: 30px;
-    --_font-size---card-title: 19px;
+    --_font-size---cta-title: 52px;
+    --_font-size---card-title: 30px;
     --_font-size---big-paragraph: 20px;
-    --_font-size---property-detail-title: 26px;
+    --_font-size---property-detail-title: 36px;
     --_font-size---property-detail-price: 36px;
     --_font-size---big-paragraph\<deleted\|variable-4e4ddcbd-2803-5085-d42e-79bd9e9806bd\>: 18px;
     --_font-size---process-count: 42px;
     --_font-size---error-title: 24vw;
-    --_font-size---team-detail-title: 20px;
+    --_font-size---team-detail-title: 28px;
     --_font-size---mobile-menu-link: 50px;
     --_font-size---property-price: 32px;
-    --_font-size---property-list-title: 22px;
-    --_font-size---contact-title: 24px;
-    --_font-size---service-title: 22px;
+    --_font-size---property-list-title: 36px;
+    --_font-size---contact-title: 40px;
+    --_font-size---service-title: 36px;
     --_layout---spacing--24: 1.5rem;
     --_layout---spacing--20: 1.25rem;
     --_layout---section-padding--medium: 5rem;

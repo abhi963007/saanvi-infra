@@ -19,6 +19,7 @@ import { CATEGORY_LINKS } from '../../types/site';
 import {
   PROPERTIES_DATA,
   findPropertyBySlug,
+  projectMapUrl,
   type PropertyItem,
 } from '../../data/saanviProjects';
 import '../home/home-properties.css';
@@ -33,6 +34,8 @@ const LEGACY_CATEGORY_MAP: Record<string, string> = {
   'plots-coming-soon': 'upcoming',
   'villas-completed': 'completed',
 };
+
+const TO_BE_ANNOUNCED = 'To be announced';
 
 function normalizeCategorySlug(raw: string): string {
   return LEGACY_CATEGORY_MAP[raw] ?? raw;
@@ -450,8 +453,9 @@ export function PropertiesListingSection({
               <span className="prop-detail__status">{selectedProperty.handover}</span>
             </div>
 
-            <div className={`prop-detail__hero-grid${selectedProperty.slides.length === 0 ? ' prop-detail__hero-grid--no-media' : ''}`}>
-              {selectedProperty.slides.length > 0 && (
+            {/* One template for every project: gallery, overview, specifications, highlights, actions, floor plans. */}
+            <div className="prop-detail__hero-grid">
+              {selectedProperty.slides.length > 0 ? (
                 <div className="prop-detail__gallery-wrap">
                   <button
                     type="button"
@@ -488,6 +492,11 @@ export function PropertiesListingSection({
                     ))}
                   </div>
                 </div>
+              ) : (
+                <div className="prop-detail__soon">
+                  <p className="prop-detail__soon-title">{selectedProperty.name}</p>
+                  <p className="prop-detail__soon-text">Project images will be shared soon</p>
+                </div>
               )}
 
               <div className="prop-detail__info">
@@ -495,18 +504,14 @@ export function PropertiesListingSection({
                 <p className="prop-detail__overview">{selectedProperty.overview}</p>
 
                 <div className="prop-detail__specs">
-                  {selectedProperty.rooms && (
-                    <div>
-                      <span className="prop-detail__spec-label">Configuration</span>
-                      <span className="prop-detail__spec-val">{selectedProperty.rooms}</span>
-                    </div>
-                  )}
-                  {selectedProperty.sqft && (
-                    <div>
-                      <span className="prop-detail__spec-label">Super built-up area</span>
-                      <span className="prop-detail__spec-val">{selectedProperty.sqft}</span>
-                    </div>
-                  )}
+                  <div>
+                    <span className="prop-detail__spec-label">Configuration</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.rooms || TO_BE_ANNOUNCED}</span>
+                  </div>
+                  <div>
+                    <span className="prop-detail__spec-label">Super built-up area</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.sqft || TO_BE_ANNOUNCED}</span>
+                  </div>
                   {selectedProperty.carpetArea && (
                     <div>
                       <span className="prop-detail__spec-label">Carpet area</span>
@@ -515,13 +520,15 @@ export function PropertiesListingSection({
                   )}
                   <div>
                     <span className="prop-detail__spec-label">Project Scale</span>
-                    <span className="prop-detail__spec-val">{selectedProperty.scale}</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.scale || TO_BE_ANNOUNCED}</span>
+                  </div>
+                  <div>
+                    <span className="prop-detail__spec-label">Location</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.location}</span>
                   </div>
                   <div>
                     <span className="prop-detail__spec-label">TG-RERA</span>
-                    <span className="prop-detail__spec-val">
-                      {(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '')}
-                    </span>
+                    <span className="prop-detail__spec-val">{(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '')}</span>
                   </div>
                   <div>
                     <span className="prop-detail__spec-label">Status</span>
@@ -549,21 +556,19 @@ export function PropertiesListingSection({
                   <Link href="/contact-us" className="prop-detail__btn-primary">
                     Schedule a Site Visit →
                   </Link>
-                  {selectedProperty.mapUrl && (
-                    <a
-                      href={selectedProperty.mapUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="prop-detail__btn-secondary"
-                    >
-                      Open in Google Maps
-                    </a>
-                  )}
+                  <a
+                    href={projectMapUrl(selectedProperty)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="prop-detail__btn-secondary"
+                  >
+                    Open in Google Maps
+                  </a>
                 </div>
               </div>
             </div>
 
-            {selectedProperty.floorPlans && selectedProperty.floorPlans.length > 0 && (
+            {selectedProperty.floorPlans && selectedProperty.floorPlans.length > 0 ? (
               <div className="prop-detail__plans">
                 <div className="prop-detail__plans-header">
                   <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
@@ -602,6 +607,17 @@ export function PropertiesListingSection({
                       <p className="prop-detail__plan-label">{plan.label}</p>
                     </button>
                   ))}
+                </div>
+              </div>
+            ) : (
+              <div className="prop-detail__plans">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
+                  <span className="prop-detail__plans-hint">
+                    {selectedProperty.categorySlug === 'upcoming'
+                      ? 'Floor plans will be shared soon.'
+                      : 'Contact us for the floor plans of this project.'}
+                  </span>
                 </div>
               </div>
             )}
