@@ -523,12 +523,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-aastha',
+    aliases: ['saanvi-astha'],
     categorySlug: 'completed',
     badge: 'Delivered · Jun 2022',
     rooms: '2 & 3 BHK · 15 homes',
     sqft: '1,275 – 1,652 sq ft',
     location: 'Alkapur Township, Hyderabad',
-    name: 'Saanvi Aastha',
+    name: 'Saanvi Astha',
     price: 'Alkapur Township',
     sublabel: 'Delivered Jun 2022 · 15 homes',
     scale: '15 homes',
@@ -537,7 +538,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     permission: ['000350/BP/HMDA/0064/SKP/2021'],
     address: 'Alkapur Township, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Aastha is a completed and occupied residential project in Alkapur Township, Hyderabad, delivered in June 2022. It offers 15 apartments in 2 & 3 BHK layouts of 1,275 – 1,652 sq ft.',
+      'Saanvi Astha is a completed and occupied residential project in Alkapur Township, Hyderabad, delivered in June 2022. It offers 15 apartments in 2 & 3 BHK layouts of 1,275 – 1,652 sq ft.',
     highlights: [
       'TG-RERA: P02400004330',
       '1,275 – 1,652 sq ft 2 & 3 BHK',
