@@ -541,7 +541,7 @@ export function PropertiesListingSection({
                   </div>
                   <div className="prop-detail__spec--ids">
                     <span className="prop-detail__spec-label">TG-RERA</span>
-                    <SpecLines lines={(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '').split(' · ')} />
+                    <SpecLines lines={(selectedProperty.rera || '—').replace(/^TG-RERA:\s*/, '').split(' · ')} />
                   </div>
                   <div className="prop-detail__spec--ids">
                     <span className="prop-detail__spec-label">Building permission</span>
