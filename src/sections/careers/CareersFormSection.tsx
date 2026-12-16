@@ -162,7 +162,7 @@ export function CareersFormSection() {
               </div>
               <h2 className="contact-aside-title">Build Homes That Families Trust</h2>
               <p className="contact-aside-desc">
-                Since 2012, Saanvi Infra Properties has delivered 12 residential projects across Kokapet, Narsingi &amp;
+                Since 2012, Saanvi Infra Properties has delivered 13 residential projects across Kokapet, Narsingi &amp;
                 Manchirevula. If you care about quality and want to grow with a focused team, send us your details and
                 our team will contact you when a suitable role opens.
               </p>

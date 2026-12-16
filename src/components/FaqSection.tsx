@@ -29,7 +29,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: 'Are Saanvi Infra Properties projects HMDA and TG-RERA approved?',
-    a: 'Yes. Every ongoing and delivered community adheres strictly to HMDA & TG-RERA statutory norms—including Saanvi Altius (P02400010511), Saanvi Avigna Homes (P02400010424), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), and Saanvi Antalya Homes (P02400007820).',
+    a: 'Yes. Every ongoing and delivered community adheres strictly to HMDA & TG-RERA statutory norms—including Saanvi Altius (P02400010511), Saanvi Avigna Homes (P02400010424), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), and Saanvi Antalya Homes (P02400007869 / P02400007820).',
   },
   {
     q: 'What construction materials and specifications are used in Saanvi homes?',

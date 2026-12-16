@@ -50,7 +50,7 @@ const STAT_CARDS: StatCardConfig[] = [
     target: 250,
     suffix: 'K+',
     label: 'sq ft Ongoing',
-    description: 'Altius, Avigna, Altrix, Anvaya, Antalya & Arena · plus 350K+ sq ft upcoming.',
+    description: 'Altius, Avigna, Altrix, Anvaya & Antalya · plus 350K+ sq ft upcoming.',
     icon: HardHat,
     variant: 'dark',
     badge: 'Ongoing',
@@ -192,7 +192,7 @@ export function HomeTrackRecordSection() {
               </h2>
 
               <p className="tr-text tr-fade" style={{ transitionDelay: '0.4s' }}>
-                12 delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
+                13 delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
               </p>
 
               <Link

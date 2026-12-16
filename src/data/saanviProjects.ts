@@ -13,6 +13,7 @@ export interface PropertyFloorPlan {
  * - scale: homes · blocks/floors · land area
  * - overview: what and where, then homes and sizes, then design, amenities and access
  * - highlights: RERA number, size and BHK, features, location
+ * - permission and address: building permission number(s) and full address from the client's project sheet
  * Leave a field empty when it is not confirmed; the detail page prints "To be announced".
  */
 export interface PropertyItem {
@@ -30,6 +31,10 @@ export interface PropertyItem {
   scale: string;
   handover: string;
   rera?: string;
+  /** Building permission number(s), one entry per block, in the same order as the RERA numbers. */
+  permission?: string[];
+  /** Full postal address. `location` stays the short locality used on cards and banners. */
+  address?: string;
   /** Carpet area as registered with TG-RERA, e.g. '1,850 – 2,100 sq ft' (to be supplied by the client). */
   carpetArea?: string;
   /** RERA completion / possession date, e.g. 'Dec 2027' (to be supplied by the client). */
@@ -62,6 +67,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '88 homes · 11 floors · 4,547 sq yds',
     handover: 'Ongoing · New Launch',
     rera: 'TG-RERA: P02400010511',
+    permission: ['006533/HMDS/01961/SWBP/SKP1/2025'],
+    address: 'Power Welfare Society, Narsingi, Hyderabad, Telangana 500075',
     overview:
       'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 floors, it offers 88 East & West-facing 3 BHK apartments of 2,440 – 2,800 sq ft. Designed by Design G Architects, it includes a swimming pool, party lawn and covered deck, with quick access to the Financial District and Neopolis.',
     highlights: [
@@ -94,6 +101,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '10 homes · 5 floors',
     handover: 'Ongoing',
     rera: 'TG-RERA: P02400010424',
+    permission: ['007207/NSRG/00043/SWBP/SKP1/2025'],
+    address: 'Manchirevula, Narsingi, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Avigna Homes is a standalone boutique residential project in Manchirevula, Narsingi. It offers 10 spacious 3 BHK apartments of 1,682 sq ft each across 5 floors, with East & West-facing options and zero shared walls. Designed by Udbhava Architects on a 50 ft approach road, it has solar fencing and power backup, and connects easily to the Financial District and Gachibowli.',
     highlights: [
@@ -108,8 +117,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-avigna-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Avigna — Typical Floor Plan', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-floor-plan.webp' },
-      { label: 'Saanvi Avigna — Car Parking Layout', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-car-parking-plan.webp' },
+      { label: '1,682 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-floor-plan.webp' },
+      { label: 'Parking Plan', src: '/images/saanvi/projects/saanvi-avigna-homes/saanvi-avigna-car-parking-plan.webp' },
     ],
   },
   {
@@ -125,6 +134,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '20 homes · 2 blocks · 1,311 sq yds',
     handover: 'Ongoing',
     rera: 'TG-RERA: A Block P02400010399 · B Block P02400010435',
+    permission: ['A Block 009537/NRSG/00054/SWBP/2025', 'B Block 009536/NRSG/00053/SWBP/2025'],
+    address: 'Manchirevula, Narsingi, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Altrix Homes is a boutique 2-block community on Osman Sagar Road in Manchirevula, Narsingi. Spread across 1,311 sq yds, it offers 20 East & West-facing 3 BHK apartments of 1,977 sq ft, with 2 homes per floor in each block. Designed by Udbhava Architects, it includes a gymnasium and multipurpose hall, with Varmora vitrified flooring and Grohe/Jaquar sanitaryware.',
     highlights: [
@@ -139,8 +150,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-altrix-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Altrix — Floor Plan (1,977 sq ft)', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-floor-plan.webp' },
-      { label: 'Saanvi Altrix — Parking Plan', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-parking-plan.webp' },
+      { label: '1,977 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-floor-plan.webp' },
+      { label: 'Parking Plan', src: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-parking-plan.webp' },
     ],
   },
   {
@@ -156,6 +167,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '15 homes',
     handover: 'Ongoing',
     rera: 'TG-RERA: P02400009258',
+    permission: ['010260/BP/NRSG/3129/0085/2024'],
+    address: 'Power Welfare Society, Narsingi, Hyderabad, Telangana 500075',
     overview:
       'Saanvi Anvaya Homes is a limited-edition boutique project in Kokapet, Narsingi. It offers 15 East-facing 3 BHK apartments in sizes of 1,881, 2,360 and 2,400 sq ft. Set at the junction of 60 ft and 40 ft wide roads, it includes a tot-lot play zone and has quick access to the Financial District.',
     highlights: [
@@ -170,7 +183,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-anvaya-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi Anvaya — Master Floor Plan', src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-floor-plan-scaled.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-anvaya-homes/saanvi-anvaya-floor-plan-scaled.webp' },
     ],
   },
   {
@@ -185,11 +198,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     sublabel: 'Ongoing · Nearing completion · 20 homes',
     scale: '20 homes · 2 blocks · 5 floors',
     handover: 'Ongoing · Nearing completion',
-    rera: 'TG-RERA: P02400007820 / P02400007869',
+    rera: 'TG-RERA: P02400007869 · P02400007820',
+    permission: ['0083/BP/3129/2024', '0084/BP/3129/2024'],
+    address: 'Power Welfare Society, Narsingi, Kokapet, Hyderabad, Telangana 500075',
     overview:
       'Saanvi Antalya Homes is a 2-block residential community in Kokapet, Narsingi. It offers 20 spacious 3 BHK apartments of 2,540 and 2,556 sq ft across 5 floors. The homes have 6 ft wide balconies and 7 ft wide corridors, with full security and power backup.',
     highlights: [
-      'TG-RERA: P02400007820 / P02400007869',
+      'TG-RERA: P02400007869 · P02400007820',
       '2,540 – 2,556 sq ft 3 BHK',
       '6 ft Balconies & 7 ft Corridors',
       'Security & Power Backup',
@@ -200,38 +215,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-antalya-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'East Facing — 2,540 sq ft Plan', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.webp' },
-    ],
-  },
-  {
-    slug: 'saanvi-arena-homes',
-    categorySlug: 'ongoing',
-    badge: 'Ongoing · Nearing handover',
-    rooms: '3 BHK · 20 homes',
-    sqft: '2,025 – 2,030 sq ft',
-    location: 'Snehita Hills, Appa Junction',
-    name: 'Saanvi Arena Homes',
-    price: 'Appa Junction',
-    sublabel: 'Ongoing · Nearing handover · 20 homes',
-    scale: '20 homes · 2 blocks',
-    handover: 'Ongoing · Nearing handover',
-    rera: 'TG-RERA: A Block P02400008864 · B Block P02400008820',
-    overview:
-      'Saanvi Arena Homes is a 2-block residential community at Snehita Hills, Peeramcheru, near Appa Junction. It offers 20 East-facing 3 BHK apartments of 2,025 and 2,030 sq ft. Designed by Design G Architects, it is 10 minutes from the Gachibowli Financial District and 15 minutes from Rajiv Gandhi International Airport.',
-    highlights: [
-      'TG-RERA: A Block P02400008864 · B Block P02400008820',
-      '2,025 – 2,030 sq ft 3 BHK',
-      'All Homes East Facing',
-      '10 Min to Financial District',
-      'Snehita Hills, Appa Junction',
-    ],
-    slides: [
-      s('/images/saanvi/projects/saanvi-arena-homes/card-01.webp'),
-      s('/images/saanvi/projects/saanvi-arena-homes/card-02.webp'),
-    ],
-    floorPlans: [
-      { label: 'East Facing — 2,025 sq ft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.webp' },
-      { label: 'East Facing — 2,030 sq ft Plan', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.webp' },
+      { label: '2,540 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.webp' },
     ],
   },
   {
@@ -281,6 +265,39 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     slides: [],
   },
   {
+    slug: 'saanvi-arena-homes',
+    categorySlug: 'completed',
+    badge: 'Delivered',
+    rooms: '3 BHK · 20 homes',
+    sqft: '2,025 – 2,030 sq ft',
+    location: 'Snehita Hills, Appa Junction',
+    name: 'Saanvi Arena Homes',
+    price: 'Appa Junction',
+    sublabel: 'Delivered · 20 homes',
+    scale: '20 homes · 2 blocks',
+    handover: 'Delivered',
+    rera: 'TG-RERA: A Block P02400008864 · B Block P02400008820',
+    permission: ['A Block 0045/BP/3130/2024', 'B Block 0044/BP/3130/2024'],
+    address: 'Snehita Hills, Peeramcheru, Hyderabad, Telangana 500091',
+    overview:
+      'Saanvi Arena Homes is a completed 2-block residential community at Snehita Hills, Peeramcheru, near Appa Junction. It offers 20 East-facing 3 BHK apartments of 2,025 and 2,030 sq ft. Designed by Design G Architects, it is 10 minutes from the Gachibowli Financial District and 15 minutes from Rajiv Gandhi International Airport.',
+    highlights: [
+      'TG-RERA: A Block P02400008864 · B Block P02400008820',
+      '2,025 – 2,030 sq ft 3 BHK',
+      'All Homes East Facing',
+      '10 Min to Financial District',
+      'Snehita Hills, Appa Junction',
+    ],
+    slides: [
+      s('/images/saanvi/projects/saanvi-arena-homes/card-01.webp'),
+      s('/images/saanvi/projects/saanvi-arena-homes/card-02.webp'),
+    ],
+    floorPlans: [
+      { label: '2,025 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.webp' },
+      { label: '2,030 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.webp' },
+    ],
+  },
+  {
     slug: 'saanvi-aurora-homes',
     categorySlug: 'completed',
     badge: 'Delivered · Sep 2025',
@@ -293,6 +310,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '15 homes',
     handover: 'Delivered · Sep 2025',
     rera: 'TG-RERA: P02400008186',
+    permission: ['0020/BP/3129/2024'],
+    address: 'Manchirevula, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Aurora Homes is a completed residential project in Manchirevula, Narsingi, delivered in September 2025. It offers 15 thoughtfully planned 2 & 3 BHK apartments of 1,308 and 1,663 sq ft. The ORR and the Financial District are minutes away.',
     highlights: [
@@ -307,7 +326,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-aurora-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Aurora Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-floor-plan.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-aurora-homes/saanvi-arora-homes-floor-plan.webp' },
     ],
   },
   {
@@ -323,6 +342,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '10 homes',
     handover: 'Delivered · Mar 2025',
     rera: 'TG-RERA: P02400007511',
+    permission: ['009556/BP/DTCP/3128/0195/2023'],
+    address: 'Alkapur Township, Huda, Manikonda, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Aranya Homes is a completed boutique residential project in Alkapur Township, Manikonda, delivered in March 2025. It offers 10 exclusive 3 BHK apartments of 1,575 and 1,590 sq ft. The building has solar fencing and lift backup.',
     highlights: [
@@ -337,7 +358,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-aranya-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Aranya Homes Floor Plan', src: '/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Floor-Plan-scaled.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-aranya-homes/Aranya-Homes-Floor-Plan-scaled.webp' },
     ],
   },
   {
@@ -353,6 +374,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '25 homes · 2 blocks',
     handover: 'Delivered · Dec 2024',
     rera: 'TG-RERA: A Block P02400007112 · B Block P02400007659',
+    permission: ['A Block 0156/BP/3128/2023', 'B Block 0181/BP/3128/2023'],
+    address: 'Road No. 19, Alkapur Township Road, Huda, Neknampur, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Athena Homes is a completed 2-block residential community in Alkapur Township, Manikonda, delivered in December 2024. It offers 25 apartments in 2 & 3 BHK layouts of 1,230 – 2,085 sq ft.',
     highlights: [
@@ -368,7 +391,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-athena-homes/card-03.webp'),
     ],
     floorPlans: [
-      { label: 'Athena Floor Plan', src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-floor-plan.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-floor-plan.webp' },
     ],
   },
   {
@@ -384,6 +407,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '10 homes',
     handover: 'Delivered · Jul 2024',
     rera: 'TG-RERA: P02400006410',
+    permission: ['010748/BP/HMDA/2211/SKP/2022'],
+    address: 'Narsingi, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Aura Homes is a completed boutique residential project in Narsingi, Hyderabad, delivered in July 2024. It offers 10 apartments in 2 & 3 BHK layouts of 1,290 – 1,600 sq ft, with Vaastu-compliant planning.',
     highlights: [
@@ -398,7 +423,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-aura-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Aura Floor Plan', src: '/images/saanvi/projects/saanvi-aura-homes/floor-plan.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-aura-homes/floor-plan.webp' },
     ],
   },
   {
@@ -407,21 +432,23 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     badge: 'Delivered · Jun 2024',
     rooms: '2 & 3 BHK · 40 homes',
     sqft: '1,360 – 1,605 sq ft',
-    location: 'Manikonda, Hyderabad',
+    location: 'Alkapur Township, Hyderabad',
     name: 'Saanvi Auroville Homes',
-    price: 'Manikonda',
+    price: 'Alkapur Township',
     sublabel: 'Delivered Jun 2024 · 40 homes',
     scale: '40 homes · 2 blocks',
     handover: 'Delivered · Jun 2024',
     rera: 'TG-RERA: A Block P02400006216 · B Block P02400006399',
+    permission: ['A Block 000300/BP/DTCP/3128/0006/2023', 'B Block 012614/BP/HMDA/2608/SKP/2022'],
+    address: 'Plot 227, Road No. 21, Alkapur Township, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Auroville Homes is a completed and occupied 2-block residential community in Manikonda, Hyderabad, delivered in June 2024. It offers 40 well-proportioned 2 & 3 BHK apartments of 1,360 – 1,605 sq ft.',
+      'Saanvi Auroville Homes is a completed and occupied 2-block residential community in Alkapur Township, Hyderabad, delivered in June 2024. It offers 40 well-proportioned 2 & 3 BHK apartments of 1,360 – 1,605 sq ft.',
     highlights: [
       'TG-RERA: A Block P02400006216 · B Block P02400006399',
       '1,360 – 1,605 sq ft 2 & 3 BHK',
       'Delivered Jun 2024',
       '2 Residential Blocks',
-      'Manikonda, Hyderabad',
+      'Alkapur Township, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-auroville-homes/card-01.webp'),
@@ -429,14 +456,14 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-auroville-homes/card-03.webp'),
     ],
     floorPlans: [
-      { label: 'Auroville Floor Plans', src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-floor-plans.jpg' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-floor-plans.jpg' },
     ],
   },
   {
     slug: 'saanvi-advaitha-homes',
     categorySlug: 'completed',
     badge: 'Delivered · May 2024',
-    rooms: '2 & 2.5 BHK · 15 homes',
+    rooms: '2, 2.5 & 3 BHK · 15 homes',
     sqft: '1,255 – 1,485 sq ft',
     location: 'Alkapur Township, Manikonda',
     name: 'Saanvi Advaitha Homes',
@@ -445,11 +472,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '15 homes',
     handover: 'Delivered · May 2024',
     rera: 'TG-RERA: P02400005848',
+    permission: ['008856/BP/HMDA/1802/SKP/2022'],
+    address: 'Street 10A, Road No. 29, Alkapur Township, Manikonda, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Advaitha Homes is a completed and occupied residential project in Alkapur Township, Manikonda, delivered in May 2024. It offers 15 well-crafted 2 & 2.5 BHK apartments of 1,255 – 1,485 sq ft.',
+      'Saanvi Advaitha Homes is a completed and occupied residential project in Alkapur Township, Manikonda, delivered in May 2024. It offers 15 well-crafted 2, 2.5 & 3 BHK apartments of 1,255 – 1,485 sq ft.',
     highlights: [
       'TG-RERA: P02400005848',
-      '1,255 – 1,485 sq ft 2 & 2.5 BHK',
+      '1,255 – 1,485 sq ft 2, 2.5 & 3 BHK',
       'Delivered May 2024',
       'Fully Occupied',
       'Alkapur Township, Manikonda',
@@ -459,7 +488,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-advaitha/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Advaitha Floor Plan', src: '/images/saanvi/projects/saanvi-advaitha/floor-plan.webp' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-advaitha/floor-plan.webp' },
     ],
   },
   {
@@ -468,21 +497,23 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     badge: 'Delivered · Mar 2023',
     rooms: '2 & 3 BHK · 40 homes',
     sqft: '1,204 – 1,400 sq ft',
-    location: 'Narsingi, Hyderabad',
+    location: 'Alkapur Township, Narsingi',
     name: 'Saanvi Aurelia Homes',
-    price: 'Narsingi',
+    price: 'Alkapur Township',
     sublabel: 'Delivered Mar 2023 · 40 homes',
-    scale: '40 homes · 2 phases',
+    scale: '40 homes · 2 blocks',
     handover: 'Delivered · Mar 2023',
     rera: 'TG-RERA: A Block P02400004944 · B Block P02400004924',
+    permission: ['A Block 000428/BP/HMDA/0073/SKP/2022', 'B Block 002436/BP/HMDA/10427/SKP/2022'],
+    address: 'Alkapur Township, Narsingi, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Aurelia Homes is a completed and occupied 2-phase residential community in Narsingi, Hyderabad, delivered in March 2023. It offers 40 apartments in 2 & 3 BHK layouts of 1,204 – 1,400 sq ft. The Financial District is minutes away.',
+      'Saanvi Aurelia Homes is a completed and occupied 2-block residential community in Alkapur Township, Narsingi, delivered in March 2023. It offers 40 apartments in 2 & 3 BHK layouts of 1,204 – 1,400 sq ft. The Financial District is minutes away.',
     highlights: [
       'TG-RERA: A Block P02400004944 · B Block P02400004924',
       '1,204 – 1,400 sq ft 2 & 3 BHK',
       'Delivered Mar 2023',
       'Minutes to Financial District',
-      'Narsingi, Hyderabad',
+      'Alkapur Township, Narsingi',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aurelia/card-01.webp'),
@@ -496,29 +527,31 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     badge: 'Delivered · Jun 2022',
     rooms: '2 & 3 BHK · 15 homes',
     sqft: '1,275 – 1,652 sq ft',
-    location: 'Marva Township, Narsingi',
+    location: 'Alkapur Township, Hyderabad',
     name: 'Saanvi Aastha',
-    price: 'Narsingi',
+    price: 'Alkapur Township',
     sublabel: 'Delivered Jun 2022 · 15 homes',
     scale: '15 homes',
     handover: 'Delivered · Jun 2022',
     rera: 'TG-RERA: P02400004330',
+    permission: ['000350/BP/HMDA/0064/SKP/2021'],
+    address: 'Alkapur Township, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Aastha is a completed and occupied residential project in Marva Township, Narsingi, delivered in June 2022. It offers 15 apartments in 2 & 3 BHK layouts of 1,275 – 1,652 sq ft.',
+      'Saanvi Aastha is a completed and occupied residential project in Alkapur Township, Hyderabad, delivered in June 2022. It offers 15 apartments in 2 & 3 BHK layouts of 1,275 – 1,652 sq ft.',
     highlights: [
       'TG-RERA: P02400004330',
       '1,275 – 1,652 sq ft 2 & 3 BHK',
       'Delivered Jun 2022',
       'Fully Occupied',
-      'Marva Township, Narsingi',
+      'Alkapur Township, Hyderabad',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-aastha/card-01.webp'),
       s('/images/saanvi/projects/saanvi-aastha/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Aastha Floor Plan', src: '/images/saanvi/projects/saanvi-aastha/saanvi-aastha-floor-plan.jpg' },
-      { label: 'Aastha Parking Plan', src: '/images/saanvi/projects/saanvi-aastha/saanvi-aastha-parking-plan.jpg' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-aastha/saanvi-aastha-floor-plan.jpg' },
+      { label: 'Parking Plan', src: '/images/saanvi/projects/saanvi-aastha/saanvi-aastha-parking-plan.jpg' },
     ],
   },
   {
@@ -533,6 +566,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     sublabel: 'Delivered Feb 2021 · 15 homes',
     scale: '15 homes',
     handover: 'Delivered · Feb 2021',
+    permission: ['021695/SKPO/R1/U6/HMDA'],
+    address: 'Road No. 20, Alkapur Township, Narsingi, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Avasa is a completed and occupied boutique residential project in Alkapur Township, Manikonda, handed over on schedule in February 2021. It offers 15 apartments in 2 & 3 BHK layouts of 1,216 – 1,603 sq ft.',
     highlights: [
@@ -547,7 +582,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-avasa/card-03.webp'),
     ],
     floorPlans: [
-      { label: 'Avasa Floor Plan', src: '/images/saanvi/projects/saanvi-avasa/saanvi-aavasa-floor-plan.jpg' },
+      { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-avasa/saanvi-aavasa-floor-plan.jpg' },
     ],
   },
   {
@@ -563,6 +598,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '10 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400007308',
+    permission: ['0050/BP/3129/2023'],
+    address: 'Power Welfare Society, Narsingi, Kokapet, Hyderabad, Telangana 500075',
     overview:
       'Saanvi SriNilayam is a completed residential project in Kokapet, Hyderabad, beside Allu Studios. It offers 10 exclusive 3 BHK apartments of 2,394 and 2,430 sq ft. The building also houses the Saanvi Infra Properties headquarters.',
     highlights: [
@@ -577,7 +614,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-sri-nilayam/card-02.webp'),
     ],
     floorPlans: [
-      { label: 'Saanvi SriNilayam — Typical Floor Plan (2,394 & 2,430 sq ft)', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
+      { label: '2,394 & 2,430 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
     ],
   },
   {
@@ -593,6 +630,8 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     scale: '20 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400008789',
+    permission: ['0068/BP/3128/2024'],
+    address: 'Nethaji Colony, Puppalguda, Manikonda, Hyderabad, Telangana 500089',
     overview:
       'Saanvi Ambience Homes is a completed residential project in Puppalguda, Manikonda. It offers 20 apartments in 3 BHK layouts of 1,755, 1,890 and 2,000 sq ft. Designed by Design G Architects, it connects quickly to Jubilee Hills and the Financial District.',
     highlights: [
@@ -607,9 +646,9 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-ambience-homes/card-02.webp'),
     ],
     floorPlans: [
-      { label: '1,755 sq ft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.webp' },
-      { label: '1,890 sq ft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.webp' },
-      { label: '2,000 sq ft Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.webp' },
+      { label: '1,755 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.webp' },
+      { label: '1,890 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.webp' },
+      { label: '2,000 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.webp' },
     ],
   },
   {
@@ -618,21 +657,23 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     badge: 'Delivered',
     rooms: '3 BHK · 10 homes',
     sqft: '1,490 – 1,615 sq ft',
-    location: 'Puppalguda, Narsingi',
+    location: 'Alkapur Township, Puppalguda',
     name: 'Saanvi Ayla Homes',
     price: 'Puppalguda',
     sublabel: 'Delivered · 10 homes',
     scale: '10 homes',
     handover: 'Delivered',
     rera: 'TG-RERA: P02400008144',
+    permission: ['0013/BP/3128/2024'],
+    address: 'Alkapur Township, Puppalguda, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Ayla Homes is a completed boutique residential project in Puppalguda, Narsingi. It offers 10 well-ventilated 3 BHK apartments of 1,490 and 1,615 sq ft, close to Narsingi and the Financial District.',
+      'Saanvi Ayla Homes is a completed boutique residential project in Alkapur Township, Puppalguda. It offers 10 well-ventilated 3 BHK apartments of 1,490 and 1,615 sq ft, close to Narsingi and the Financial District.',
     highlights: [
       'TG-RERA: P02400008144',
       '1,490 – 1,615 sq ft 3 BHK',
       'Well-Ventilated Layouts',
       'Close to Financial District',
-      'Puppalguda, Narsingi',
+      'Alkapur Township, Puppalguda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-ayla-homes/card-01.webp'),

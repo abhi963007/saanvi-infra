@@ -166,7 +166,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g16',
     title: 'Saanvi Auroville Homes — Completed Facade',
-    subtitle: 'Manikonda · Handed Over',
+    subtitle: 'Alkapur Township · Handed Over',
     category: 'Completed Landmarks',
     project: 'Completed Homes',
     src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp',

@@ -17,13 +17,13 @@ const STATS = [
     num: '400',
     suffix: 'K+',
     unit: 'sq ft Delivered',
-    label: 'Across 12 delivered residential projects',
+    label: 'Across 13 delivered residential projects',
   },
   {
     num: '250',
     suffix: 'K+',
     unit: 'sq ft Ongoing',
-    label: 'Across 6 ongoing projects, plus 350K+ sq ft upcoming',
+    label: 'Across 5 ongoing projects, plus 350K+ sq ft upcoming',
   },
 ];
 

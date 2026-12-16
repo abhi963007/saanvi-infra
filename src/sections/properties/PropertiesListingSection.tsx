@@ -37,6 +37,19 @@ const LEGACY_CATEGORY_MAP: Record<string, string> = {
 
 const TO_BE_ANNOUNCED = 'To be announced';
 
+/** One line per block, so one-block and two-block projects read the same way. */
+function SpecLines({ lines }: { lines: string[] }) {
+  return (
+    <span className="prop-detail__spec-val">
+      {lines.map((line) => (
+        <span key={line} className="prop-detail__spec-line">
+          {line}
+        </span>
+      ))}
+    </span>
+  );
+}
+
 function normalizeCategorySlug(raw: string): string {
   return LEGACY_CATEGORY_MAP[raw] ?? raw;
 }
@@ -523,16 +536,16 @@ export function PropertiesListingSection({
                     <span className="prop-detail__spec-val">{selectedProperty.scale || TO_BE_ANNOUNCED}</span>
                   </div>
                   <div>
-                    <span className="prop-detail__spec-label">Location</span>
-                    <span className="prop-detail__spec-val">{selectedProperty.location}</span>
-                  </div>
-                  <div>
-                    <span className="prop-detail__spec-label">TG-RERA</span>
-                    <span className="prop-detail__spec-val">{(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '')}</span>
-                  </div>
-                  <div>
                     <span className="prop-detail__spec-label">Status</span>
                     <span className="prop-detail__spec-val">{selectedProperty.handover}</span>
+                  </div>
+                  <div className="prop-detail__spec--ids">
+                    <span className="prop-detail__spec-label">TG-RERA</span>
+                    <SpecLines lines={(selectedProperty.rera || 'Not applicable').replace(/^TG-RERA:\s*/, '').split(' · ')} />
+                  </div>
+                  <div className="prop-detail__spec--ids">
+                    <span className="prop-detail__spec-label">Building permission</span>
+                    <SpecLines lines={selectedProperty.permission ?? [TO_BE_ANNOUNCED]} />
                   </div>
                   {selectedProperty.reraCompletion && (
                     <div>
@@ -542,6 +555,10 @@ export function PropertiesListingSection({
                       <span className="prop-detail__spec-val">{selectedProperty.reraCompletion}</span>
                     </div>
                   )}
+                  <div className="prop-detail__spec--wide">
+                    <span className="prop-detail__spec-label">Location</span>
+                    <span className="prop-detail__spec-val">{selectedProperty.address || selectedProperty.location}</span>
+                  </div>
                 </div>
 
                 <div className="prop-detail__chips">
@@ -574,15 +591,7 @@ export function PropertiesListingSection({
                   <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
                   <span className="prop-detail__plans-hint">Click any plan to view full size</span>
                 </div>
-                <div
-                  className={`prop-detail__plans-grid${
-                    selectedProperty.floorPlans.length === 1
-                      ? ' prop-detail__plans-grid--single'
-                      : selectedProperty.floorPlans.length === 2
-                        ? ' prop-detail__plans-grid--double'
-                        : ''
-                  }`}
-                >
+                <div className="prop-detail__plans-grid">
                   {selectedProperty.floorPlans.map((plan, idx) => (
                     <button
                       key={plan.src}
@@ -618,6 +627,16 @@ export function PropertiesListingSection({
                       ? 'Floor plans will be shared soon.'
                       : 'Contact us for the floor plans of this project.'}
                   </span>
+                </div>
+                <div className="prop-detail__plans-grid">
+                  <div className="prop-detail__plan-card prop-detail__plan-card--empty">
+                    <div className="prop-detail__plan-img-box">
+                      <span className="prop-detail__plan-empty">
+                        {selectedProperty.categorySlug === 'upcoming' ? 'Coming soon' : 'Available on request'}
+                      </span>
+                    </div>
+                    <p className="prop-detail__plan-label">Typical Floor Plan</p>
+                  </div>
                 </div>
               </div>
             )}

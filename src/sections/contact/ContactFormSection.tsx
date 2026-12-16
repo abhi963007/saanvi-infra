@@ -14,7 +14,6 @@ const PROPERTY_INTERESTS = [
   'Saanvi Altrix Homes — Manchirevula, Narsingi (3 BHK)',
   'Saanvi Anvaya Homes — Kokapet, Narsingi (3 BHK)',
   'Saanvi Antalya Homes — Kokapet, Narsingi (3 BHK)',
-  'Saanvi Arena Homes — Snehita Hills, Appa Junction (3 BHK)',
   'Upcoming Projects — Bandlaguda Enclave / Manchirevula Residences',
 ] as const;
 
@@ -716,7 +715,7 @@ export function ContactFormSection() {
               Kokapet, Hyderabad 500075 (40 ft &amp; 60 ft corner plot) — minutes from Financial District &amp; ORR.
             </p>
             <p className="contact-office-status">
-              Book private walkthroughs for Altius, Avigna, Altrix, Anvaya, Antalya &amp; Arena Homes.
+              Book private walkthroughs for Altius, Avigna, Altrix, Anvaya &amp; Antalya Homes.
             </p>
             <a
               href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
