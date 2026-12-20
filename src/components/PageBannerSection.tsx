@@ -14,7 +14,7 @@ const DEFAULT_SUBTITLES: Record<string, string> = {
   'About Us': 'Trust, It’s What We Build — 14+ Years Across West Hyderabad',
   Properties: 'Explore TG-RERA & HMDA registered luxury residences across Kokapet, Narsingi & Manchirevula.',
   'Projects':
-    'Explore ongoing, upcoming, and 13 delivered residential projects across Kokapet, Narsingi & Manchirevula.',
+    'Explore ongoing, upcoming, and 20+ delivered residential projects across Kokapet, Narsingi & Manchirevula.',
   Gallery: 'Explore architectural elevations, amenity decks, and completed landmarks across Kokapet & Narsingi.',
   Insights: 'Market perspectives, TG-RERA checklists, and architectural notes across Kokapet & Narsingi.',
   Blogs: 'Insights, Real Estate Trends & Kokapet–Narsingi Market Analysis.',

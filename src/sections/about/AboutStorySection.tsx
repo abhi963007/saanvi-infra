@@ -17,7 +17,7 @@ const STATS = [
     num: '400',
     suffix: 'K+',
     unit: 'sq ft Delivered',
-    label: 'Across 13 delivered residential projects',
+    label: 'Across 20+ delivered residential projects',
   },
   {
     num: '250',

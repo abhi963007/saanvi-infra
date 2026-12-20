@@ -23,7 +23,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'From 5-minute ORR connectivity and Neopolis IT hubs to premier international schools, discover why Kokapet–Narsingi commands long-term value.',
     body: [
       'Positioned beside Neopolis, the Outer Ring Road, and the Financial District, Kokapet and Narsingi have emerged as Hyderabad’s most sought-after residential destinations for families and professionals.',
-      'Since 2012, Saanvi Infra Properties has delivered 13 residential projects across Kokapet, Narsingi, Manchirevula, and Alkapur Township, totalling 400K+ sq ft of completed space, with 20 projects in its portfolio including ongoing and upcoming communities.',
+      'Since 2012, Saanvi Infra Properties has delivered 20+ residential projects across Kokapet, Narsingi, Manchirevula, and Alkapur Township, totalling 400K+ sq ft of completed space, alongside ongoing and upcoming communities in its portfolio.',
       'With flagship launches like Saanvi Altius (TG-RERA: P02400010511) alongside Avigna, Altrix, Anvaya, and Antalya, homeowners enjoy low-density neighborhood serenity paired with rapid workplace and airport connectivity.',
     ],
     image: '/images/saanvi/projects/saanvi-altius/elevation-view_1.webp',
@@ -98,12 +98,12 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     readTime: '5 min read',
     date: '2026',
     category: 'Delivered Landmarks',
-    title: '14+ Years & 13 Delivered Projects: A Record of On-Time Delivery',
+    title: '14+ Years & 20+ Delivered Projects: A Record of On-Time Delivery',
     summary:
       'From Saanvi SriNilayam in Kokapet and Saanvi Aurelia in Narsingi to Saanvi Avasa in Alkapur Township, Manikonda, look back at the communities entrusted to 250+ happy families.',
     body: [
       'Since 2012, Saanvi Infra Properties has built its reputation on a straightforward principle: honor commitments on schedule and stand behind every brick laid.',
-      'Across 13 delivered projects—including Saanvi Aurelia, Saanvi SriNilayam, Saanvi Athena, Saanvi Auroville, and Saanvi Avasa—over 250 families now call our developments home.',
+      'Across 20+ delivered projects—including Saanvi Aurelia, Saanvi SriNilayam, Saanvi Athena, Saanvi Auroville, and Saanvi Avasa—over 250 families now call our developments home.',
       'With 400K+ sq ft delivered, 250K+ sq ft ongoing and 350K+ sq ft upcoming, we invite you to meet existing residents and inspect our completed craftsmanship firsthand.',
     ],
     image: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',

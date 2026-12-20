@@ -192,7 +192,7 @@ export function HomeTrackRecordSection() {
               </h2>
 
               <p className="tr-text tr-fade" style={{ transitionDelay: '0.4s' }}>
-                13 delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
+                20+ delivered projects across Kokapet, Narsingi, Manchirevula, Appa Junction, Puppalguda, Manikonda and Alkapur Township.
               </p>
 
               <Link

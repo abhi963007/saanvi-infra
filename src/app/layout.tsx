@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     template: '%s | Saanvi Infra Properties',
   },
   description:
-    'Saanvi Infra Properties: 14+ years and 13 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
+    'Saanvi Infra Properties: 14+ years and 20+ delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
   keywords:
     'Saanvi Infra Properties, Saanvi Altius, 3 BHK Apartments in Kokapet, Luxury Apartments in Narsingi, Saanvi Avigna, Saanvi Altrix, Saanvi Anvaya, Saanvi Antalya, Saanvi Arena, Hyderabad Real Estate',
   openGraph: {
     title: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
-    description: 'Saanvi Infra Properties: 14+ years and 13 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
+    description: 'Saanvi Infra Properties: 14+ years and 20+ delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
     url: '/',
     siteName: 'Saanvi Infra Properties',
     images: [{ url: '/og/home.jpg', width: 1200, height: 630, alt: 'Saanvi Altius, Kokapet' }],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Saanvi Infra Properties — Luxury Residential Spaces in Kokapet & Narsingi',
-    description: 'Saanvi Infra Properties: 14+ years and 13 delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
+    description: 'Saanvi Infra Properties: 14+ years and 20+ delivered projects. Gated apartment communities across Kokapet, Narsingi & Manchirevula, Hyderabad.',
     images: ['/og/home.jpg'],
   },
   icons: {
