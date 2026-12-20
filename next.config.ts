@@ -6,8 +6,10 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      { source: '/blogs/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twelve-delivered-projects', permanent: true },
-      { source: '/insights/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twelve-delivered-projects', permanent: true },
+      { source: '/blogs/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twenty-plus-delivered-projects', permanent: true },
+      { source: '/insights/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-twenty-plus-delivered-projects', permanent: true },
+      { source: '/blogs/fourteen-years-twelve-delivered-projects', destination: '/blogs/fourteen-years-twenty-plus-delivered-projects', permanent: true },
+      { source: '/insights/fourteen-years-twelve-delivered-projects', destination: '/blogs/fourteen-years-twenty-plus-delivered-projects', permanent: true },
     ];
   },
   async headers() {

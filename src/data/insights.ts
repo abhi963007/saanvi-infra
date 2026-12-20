@@ -94,7 +94,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     srcSet: '/images/saanvi/projects/saanvi-altrix-homes/saanvi-altrix-homes-feature.webp 1200w',
   },
   {
-    slug: 'fourteen-years-twelve-delivered-projects',
+    slug: 'fourteen-years-twenty-plus-delivered-projects',
     readTime: '5 min read',
     date: '2026',
     category: 'Delivered Landmarks',
