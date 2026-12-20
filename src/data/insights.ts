@@ -38,7 +38,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     summary:
       'Explore the corner-plot architecture, clubhouse leisure decks, and 2,440–2,800 sq ft floor plans behind Saanvi Infra Properties’ flagship residential launch.',
     body: [
-      'Planned along 40 ft and 60 ft corner avenues in the Kokapet, Saanvi Altius rises 11 floors with 88 exclusive 3 BHK residences ranging from 2,440 to 2,800 sq ft',
+      'Planned along 40 ft and 60 ft corner avenues in Kokapet, Saanvi Altius rises 11 floors with 88 exclusive 3 BHK residences ranging from 2,440 to 2,800 sq ft.',
       'Every home is engineered for cross-ventilation, Vaastu alignment, expansive sit-out balconies, and zero wasted corridor space, complemented by swimming pool, gym, indoor games, and landscaped open greens.',
       'Backed by TG-RERA registration (P02400010511) and structural design by Udbhava Architects & Design G Engineers, Altius embodies our founding promise: Trust, It’s What We Build.',
     ],
@@ -55,7 +55,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'Every statutory verification step—from active TG-RERA registration IDs and HMDA sanctions to clean title documentation across West Hyderabad.',
     body: [
       'Confirming statutory compliance is essential before reserving an under-construction residence. Buyers should verify HMDA building sanctions alongside official Telangana RERA registration numbers.',
-      'Saanvi Infra Properties maintains transparent TG-RERA disclosures across our ongoing portfolio—including Saanvi Altius (P02400010511), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), and Saanvi Antalya Homes (P02400007869 / P02400007820).',
+      'Saanvi Infra Properties maintains transparent TG-RERA disclosures across our ongoing portfolio—including Saanvi Altius (P02400010511), Saanvi Avigna Homes (P02400010424), Saanvi Altrix Homes (P02400010399 / P02400010435), Saanvi Anvaya Homes (P02400009258), and Saanvi Antalya Homes (P02400007869 / P02400007820).',
       'Visit our headquarters at Saanvi SriNilayam beside Allu Studios, Kokapet to review full approval dockets, floor plans, and clear legal titles with our advisory team.',
     ],
     image: '/images/saanvi/pages/get-a-quote.jpg',
