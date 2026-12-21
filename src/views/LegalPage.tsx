@@ -216,9 +216,12 @@ function LegalPageLayout({ config }: { config: LegalPageConfig }) {
               <h3 className="legal-contact-title">Saanvi Infra Properties</h3>
               <p className="legal-contact-meta">
                 Email: <a href="mailto:saanviinfrasales@gmail.com">saanviinfrasales@gmail.com</a> · Phone:{' '}
-                <a href="tel:+919000111485">+91 90001 11485</a> / <a href="tel:+919908480222">+91 99084 80222</a>
+                <a href="tel:+919000111485">+91 9000 111 485</a> / <a href="tel:+919908480222">+91 9908 480 222</a>
                 <br />
                 Head Office: Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
+                <br />
+                Registered office (as per TG-RERA): Puppalguda, Gandipet Mandal, Ranga Reddy District, Telangana – 500089 ·
+                Promoter: Saanvi Infra Properties, represented by Madhu Saddikuti and others
               </p>
             </div>
             <Link href="/contact-us" className="legal-contact-btn">

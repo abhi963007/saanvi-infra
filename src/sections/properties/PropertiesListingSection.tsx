@@ -559,6 +559,18 @@ export function PropertiesListingSection({
                     <span className="prop-detail__spec-label">Location</span>
                     <span className="prop-detail__spec-val">{selectedProperty.address || selectedProperty.location}</span>
                   </div>
+                  {selectedProperty.credits?.map((c) => (
+                    <div key={c.role}>
+                      <span className="prop-detail__spec-label">{c.role}</span>
+                      <span className="prop-detail__spec-val">{c.name}</span>
+                    </div>
+                  ))}
+                  {selectedProperty.banks && selectedProperty.banks.length > 0 && (
+                    <div>
+                      <span className="prop-detail__spec-label">Home loans approved by</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.banks.join(' · ')}</span>
+                    </div>
+                  )}
                 </div>
 
                 <div className="prop-detail__chips">
@@ -581,9 +593,107 @@ export function PropertiesListingSection({
                   >
                     Open in Google Maps
                   </a>
+                  {selectedProperty.brochure && (
+                    <a
+                      href={selectedProperty.brochure}
+                      target="_blank"
+                      rel="noreferrer"
+                      download
+                      className="prop-detail__btn-secondary"
+                    >
+                      Download Brochure
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
+
+            {selectedProperty.unitMix && selectedProperty.unitMix.length > 0 && (
+              <div className="prop-detail__plans prop-extra">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Unit Mix</h3>
+                  <span className="prop-detail__plans-hint">Typical floor · saleable area</span>
+                </div>
+                <div className="prop-extra__table-wrap">
+                  <table className="prop-extra__table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Flat No.</th>
+                        <th scope="col">Type</th>
+                        <th scope="col">Facing</th>
+                        <th scope="col">Saleable area</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {selectedProperty.unitMix.map((u) => (
+                        <tr key={u.flat}>
+                          <td>{u.flat}</td>
+                          <td>{u.type}</td>
+                          <td>{u.facing}</td>
+                          <td>{u.size}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {selectedProperty.amenities && selectedProperty.amenities.length > 0 && (
+              <div className="prop-detail__plans prop-extra">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Amenities</h3>
+                </div>
+                <ul className="prop-extra__amenities">
+                  {selectedProperty.amenities.map((a) => (
+                    <li key={a}>{a}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {selectedProperty.videos && selectedProperty.videos.length > 0 && (
+              <div className="prop-detail__plans prop-extra">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Walkthrough</h3>
+                  <span className="prop-detail__plans-hint">Artist’s impression</span>
+                </div>
+                <div className="prop-extra__videos">
+                  {selectedProperty.videos.map((v) => (
+                    <figure key={v.src} className="prop-extra__video">
+                      <video controls preload="none" playsInline poster={v.poster} src={v.src} />
+                      <figcaption>{v.label}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {selectedProperty.nearby && selectedProperty.nearby.length > 0 && (
+              <div className="prop-detail__plans prop-extra">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Nearby</h3>
+                  <span className="prop-detail__plans-hint">Distance in km · approx. drive time</span>
+                </div>
+                <div className="prop-extra__nearby">
+                  {selectedProperty.nearby.map((g) => (
+                    <div key={g.label} className="prop-extra__nearby-group">
+                      <p className="prop-extra__nearby-title">{g.label}</p>
+                      <ul>
+                        {g.items.map(([place, km, min]) => (
+                          <li key={place}>
+                            <span>{place}</span>
+                            <span className="prop-extra__nearby-dist">
+                              {km} km · {min} min
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {selectedProperty.floorPlans && selectedProperty.floorPlans.length > 0 ? (
               <div className="prop-detail__plans">

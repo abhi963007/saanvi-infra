@@ -40,7 +40,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     body: [
       'Planned along 40 ft and 60 ft corner avenues in Kokapet, Saanvi Altius rises 11 floors with 88 exclusive 3 BHK residences ranging from 2,440 to 2,800 sq ft.',
       'Every home is engineered for cross-ventilation, Vaastu alignment, expansive sit-out balconies, and zero wasted corridor space, complemented by swimming pool, gym, indoor games, and landscaped open greens.',
-      'Backed by TG-RERA registration (P02400010511) and structural design by Udbhava Architects & Design G Engineers, Altius embodies our founding promise: Trust, It’s What We Build.',
+      'Backed by TG-RERA registration (P02400010511) architecture by Design G Architects and landscape by Conifer Landscape Architects, Altius embodies our founding promise: Trust, It’s What We Build.',
     ],
     image: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp',
     srcSet: '/images/saanvi/projects/saanvi-altius/swimming-pool.webp 1200w',

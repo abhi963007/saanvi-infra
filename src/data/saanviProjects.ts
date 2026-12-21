@@ -8,6 +8,25 @@ export interface PropertyFloorPlan {
   src: string;
 }
 
+export interface PropertyUnit {
+  flat: string;
+  type: string;
+  facing: string;
+  size: string;
+}
+
+export interface PropertyNearbyGroup {
+  label: string;
+  /** [place, distance in km, approx. minutes] */
+  items: [string, string, string][];
+}
+
+export interface PropertyVideo {
+  label: string;
+  src: string;
+  poster?: string;
+}
+
 /**
  * Every project uses the same fields in the same style, with Saanvi Altius as the model:
  * - scale: homes · blocks/floors · land area
@@ -44,6 +63,20 @@ export interface PropertyItem {
   mapUrl?: string;
   slides: PropertySlide[];
   floorPlans?: PropertyFloorPlan[];
+  /** Typical-floor unit mix (flat number, type, facing, saleable area). */
+  unitMix?: PropertyUnit[];
+  /** Amenities that will be built, as listed in the client's brochure / plans. */
+  amenities?: string[];
+  /** Project team credits, e.g. { role: 'Architects', name: 'Design G Architects' }. */
+  credits?: { role: string; name: string }[];
+  /** Banks with home-loan approval, from the client's project sheet. */
+  banks?: string[];
+  /** Downloadable brochure PDF under /public. */
+  brochure?: string;
+  /** Walkthrough videos under /public. */
+  videos?: PropertyVideo[];
+  /** Nearby places with distance and drive time, from the client's brochure. */
+  nearby?: PropertyNearbyGroup[];
 }
 
 const s = (path: string): PropertySlide => ({
@@ -68,9 +101,10 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     handover: 'Ongoing · New Launch',
     rera: 'TG-RERA: P02400010511',
     permission: ['006533/HMDS/01961/SWBP/SKP1/2025'],
-    address: 'Power Welfare Society, Narsingi, Hyderabad, Telangana 500075',
+    address: 'Power Welfare Society, Kokapet, Hyderabad, Telangana 500075',
+    reraCompletion: 'Dec 2030',
     overview:
-      'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 floors, it offers 88 East & West-facing 3 BHK apartments of 2,440 – 2,800 sq ft. Designed by Design G Architects, it includes a swimming pool, party lawn and covered deck, with quick access to the Financial District and Neopolis.',
+      'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 floors, it offers 88 East & West-facing 3 BHK apartments of 2,440 – 2,800 sq ft. Designed by Design G Architects with landscape by Conifer Landscape Architects, it has adult and kids swimming pools, a party lawn, a banquet hall, a gym and indoor games, with quick access to the Financial District and Neopolis.',
     highlights: [
       'TG-RERA: P02400010511',
       '2,440 – 2,800 sq ft 3 BHK',
@@ -78,7 +112,48 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       '100% Vaastu · East & West',
       'Kokapet Prime Corridor',
     ],
-    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Saanvi+Altius+Kokapet+Hyderabad',
+    mapUrl: 'https://share.google/LdOr0mV8BNMXCWLok',
+    unitMix: [
+      { flat: '1', type: '3 BHK', facing: 'East', size: '2,750 sq ft' },
+      { flat: '2', type: '3 BHK', facing: 'East', size: '2,440 sq ft' },
+      { flat: '3', type: '3 BHK', facing: 'East', size: '2,440 sq ft' },
+      { flat: '4', type: '3 BHK', facing: 'East', size: '2,800 sq ft' },
+      { flat: '5', type: '3 BHK', facing: 'West', size: '2,765 sq ft' },
+      { flat: '6', type: '3 BHK', facing: 'West', size: '2,465 sq ft' },
+      { flat: '7', type: '3 BHK', facing: 'West', size: '2,445 sq ft' },
+      { flat: '8', type: '3 BHK', facing: 'West', size: '2,700 sq ft' },
+    ],
+    amenities: [
+      'Adult swimming pool',
+      'Kids swimming pool',
+      'Party lawn',
+      'Stage',
+      'Canopy & seating plaza',
+      'Kids play area',
+      'Banquet hall',
+      'Dining hall',
+      'Indoor gym',
+      'Indoor games',
+      'Waiting lounge',
+      'Water feature',
+    ],
+    credits: [
+      { role: 'Architects', name: 'Design G Architects' },
+      { role: 'Landscape', name: 'Conifer Landscape Architects' },
+    ],
+    banks: ['HDFC', 'ICICI', 'IDFC'],
+    brochure: '/brochures/saanvi-altius-brochure.pdf',
+    videos: [
+      { label: 'Exterior walkthrough', src: '/video/altius-walkthrough-exterior.mp4', poster: '/images/saanvi/projects/saanvi-altius/walkthrough-exterior-poster.webp' },
+      { label: 'Interior walkthrough', src: '/video/altius-walkthrough-interiors.mp4', poster: '/images/saanvi/projects/saanvi-altius/walkthrough-interiors-poster.webp' },
+    ],
+    nearby: [
+      { label: 'Connectivity', items: [['ORR Narsingi', '1.7', '5'], ['Financial District (Wipro Circle)', '7.5', '16'], ['HITEC City (Mindspace Jn)', '12.8', '26']] },
+      { label: 'Schools', items: [['Global Edge School', '1.0', '4'], ['Phoenix Greens International School', '1.4', '4'], ['Rockwell International School', '3.7', '9'], ['Future Kids School', '4.8', '11'], ['Oakridge International School', '7.4', '16']] },
+      { label: 'Hospitals', items: [['Continental Hospital', '5.7', '14'], ['Care Hospital, Gachibowli', '9.5', '20'], ['Apollo Health City', '14.0', '31']] },
+      { label: 'Colleges', items: [['MGIT', '4.4', '10'], ['CBIT', '5.0', '12'], ['Vasavi College of Engineering', '5.5', '13']] },
+      { label: 'Leisure', items: [['Ocean Park', '3.6', '10'], ['Gandipet', '4.3', '10'], ['Taramati Baradari', '5.0', '12'], ['Inorbit Mall', '11.6', '25']] },
+    ],
     slides: [
       s('/images/saanvi/projects/saanvi-altius/card-01.webp'),
       s('/images/saanvi/projects/saanvi-altius/card-02.webp'),
@@ -86,6 +161,14 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       s('/images/saanvi/projects/saanvi-altius/card-04.webp'),
       s('/images/saanvi/projects/saanvi-altius/card-05.webp'),
       s('/images/saanvi/projects/saanvi-altius/card-06.webp'),
+    ],
+    floorPlans: [
+      { label: 'Master Plan', src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-master-plan.webp' },
+      { label: 'Typical Floor Plan (8 homes per floor)', src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-typical-floor-plan.webp' },
+      { label: 'Area Statement & 3D Views — Flats 1–3', src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-area-statement-3d-flats-1-3.webp' },
+      { label: '3D Views — Flats 4–8', src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-3d-views-flats-4-8.webp' },
+      { label: 'Stilt Floor Amenities & Landscape Plan', src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-stilt-amenities-landscape-plan.webp' },
+      { label: "Architect's Detailed Floor Layout", src: '/images/saanvi/projects/saanvi-altius/saanvi-altius-architect-floor-layout.webp' },
     ],
   },
   {
@@ -103,6 +186,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     rera: 'TG-RERA: P02400010424',
     permission: ['007207/NSRG/00043/SWBP/SKP1/2025'],
     address: 'Manchirevula, Narsingi, Hyderabad, Telangana 500089',
+    reraCompletion: 'Nov 2028',
     overview:
       'Saanvi Avigna Homes is a standalone boutique residential project in Manchirevula, Narsingi. It offers 10 spacious 3 BHK apartments of 1,682 sq ft each across 5 floors, with East & West-facing options and zero shared walls. Designed by Udbhava Architects on a 50 ft approach road, it has solar fencing and power backup, and connects easily to the Financial District and Gachibowli.',
     highlights: [
@@ -112,6 +196,9 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       '100% Vaastu · East & West',
       'Manchirevula, Narsingi',
     ],
+    mapUrl: 'https://maps.app.goo.gl/kgGjhMUyvYZewtqe6',
+    credits: [{ role: 'Architects', name: 'Udbhava Architects' }],
+    banks: ['HDFC'],
     slides: [
       s('/images/saanvi/projects/saanvi-avigna-homes/card-01.webp'),
       s('/images/saanvi/projects/saanvi-avigna-homes/card-02.webp'),
@@ -136,6 +223,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     rera: 'TG-RERA: A Block P02400010399 · B Block P02400010435',
     permission: ['A Block 009537/NRSG/00054/SWBP/2025', 'B Block 009536/NRSG/00053/SWBP/2025'],
     address: 'Manchirevula, Narsingi, Hyderabad, Telangana 500089',
+    reraCompletion: 'Nov 2028 (A & B Blocks)',
     overview:
       'Saanvi Altrix Homes is a boutique 2-block community on Osman Sagar Road in Manchirevula, Narsingi. Spread across 1,311 sq yds, it offers 20 East & West-facing 3 BHK apartments of 1,977 sq ft, with 2 homes per floor in each block. Designed by Udbhava Architects, it includes a gymnasium and multipurpose hall, with Varmora vitrified flooring and Grohe/Jaquar sanitaryware.',
     highlights: [
@@ -145,6 +233,19 @@ export const PROPERTIES_DATA: PropertyItem[] = [
       '2 Homes per Floor per Block',
       'Minutes to Narsingi & ORR',
     ],
+    mapUrl: 'https://maps.app.goo.gl/6qKQxoEHTGk9nmh38',
+    amenities: [
+      "Children's play area",
+      'Multipurpose hall',
+      'Gymnasium',
+      'Designed landscape',
+      'Solar fencing',
+      'CCTV security',
+      'Power backup generator',
+    ],
+    credits: [{ role: 'Architects', name: 'Udbhava Architects' }],
+    banks: ['HDFC'],
+    brochure: '/brochures/saanvi-altrix-brochure.pdf',
     slides: [
       s('/images/saanvi/projects/saanvi-altrix-homes/card-01.webp'),
       s('/images/saanvi/projects/saanvi-altrix-homes/card-02.webp'),
