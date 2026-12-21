@@ -20,7 +20,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     text: 'We have purchased a flat from Mr. Madhu, Saanvi Infra Properties. The quality is really good and the material used was of high quality. He is a genuine builder. I have referred this to one of my best friends.',
     name: 'Kokkula Naresh',
     initials: 'KN',
-    designation: 'Homeowner · Saanvi Infra Properties',
+    designation: 'Home Owner',
   },
   {
     id: 'ramaraju',
@@ -36,7 +36,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     text: 'We have bought a flat in Saanvi Infra Properties. Madhu, the owner is a gem of a person. He has handed over our flat on time even when there were multiple lockdowns due to COVID. The construction quality is so good—100% reliable and trustworthy.',
     name: 'Srimukhi Syamala',
     initials: 'SS',
-    designation: 'Homeowner · Saanvi Infra Properties',
+    designation: 'Home Owner',
   },
   {
     id: 'ramakrishna',
@@ -44,7 +44,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     text: 'I am very happy to have a flat in Saanvi. They have maintained very good quality in building each and every part of the apartment with trusted, high-grade materials.',
     name: 'Rama Krishna',
     initials: 'RK',
-    designation: 'Homeowner · West Hyderabad',
+    designation: 'Home Owner',
   },
 ];
 
