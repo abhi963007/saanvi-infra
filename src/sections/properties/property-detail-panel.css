@@ -1425,3 +1425,19 @@ button.prop-detail__back {
   .prop-extra__table th { font-size: 10.5px; padding: 10px 8px; }
   .prop-extra__table td { padding: 10px 8px; }
 }
+
+.prop-extra__specs {
+  max-width: 1100px;
+  margin: 0 auto;
+  columns: 3 300px;
+  column-gap: 16px;
+}
+.prop-extra__spec-group {
+  break-inside: avoid;
+  margin-bottom: 16px;
+}
+.prop-extra__spec-group li {
+  display: block;
+  line-height: 1.5;
+  padding: 7px 0;
+}

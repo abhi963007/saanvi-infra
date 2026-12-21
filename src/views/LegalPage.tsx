@@ -192,7 +192,7 @@ function LegalPageLayout({ config }: { config: LegalPageConfig }) {
               )}
             </div>
 
-            <p className="legal-updated">Effective: 2026 · Hyderabad, India</p>
+            <p className="legal-updated">Last updated: 21 December 2026 · Hyderabad, India</p>
           </div>
 
           <div className="legal-intro-card">
@@ -226,7 +226,7 @@ function LegalPageLayout({ config }: { config: LegalPageConfig }) {
                 Head Office: Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075
                 <br />
                 Registered office (as per TG-RERA): Puppalguda, Gandipet Mandal, Ranga Reddy District, Telangana – 500089 ·
-                Promoter: Saanvi Infra Properties, represented by Madhu Saddikuti and others
+                Saanvi Infra Properties is a partnership firm (partners: S. Madhu &amp; S. Madhavi).
               </p>
             </div>
             <Link href="/contact-us" className="legal-contact-btn">

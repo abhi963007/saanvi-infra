@@ -77,6 +77,10 @@ export interface PropertyItem {
   videos?: PropertyVideo[];
   /** Nearby places with distance and drive time, from the client's brochure. */
   nearby?: PropertyNearbyGroup[];
+  /** Specifications grouped by heading, from the client's spec sheet. */
+  specifications?: { title: string; items: string[] }[];
+  /** Common-area loading on super built-up area, as given by the client. */
+  loading?: string;
 }
 
 const s = (path: string): PropertySlide => ({
@@ -87,6 +91,7 @@ const s = (path: string): PropertySlide => ({
 export const PROPERTIES_DATA: PropertyItem[] = [
   {
     slug: 'saanvi-altius',
+    loading: '30% on super built-up area',
     aliases: ['saanvi-altis-lts'],
     categorySlug: 'ongoing',
     badge: 'Ongoing · New Launch',
@@ -143,6 +148,22 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     banks: ['HDFC', 'ICICI', 'IDFC'],
     brochure: '/brochures/saanvi-altius-brochure.pdf',
+    specifications: [
+      { title: 'Structure', items: ['RCC-framed structure designed to withstand wind and seismic loads.'] },
+      { title: 'Walls', items: ['Red bricks of reputed make, 9” thick for external walls and 4½” thick for internal walls.', 'Smoothly plastered internal walls with sponge-finished external walls.'] },
+      { title: 'Wall finishes', items: ['External: textured / sponge finish with weatherproof paint of reputed make.', 'Internal: Birla Putty and Asian Paints of reputed make.'] },
+      { title: 'Doors', items: ['Main door: teak veneer-finished wood frame and shutter, 4’ × 8’, with melamine polish and hardware of reputed make.', 'Internal doors: hardwood frames with laminate-finished shutters, 7’ height, with hardware of reputed make.', 'French doors: UPVC frames (Aparna / Greentech) with tinted float glass and mosquito mesh provision, 7’ height.'] },
+      { title: 'Windows & railings', items: ['Windows: UPVC of reputed profile sections with tinted float glass and mosquito mesh provision.', 'Balcony: glass railing of reputed make.', 'Staircase railing as per design.'] },
+      { title: 'Flooring & cladding', items: ['Living, dining, bedrooms & kitchen: double-charged vitrified tiles (800 × 1600) – Varmora / Simpolo or equivalent.', 'Toilet flooring: anti-skid vitrified tiles of reputed make.', 'Toilet dado: large-format vitrified tiles (600 × 1200) up to lintel level.', 'Balcony & utility: anti-skid vitrified tiles; utility dado up to 4’ height.', 'Staircase: granite risers and treads.', 'Lobbies and corridors: as per the architect’s design.'] },
+      { title: 'CP & sanitary fixtures', items: ['Toilets: vanity-type wash basin / granite counter; EWC with concealed flush tank – Grohe / Duravit or equivalent.', 'Single-lever fixtures with wall-mixer-cum-shower; CP fittings of Grohe / Kohler.', 'Kitchen: provision for water purifier, exhaust fan and / or chimney.', 'Utility: provision for washing machine and a wet area for vessel washing.'] },
+      { title: 'Lifts', items: ['Passenger lifts and a service lift (Kone / Mitsubishi).'] },
+      { title: 'Electrical', items: ['Concealed copper wiring in conduits – Finolex / KEI or equivalent.', 'Modular switches – Legrand / Schneider or equivalent; MCBs for each distribution board.', 'Three-phase power supply for each unit with an individual meter board.', 'Power outlets for ACs in all bedrooms, living and dining; TV points in living and all bedrooms.', 'Provision for geysers and exhaust fans in all toilets.', 'Kitchen points for cooking range, chimney, refrigerator, microwave and mixer / grinder; washing machine and dishwasher provision in utility.'] },
+      { title: 'Cable TV & internet', items: ['Cable connection provision in living, dining and master bedroom.', 'Internet connection provision in living room and master bedroom.'] },
+      { title: 'Power backup', items: ['100% DG backup with acoustic enclosure & AMF.'] },
+      { title: 'Security', items: ['Round-the-clock security and surveillance system.', 'Surveillance cameras at the main security point and block entrances.', 'Panic buttons and intercoms in lifts connected to security.', 'Solar power fencing around the compound.'] },
+      { title: 'Water & sewage', items: ['Domestic water through an exclusive water-softening plant.', 'Sewage treatment plant as per norms; treated water used for landscaping and flushing.', 'Rainwater harvesting for groundwater recharge as per norms.'] },
+      { title: 'Fire & safety', items: ['Fire alarm and wet risers as per Fire Authority regulations (common areas).', 'Automatic sprinklers in the cellars.'] },
+    ],
     videos: [
       { label: 'Exterior walkthrough', src: '/video/altius-walkthrough-exterior.mp4', poster: '/images/saanvi/projects/saanvi-altius/walkthrough-exterior-poster.webp' },
       { label: 'Interior walkthrough', src: '/video/altius-walkthrough-interiors.mp4', poster: '/images/saanvi/projects/saanvi-altius/walkthrough-interiors-poster.webp' },
@@ -173,6 +194,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-avigna-homes',
+    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 10 homes',
@@ -210,6 +232,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-altrix-homes',
+    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 20 homes',
@@ -257,6 +280,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-anvaya-homes',
+    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 15 homes',
@@ -289,6 +313,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-antalya-homes',
+    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing · Nearing completion',
     rooms: '3 BHK · 20 homes',
@@ -317,6 +342,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     floorPlans: [
       { label: '2,540 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-east-facing-2540-scaled.webp' },
+      { label: '2,556 sq ft Floor Plan (North)', src: '/images/saanvi/projects/saanvi-antalya-homes/saanvi-antalya-homes-north-facing-2556.webp' },
     ],
   },
   {
@@ -366,6 +392,73 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     slides: [],
   },
   {
+    slug: 'saanvi-ambience-homes',
+    categorySlug: 'completed',
+    badge: 'Delivered · Apr 2026',
+    rooms: '3 BHK · 20 homes',
+    sqft: '1,755 – 2,000 sq ft',
+    location: 'Puppalguda, Manikonda',
+    name: 'Saanvi Ambience Homes',
+    price: 'Manikonda',
+    sublabel: 'Delivered Apr 2026 · 20 homes',
+    scale: '20 homes',
+    handover: 'Delivered · Apr 2026',
+    rera: 'TG-RERA: P02400008789',
+    permission: ['0068/BP/3128/2024'],
+    address: 'Nethaji Colony, Puppalguda, Manikonda, Hyderabad, Telangana 500089',
+    overview:
+      'Saanvi Ambience Homes is a completed residential project in Puppalguda, Manikonda. It offers 20 apartments in 3 BHK layouts of 1,755, 1,890 and 2,000 sq ft. Designed by Design G Architects, it connects quickly to Jubilee Hills and the Financial District.',
+    highlights: [
+      'TG-RERA: P02400008789',
+      '1,755 – 2,000 sq ft 3 BHK',
+      'Designed by Design G Architects',
+      'Quick Access to Jubilee Hills',
+      'Puppalguda, Manikonda',
+    ],
+    slides: [
+      s('/images/saanvi/projects/saanvi-ambience-homes/card-01.webp'),
+      s('/images/saanvi/projects/saanvi-ambience-homes/card-02.webp'),
+    ],
+    floorPlans: [
+      { label: '1,755 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.webp' },
+      { label: '1,890 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.webp' },
+      { label: '2,000 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.webp' },
+    ],
+  },
+  {
+    slug: 'saanvi-ayla-homes',
+    categorySlug: 'completed',
+    badge: 'Delivered · Apr 2026',
+    rooms: '3 BHK · 10 homes',
+    sqft: '1,490 – 1,615 sq ft',
+    location: 'Alkapur Township, Puppalguda',
+    name: 'Saanvi Ayla Homes',
+    price: 'Puppalguda',
+    sublabel: 'Delivered Apr 2026 · 10 homes',
+    scale: '10 homes',
+    handover: 'Delivered · Apr 2026',
+    rera: 'TG-RERA: P02400008144',
+    permission: ['0013/BP/3128/2024'],
+    address: 'Alkapur Township, Puppalguda, Hyderabad, Telangana 500089',
+    overview:
+      'Saanvi Ayla Homes is a completed boutique residential project in Alkapur Township, Puppalguda. It offers 10 well-ventilated 3 BHK apartments of 1,490 and 1,615 sq ft, close to Narsingi and the Financial District.',
+    highlights: [
+      'TG-RERA: P02400008144',
+      '1,490 – 1,615 sq ft 3 BHK',
+      'Well-Ventilated Layouts',
+      'Close to Financial District',
+      'Alkapur Township, Puppalguda',
+    ],
+    slides: [
+      s('/images/saanvi/projects/saanvi-ayla-homes/card-01.webp'),
+      s('/images/saanvi/projects/saanvi-ayla-homes/card-02.webp'),
+    ],
+    floorPlans: [
+      { label: '1,490 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1490-scaled.webp' },
+      { label: '1,615 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1615-scaled.webp' },
+    ],
+  },
+  {
     slug: 'saanvi-arena-homes',
     categorySlug: 'completed',
     badge: 'Delivered · Feb 2026',
@@ -396,6 +489,38 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     floorPlans: [
       { label: '2,025 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2025-floor-plan-scaled.webp' },
       { label: '2,030 sq ft Floor Plan (East)', src: '/images/saanvi/projects/saanvi-arena-homes/saanvi-arena-homes-3bhk-east-facing-2030-floor-plan.webp' },
+    ],
+  },
+  {
+    slug: 'saanvi-sri-nilayam',
+    categorySlug: 'completed',
+    badge: 'Delivered · Dec 2025',
+    rooms: '3 BHK · 10 homes',
+    sqft: '2,394 – 2,430 sq ft',
+    location: 'Kokapet, Hyderabad',
+    name: 'Saanvi SriNilayam',
+    price: 'Kokapet',
+    sublabel: 'Delivered Dec 2025 · 10 homes',
+    scale: '10 homes',
+    handover: 'Delivered · Dec 2025',
+    rera: 'TG-RERA: P02400007308',
+    permission: ['0050/BP/3129/2023'],
+    address: 'Power Welfare Society, Narsingi, Kokapet, Hyderabad, Telangana 500075',
+    overview:
+      'Saanvi SriNilayam is a completed residential project in Kokapet, Hyderabad, beside Allu Studios. It offers 10 exclusive 3 BHK apartments of 2,394 and 2,430 sq ft. The building also houses the Saanvi Infra Properties headquarters.',
+    highlights: [
+      'TG-RERA: P02400007308',
+      '2,394 – 2,430 sq ft 3 BHK',
+      'Beside Allu Studios',
+      'Home to Our Head Office',
+      'Kokapet, Hyderabad',
+    ],
+    slides: [
+      s('/images/saanvi/projects/saanvi-sri-nilayam/card-01.webp'),
+      s('/images/saanvi/projects/saanvi-sri-nilayam/card-02.webp'),
+    ],
+    floorPlans: [
+      { label: '2,394 & 2,430 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
     ],
   },
   {
@@ -685,105 +810,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
     floorPlans: [
       { label: 'Typical Floor Plan', src: '/images/saanvi/projects/saanvi-avasa/saanvi-aavasa-floor-plan.jpg' },
-    ],
-  },
-  {
-    slug: 'saanvi-sri-nilayam',
-    categorySlug: 'completed',
-    badge: 'Delivered',
-    rooms: '3 BHK · 10 homes',
-    sqft: '2,394 – 2,430 sq ft',
-    location: 'Kokapet, Hyderabad',
-    name: 'Saanvi SriNilayam',
-    price: 'Kokapet',
-    sublabel: 'Delivered · 10 homes',
-    scale: '10 homes',
-    handover: 'Delivered',
-    rera: 'TG-RERA: P02400007308',
-    permission: ['0050/BP/3129/2023'],
-    address: 'Power Welfare Society, Narsingi, Kokapet, Hyderabad, Telangana 500075',
-    overview:
-      'Saanvi SriNilayam is a completed residential project in Kokapet, Hyderabad, beside Allu Studios. It offers 10 exclusive 3 BHK apartments of 2,394 and 2,430 sq ft. The building also houses the Saanvi Infra Properties headquarters.',
-    highlights: [
-      'TG-RERA: P02400007308',
-      '2,394 – 2,430 sq ft 3 BHK',
-      'Beside Allu Studios',
-      'Home to Our Head Office',
-      'Kokapet, Hyderabad',
-    ],
-    slides: [
-      s('/images/saanvi/projects/saanvi-sri-nilayam/card-01.webp'),
-      s('/images/saanvi/projects/saanvi-sri-nilayam/card-02.webp'),
-    ],
-    floorPlans: [
-      { label: '2,394 & 2,430 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-sri-nilayam/Saanvi_Sri_Nilayam_floor_plan-scaled.webp' },
-    ],
-  },
-  {
-    slug: 'saanvi-ambience-homes',
-    categorySlug: 'completed',
-    badge: 'Delivered',
-    rooms: '3 BHK · 20 homes',
-    sqft: '1,755 – 2,000 sq ft',
-    location: 'Puppalguda, Manikonda',
-    name: 'Saanvi Ambience Homes',
-    price: 'Manikonda',
-    sublabel: 'Delivered · 20 homes',
-    scale: '20 homes',
-    handover: 'Delivered',
-    rera: 'TG-RERA: P02400008789',
-    permission: ['0068/BP/3128/2024'],
-    address: 'Nethaji Colony, Puppalguda, Manikonda, Hyderabad, Telangana 500089',
-    overview:
-      'Saanvi Ambience Homes is a completed residential project in Puppalguda, Manikonda. It offers 20 apartments in 3 BHK layouts of 1,755, 1,890 and 2,000 sq ft. Designed by Design G Architects, it connects quickly to Jubilee Hills and the Financial District.',
-    highlights: [
-      'TG-RERA: P02400008789',
-      '1,755 – 2,000 sq ft 3 BHK',
-      'Designed by Design G Architects',
-      'Quick Access to Jubilee Hills',
-      'Puppalguda, Manikonda',
-    ],
-    slides: [
-      s('/images/saanvi/projects/saanvi-ambience-homes/card-01.webp'),
-      s('/images/saanvi/projects/saanvi-ambience-homes/card-02.webp'),
-    ],
-    floorPlans: [
-      { label: '1,755 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1755-scaled.webp' },
-      { label: '1,890 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-1890-scaled.webp' },
-      { label: '2,000 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ambience-homes/saanvi-ambience-homes-2000-scaled.webp' },
-    ],
-  },
-  {
-    slug: 'saanvi-ayla-homes',
-    categorySlug: 'completed',
-    badge: 'Delivered',
-    rooms: '3 BHK · 10 homes',
-    sqft: '1,490 – 1,615 sq ft',
-    location: 'Alkapur Township, Puppalguda',
-    name: 'Saanvi Ayla Homes',
-    price: 'Puppalguda',
-    sublabel: 'Delivered · 10 homes',
-    scale: '10 homes',
-    handover: 'Delivered',
-    rera: 'TG-RERA: P02400008144',
-    permission: ['0013/BP/3128/2024'],
-    address: 'Alkapur Township, Puppalguda, Hyderabad, Telangana 500089',
-    overview:
-      'Saanvi Ayla Homes is a completed boutique residential project in Alkapur Township, Puppalguda. It offers 10 well-ventilated 3 BHK apartments of 1,490 and 1,615 sq ft, close to Narsingi and the Financial District.',
-    highlights: [
-      'TG-RERA: P02400008144',
-      '1,490 – 1,615 sq ft 3 BHK',
-      'Well-Ventilated Layouts',
-      'Close to Financial District',
-      'Alkapur Township, Puppalguda',
-    ],
-    slides: [
-      s('/images/saanvi/projects/saanvi-ayla-homes/card-01.webp'),
-      s('/images/saanvi/projects/saanvi-ayla-homes/card-02.webp'),
-    ],
-    floorPlans: [
-      { label: '1,490 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1490-scaled.webp' },
-      { label: '1,615 sq ft Floor Plan', src: '/images/saanvi/projects/saanvi-ayla-homes/saanvi-ayla-homes-1615-scaled.webp' },
     ],
   },
 ];

@@ -531,6 +531,12 @@ export function PropertiesListingSection({
                       <span className="prop-detail__spec-val">{selectedProperty.carpetArea}</span>
                     </div>
                   )}
+                  {selectedProperty.loading && (
+                    <div>
+                      <span className="prop-detail__spec-label">Common-area loading</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.loading}</span>
+                    </div>
+                  )}
                   <div>
                     <span className="prop-detail__spec-label">Project Scale</span>
                     <span className="prop-detail__spec-val">{selectedProperty.scale || TO_BE_ANNOUNCED}</span>
@@ -649,6 +655,26 @@ export function PropertiesListingSection({
                     <li key={a}>{a}</li>
                   ))}
                 </ul>
+              </div>
+            )}
+
+            {selectedProperty.specifications && selectedProperty.specifications.length > 0 && (
+              <div className="prop-detail__plans prop-extra">
+                <div className="prop-detail__plans-header">
+                  <h3 className="prop-detail__plans-title">Specifications</h3>
+                </div>
+                <div className="prop-extra__specs">
+                  {selectedProperty.specifications.map((g) => (
+                    <div key={g.title} className="prop-extra__nearby-group prop-extra__spec-group">
+                      <p className="prop-extra__nearby-title">{g.title}</p>
+                      <ul>
+                        {g.items.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
 

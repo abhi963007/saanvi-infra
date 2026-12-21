@@ -570,7 +570,7 @@ export function ContactFormSection() {
               </p>
             </div>
             <a
-              href="https://maps.google.com/?q=Saanvi+SriNilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
+              href="https://maps.app.goo.gl/zmvVKS6ZQY6wjFKK6"
               target="_blank"
               rel="noreferrer"
               className="contact-map-cta"
@@ -661,7 +661,7 @@ export function ContactFormSection() {
                 Guided walkthroughs across Kokapet, Narsingi &amp; Manchirevula communities.
               </p>
               <a
-                href="https://maps.google.com/?q=Saanvi+SriNilayam+Beside+Allu+Studios+Kokapet+Hyderabad"
+                href="https://maps.app.goo.gl/zmvVKS6ZQY6wjFKK6"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-directory-action"
@@ -699,6 +699,10 @@ export function ContactFormSection() {
               <span>Call to schedule</span>
               <ArrowIcon />
             </a>
+            <a href="https://maps.app.goo.gl/zmvVKS6ZQY6wjFKK6" target="_blank" rel="noreferrer" className="contact-directory-action">
+              <span>Get directions</span>
+              <ArrowIcon />
+            </a>
           </article>
 
           <article className="contact-office-card">
@@ -717,6 +721,10 @@ export function ContactFormSection() {
             <p className="contact-office-status">
               Book private walkthroughs for Altius, Avigna, Altrix, Anvaya &amp; Antalya Homes.
             </p>
+            <a href="https://maps.app.goo.gl/eqYsFLpKig9PU1Cr6" target="_blank" rel="noreferrer" className="contact-directory-action">
+              <span>Get directions</span>
+              <ArrowIcon />
+            </a>
             <a
               href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
               target="_blank"
