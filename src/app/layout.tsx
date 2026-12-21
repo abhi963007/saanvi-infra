@@ -3,6 +3,7 @@ import Script from 'next/script';
 import type { ReactNode } from 'react';
 import { WebflowScripts } from '@/components/WebflowScripts';
 import { UtmCapture } from '@/components/UtmCapture';
+import { CookieBanner } from '@/components/CookieBanner';
 import { JsonLd } from '@/components/JsonLd';
 import { SAANVI_CONTACT } from '@/types/site';
 import './globals.css';
@@ -154,6 +155,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
         <WebflowScripts />
         <UtmCapture />
+        <CookieBanner />
       </body>
     </html>
   );

@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { FOOTER_CATEGORY_LINKS, FOOTER_LINKS, SAANVI_CONTACT, isRouteActive } from '../types/site';
 import { SaanviLogo } from './SaanviLogo';
 import './footer-custom.css';
+import { openCookieSettings } from '@/lib/consent';
 
 interface FooterProps {
   variant?: 'base' | 'sticky';
@@ -256,6 +257,12 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
               <Link href="/privacy-policy" className="footer-legal-link">
                 Privacy Policy
               </Link>
+              <span className="footer-legal-sep" aria-hidden="true">
+                ·
+              </span>
+              <button type="button" className="footer-legal-link footer-cookie-btn" onClick={openCookieSettings}>
+                Cookie settings
+              </button>
             </nav>
           </div>
         </div>

@@ -95,6 +95,11 @@ const PRIVACY_CONFIG: LegalPageConfig = {
       title: 'Your Privacy Rights & Opt-Out',
       body: 'You may request access to, correction of, or deletion of your personal contact details—or unsubscribe from Property Alerts communications at any time—by emailing our compliance desk with your registered email or phone number.',
     },
+    {
+      num: '06',
+      title: 'Cookies & Similar Technologies',
+      body: 'We use essential cookies and browser storage to run the website, protect our enquiry forms from spam, remember your cookie choice and note how you reached the site (sent only with an enquiry you submit). Analytics and marketing cookies are used only if you allow them in the cookie banner. You can change your choice at any time from "Cookie settings" in the website footer.',
+    },
   ],
 };
 
