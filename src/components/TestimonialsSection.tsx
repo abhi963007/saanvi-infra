@@ -28,7 +28,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     text: 'I was skeptical to invest in a flat with Saanvi initially, but when I met Mr. Madhu my perception changed and after he showed the completed projects there was no second thought. Invested in a flat and referred my friends and relatives too—very reliable, transparent and committed builder in Hyderabad.',
     name: 'Rama Raju',
     initials: 'RR',
-    designation: 'Resident & Investor · West Hyderabad',
+    designation: 'Property Investor · Saanvi Avigna',
   },
   {
     id: 'srimukhi',
