@@ -69,10 +69,15 @@ export function TestimonialsSection({
     return () => window.removeEventListener('resize', syncPerPage);
   }, []);
 
-  const totalPages = Math.max(1, Math.ceil(TESTIMONIALS.length / perPage));
-  const safePageIdx = Math.min(pageIdx, totalPages - 1);
-  const start = safePageIdx * perPage;
-  const visibleItems = TESTIMONIALS.slice(start, start + perPage);
+  const total = TESTIMONIALS.length;
+  const count = Math.min(perPage, total);
+  const safePageIdx = pageIdx % total;
+  const visibleItems = Array.from(
+    { length: count },
+    (_, k) => TESTIMONIALS[(safePageIdx + k) % total],
+  );
+  const goPrev = () => setPageIdx((p) => (p - 1 + total) % total);
+  const goNext = () => setPageIdx((p) => (p + 1) % total);
 
   return (
     <section
@@ -133,26 +138,25 @@ export function TestimonialsSection({
           ))}
         </div>
 
-        {totalPages > 1 && (
+        {total > count && (
           <div className="abt-testimonials__nav" aria-label="Testimonial pagination">
             <button
               type="button"
               className="abt-testimonials__arrow"
-              aria-label="Previous testimonials"
-              disabled={safePageIdx === 0}
-              onClick={() => setPageIdx((p) => Math.max(0, p - 1))}
+              aria-label="Previous testimonial"
+              onClick={goPrev}
             >
               <ChevronLeft size={18} strokeWidth={1.8} aria-hidden="true" />
             </button>
 
             <div className="abt-testimonials__dots" role="tablist" aria-label="Testimonial slides">
-              {Array.from({ length: totalPages }, (_, i) => (
+              {TESTIMONIALS.map((t, i) => (
                 <button
-                  key={i}
+                  key={t.id}
                   type="button"
                   role="tab"
                   aria-selected={i === safePageIdx}
-                  aria-label={`Show testimonial set ${i + 1}`}
+                  aria-label={`Show testimonial ${i + 1}`}
                   className={`abt-testimonials__dot${i === safePageIdx ? ' is-active' : ''}`}
                   onClick={() => setPageIdx(i)}
                 />
@@ -162,9 +166,8 @@ export function TestimonialsSection({
             <button
               type="button"
               className="abt-testimonials__arrow"
-              aria-label="Next testimonials"
-              disabled={safePageIdx >= totalPages - 1}
-              onClick={() => setPageIdx((p) => Math.min(totalPages - 1, p + 1))}
+              aria-label="Next testimonial"
+              onClick={goNext}
             >
               <ChevronRight size={18} strokeWidth={1.8} aria-hidden="true" />
             </button>
