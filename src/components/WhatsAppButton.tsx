@@ -1,15 +1,43 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import './whatsapp-button.css';
 
+/** True once the page hero has scrolled past the middle of the screen (or if the page has no hero). */
+function usePastHero(): boolean {
+  const pathname = usePathname();
+  const [past, setPast] = useState(false);
+  useEffect(() => {
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      const hero = document.querySelector('.scroll-hero, .page-hero');
+      setPast(!hero || hero.getBoundingClientRect().bottom < window.innerHeight * 0.5);
+    };
+    const queue = () => {
+      if (!frame) frame = requestAnimationFrame(check);
+    };
+    queue();
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', queue);
+      window.removeEventListener('resize', queue);
+    };
+  }, [pathname]);
+  return past;
+}
+
 export function WhatsAppLink({ text, label }: { text: string; label: string }) {
+  const visible = usePastHero();
   return (
     <a
       href={`https://wa.me/919000111485?text=${encodeURIComponent(text)}`}
       target="_blank"
       rel="noreferrer"
-      className="wa-float"
+      className={`wa-float${visible ? ' is-visible' : ''}`}
       aria-label={label}
     >
       <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" fill="currentColor">
