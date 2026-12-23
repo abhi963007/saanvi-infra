@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import type { ReactNode } from 'react';
 import { WebflowScripts } from '@/components/WebflowScripts';
+import { WhatsAppButton } from '@/components/WhatsAppButton';
 import { UtmCapture } from '@/components/UtmCapture';
 import { CookieBanner } from '@/components/CookieBanner';
 import { JsonLd } from '@/components/JsonLd';
@@ -155,6 +156,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
         <WebflowScripts />
         <UtmCapture />
+        <WhatsAppButton />
         <CookieBanner />
       </body>
     </html>

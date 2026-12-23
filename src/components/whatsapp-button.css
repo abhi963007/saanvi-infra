@@ -1,0 +1,16 @@
+.wa-float {
+  position: fixed; right: 20px; bottom: 24px; z-index: 60;
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: #25d366; color: #fff !important; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease;
+}
+.wa-float:hover { transform: scale(1.06); }
+.wa-float:focus-visible { outline: 3px solid #183860; outline-offset: 3px; }
+
+@media (max-width: 767px) {
+  .wa-float { bottom: 12px; right: 12px; width: 48px; height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-float { transition: none; }
+  .wa-float:hover { transform: none; }
+}

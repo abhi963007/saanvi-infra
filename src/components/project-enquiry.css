@@ -41,18 +41,12 @@
   padding: 12px 20px; border-radius: 999px; background: #183860; color: #fff !important;
   font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 8px 24px rgba(15, 39, 68, 0.25);
 }
-.proj-enq__wa {
-  position: fixed; right: 20px; bottom: 24px; z-index: 60;
-  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
-  background: #25d366; color: #fff !important; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-}
 
 @media (max-width: 767px) {
   .proj-enq { grid-template-columns: 1fr; padding: 20px; gap: 16px; }
   .proj-enq__form { grid-template-columns: 1fr; }
   .proj-enq__btn { justify-self: stretch; }
   .proj-enq__sticky { right: 72px; bottom: 16px; padding: 12px 18px; font-size: 13px; }
-  .proj-enq__wa { bottom: 12px; right: 12px; width: 48px; height: 48px; }
 }
 
 /* Stacked, centred layout: heading on top, form below, centred button */
