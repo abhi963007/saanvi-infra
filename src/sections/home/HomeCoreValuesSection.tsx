@@ -162,7 +162,7 @@ export function HomeCoreValuesSection() {
               <h2 id="home-core-values-heading" className="cv-title">
                 <span className="cv-line-mask">
                   <span className="cv-line" style={{ transitionDelay: '0.05s' }}>
-                    Trust, It&apos;s
+                    Trust, It’s
                   </span>
                 </span>
                 <span className="cv-line-mask">
