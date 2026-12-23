@@ -658,7 +658,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     badge: 'Delivered · Jun 2024',
     rooms: '2 & 3 BHK · 40 homes',
     sqft: '1,360 – 1,605 sq ft',
-    location: 'Alkapur Township, Hyderabad',
+    location: 'Alkapur Township, Manikonda',
     name: 'Saanvi Auroville Homes',
     price: 'Alkapur Township',
     sublabel: 'Delivered Jun 2024 · 40 homes',
@@ -668,13 +668,13 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     permission: ['A Block 000300/BP/DTCP/3128/0006/2023', 'B Block 012614/BP/HMDA/2608/SKP/2022'],
     address: 'Plot 227, Road No. 21, Alkapur Township, Hyderabad, Telangana 500089',
     overview:
-      'Saanvi Auroville Homes is a completed and occupied 2-block residential community in Alkapur Township, Hyderabad, delivered in June 2024. It offers 40 well-proportioned 2 & 3 BHK apartments of 1,360 – 1,605 sq ft.',
+      'Saanvi Auroville Homes is a completed and occupied 2-block residential community in Alkapur Township, Manikonda, delivered in June 2024. It offers 40 well-proportioned 2 & 3 BHK apartments of 1,360 – 1,605 sq ft.',
     highlights: [
       'TG-RERA: A Block P02400006216 · B Block P02400006399',
       '1,360 – 1,605 sq ft 2 & 3 BHK',
       'Delivered Jun 2024',
       '2 Residential Blocks',
-      'Alkapur Township, Hyderabad',
+      'Alkapur Township, Manikonda',
     ],
     slides: [
       s('/images/saanvi/projects/saanvi-auroville-homes/card-01.webp'),
