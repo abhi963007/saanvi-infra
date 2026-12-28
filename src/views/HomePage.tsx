@@ -4,7 +4,6 @@ import { Footer } from '../components/Footer';
 import { Navbar } from '../components/Navbar';
 import { PartnerLogosSection } from '../components/PartnerLogosSection';
 import { useWebflowPage } from '../hooks/useWebflowPage';
-import { HomeCoreValuesSection } from '../sections/home/HomeCoreValuesSection';
 import { HomeHeroAndCategoriesSection } from '../sections/home/HomeHeroAndCategoriesSection';
 import { HomeInsightsAndFooterSection } from '../sections/home/HomeInsightsAndFooterSection';
 import { HomeLocationAdvantageSection } from '../sections/home/HomeLocationAdvantageSection';
@@ -27,8 +26,7 @@ export function HomePage() {
       <HomePropertiesSection />
       {/* 4. Statistics Section */}
       <HomeTrackRecordSection />
-      {/* 5. Core Values (4-Portion Motion Graphic) & Kokapet Highlight */}
-      <HomeCoreValuesSection />
+      {/* 5. Kokapet Highlight */}
       <HomeLocationAdvantageSection />
       {/* 6. Associated Brands Section */}
       <PartnerLogosSection pZero={false} />
