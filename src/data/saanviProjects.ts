@@ -339,7 +339,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     ],
   },
   {
-    slug: 'saanvi-the-niravana',
+    slug: 'saanvi-bandlaguda-enclave',
     categorySlug: 'upcoming',
     badge: 'Upcoming · Pre-launch',
     rooms: '',

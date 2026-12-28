@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Link now matches the project name shown on the page. Temporary until the client confirms that name.
+      { source: '/property/saanvi-the-niravana', destination: '/property/saanvi-bandlaguda-enclave', permanent: false },
       // Page withdrawn until its TG-RERA number is issued, so the redirect is temporary.
       { source: '/property/saanvi-manchirevula-upcoming', destination: '/category/upcoming', permanent: false },
       { source: '/blogs/fourteen-years-twenty-plus-delivered-projects', destination: '/blogs/fourteen-years-thirteen-delivered-projects', permanent: true },
