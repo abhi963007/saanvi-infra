@@ -1441,3 +1441,77 @@ button.prop-detail__back {
   line-height: 1.5;
   padding: 7px 0;
 }
+
+/*
+ * Desktop: the specification list is far taller than the gallery, which left a blank
+ * area under the photos. Only the overview and actions sit beside the gallery; the
+ * specifications and highlights run across the full width below, so the photos are
+ * neither stretched nor followed by empty space.
+ */
+@media screen and (min-width: 992px) {
+  .prop-detail__specs {
+    grid-template-columns: repeat(4, auto);
+    grid-auto-flow: row dense;
+  }
+
+  /* Two of the four columns each: enough for a permission number, without a row to itself */
+  .prop-detail__specs > .prop-detail__spec--wide,
+  .prop-detail__specs > .prop-detail__spec--ids {
+    grid-column: span 2;
+  }
+}
+
+/* Too narrow for the text to sit beside the photos */
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .prop-detail__hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .prop-detail__hero-grid {
+    grid-template-rows: 1fr auto auto auto 1fr auto auto;
+    row-gap: 16px;
+  }
+
+  .prop-detail__info {
+    display: contents;
+  }
+
+  .prop-detail__hero-grid > .prop-detail__gallery-wrap,
+  .prop-detail__hero-grid > .prop-detail__soon {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+    align-self: center;
+  }
+
+  .prop-detail__loc,
+  .prop-detail__overview,
+  .prop-detail__actions {
+    grid-column: 2;
+    min-width: 0;
+  }
+
+  .prop-detail__loc {
+    grid-row: 2;
+  }
+
+  .prop-detail__overview {
+    grid-row: 3;
+  }
+
+  .prop-detail__actions {
+    grid-row: 4;
+  }
+
+  .prop-detail__specs {
+    grid-column: 1 / -1;
+    grid-row: 6;
+    margin-top: 8px;
+  }
+
+  .prop-detail__chips {
+    grid-column: 1 / -1;
+    grid-row: 7;
+  }
+}
