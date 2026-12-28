@@ -14,7 +14,7 @@ const PROPERTY_INTERESTS = [
   'Saanvi Altrix Homes — Manchirevula, Narsingi (3 BHK)',
   'Saanvi Anvaya Homes — Kokapet, Narsingi (3 BHK)',
   'Saanvi Antalya Homes — Kokapet, Narsingi (3 BHK)',
-  'Upcoming Projects — Bandlaguda Enclave / Manchirevula Residences',
+  'Upcoming Projects — Bandlaguda Enclave',
 ] as const;
 
 type FieldErrors = Partial<

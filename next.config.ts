@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Page withdrawn until its TG-RERA number is issued, so the redirect is temporary.
+      { source: '/property/saanvi-manchirevula-upcoming', destination: '/category/upcoming', permanent: false },
       { source: '/blogs/fourteen-years-twenty-plus-delivered-projects', destination: '/blogs/fourteen-years-thirteen-delivered-projects', permanent: true },
       { source: '/insights/fourteen-years-twenty-plus-delivered-projects', destination: '/blogs/fourteen-years-thirteen-delivered-projects', permanent: true },
       { source: '/blogs/thirteen-years-fifteen-delivered-landmarks', destination: '/blogs/fourteen-years-thirteen-delivered-projects', permanent: true },
