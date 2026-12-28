@@ -89,6 +89,7 @@ export function PropertiesPage() {
         eyebrow={bannerEyebrow}
         subtitle={bannerSubtitle}
         image={bannerImage}
+        imagesComingSoon={Boolean(selectedProperty && selectedProperty.slides.length === 0)}
         singleLine={Boolean(selectedProperty || categoryMeta)}
         hideMetaOnSmall={Boolean(selectedProperty)}
       />

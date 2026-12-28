@@ -8,6 +8,8 @@ interface PageBannerSectionProps {
   singleLine?: boolean;
   /** On tablet and phone, show only the title (the details are repeated right below). */
   hideMetaOnSmall?: boolean;
+  /** Plain banner for projects without their own renders yet (never show another project's building). */
+  imagesComingSoon?: boolean;
 }
 
 const DEFAULT_SUBTITLES: Record<string, string> = {
@@ -63,11 +65,12 @@ export function PageBannerSection({
   image,
   singleLine = false,
   hideMetaOnSmall = false,
+  imagesComingSoon = false,
 }: PageBannerSectionProps) {
   const resolvedSubtitle = subtitle ?? DEFAULT_SUBTITLES[title] ?? '';
   const resolvedImage = image || PAGE_HERO_IMAGES[title] || FALLBACK_POSTER;
   // Pages with their own image (single property / article) keep the still photo.
-  const resolvedVideo = image ? undefined : PAGE_HERO_VIDEOS[title] || FALLBACK_VIDEO;
+  const resolvedVideo = image || imagesComingSoon ? undefined : PAGE_HERO_VIDEOS[title] || FALLBACK_VIDEO;
   const isWideWrap = singleLine || title.length > 18;
   const titleModifierClass = singleLine
     ? ' page-hero__title--single'
@@ -80,13 +83,17 @@ export function PageBannerSection({
   return (
     <section className={`page-hero${hideMetaOnSmall ? ' page-hero--hide-meta-small' : ''}`}>
       <div key={title} className="page-hero__box">
-        <img
-          className="page-hero__video"
-          src={resolvedImage}
-          alt={title}
-          loading="eager"
-        />
-        {resolvedImage.startsWith('/images/saanvi/projects/') && (
+        {imagesComingSoon ? (
+          <p className="page-hero__soon">Images coming soon</p>
+        ) : (
+          <img
+            className="page-hero__video"
+            src={resolvedImage}
+            alt={title}
+            loading="eager"
+          />
+        )}
+        {!imagesComingSoon && resolvedImage.startsWith('/images/saanvi/projects/') && (
           <span className="render-caption">Artist’s impression</span>
         )}
         {resolvedVideo && (

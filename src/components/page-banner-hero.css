@@ -35,6 +35,23 @@
   animation: lpHeroBgClear 1s ease both;
 }
 
+/* Plain banner text for projects without their own renders yet */
+.page-hero__soon {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 24px;
+  font-family: var(--font-body);
+  font-size: clamp(17px, 1.6vw, 24px);
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #e7c98a;
+}
+
 .page-hero__shade {
   position: absolute;
   inset: 0;

@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const item = find(slug);
   if (!item) notFound();
   const description = projectDescription(item);
-  const image = item.slides.length ? `/og/${item.slug}.jpg` : '/og/projects.jpg';
+  const image = item.slides.length ? `/og/${item.slug}.jpg` : '/og/coming-soon.jpg';
   return {
     title: `${item.name} — ${item.location}`,
     description,
