@@ -50,6 +50,29 @@ function SpecLines({ lines }: { lines: string[] }) {
   );
 }
 
+type SpecGroup = { title: string; items: string[] };
+
+/**
+ * Shares the specification cards between four columns of near-equal length (longest card
+ * first, always into the shortest column) so the columns can finish on the same line.
+ */
+function specColumns(groups: SpecGroup[]): { group: SpecGroup; order: number }[][] {
+  const height = (g: SpecGroup) => 4 + g.items.reduce((sum, i) => sum + 0.7 + Math.ceil(i.length / 45), 0);
+  const columns = Array.from({ length: 4 }, () => ({ total: 0, cards: [] as { group: SpecGroup; order: number }[] }));
+  groups
+    .map((group, order) => ({ group, order }))
+    .sort((a, b) => height(b.group) - height(a.group))
+    .forEach((card) => {
+      const shortest = columns.reduce((min, col) => (col.total < min.total ? col : min));
+      shortest.cards.push(card);
+      shortest.total += height(card.group);
+    });
+  return columns
+    .map((col) => col.cards.sort((a, b) => a.order - b.order))
+    .filter((cards) => cards.length > 0)
+    .sort((a, b) => a[0].order - b[0].order);
+}
+
 function normalizeCategorySlug(raw: string): string {
   return LEGACY_CATEGORY_MAP[raw] ?? raw;
 }
@@ -467,7 +490,11 @@ export function PropertiesListingSection({
             </div>
 
             {/* One template for every project: gallery, overview, specifications, highlights, actions, floor plans. */}
-            <div className="prop-detail__hero-grid">
+            <div
+              className={`prop-detail__hero-grid prop-detail__hero-grid--project${
+                selectedProperty.credits?.length ? ' prop-detail__hero-grid--detailed' : ''
+              }${selectedProperty.brochure ? ' prop-detail__hero-grid--long' : ''}`}
+            >
               {selectedProperty.slides.length > 0 ? (
                 <div className="prop-detail__gallery-wrap">
                   <button
@@ -606,49 +633,55 @@ export function PropertiesListingSection({
               </div>
             </div>
 
-            {selectedProperty.unitMix && selectedProperty.unitMix.length > 0 && (
-              <div className="prop-detail__plans prop-extra">
-                <div className="prop-detail__plans-header">
-                  <h3 className="prop-detail__plans-title">Unit Mix</h3>
-                  <span className="prop-detail__plans-hint">Typical floor · saleable area</span>
-                </div>
-                <div className="prop-extra__table-wrap">
-                  <table className="prop-extra__table">
-                    <thead>
-                      <tr>
-                        <th scope="col">Flat No.</th>
-                        <th scope="col">Type</th>
-                        <th scope="col">Facing</th>
-                        <th scope="col">Saleable area</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {selectedProperty.unitMix.map((u) => (
-                        <tr key={u.flat}>
-                          <td>{u.flat}</td>
-                          <td>{u.type}</td>
-                          <td>{u.facing}</td>
-                          <td>{u.size}</td>
+            <div
+              className={
+                selectedProperty.unitMix?.length && selectedProperty.amenities?.length ? 'prop-extra__pair' : undefined
+              }
+            >
+              {selectedProperty.unitMix && selectedProperty.unitMix.length > 0 && (
+                <div className="prop-detail__plans prop-extra">
+                  <div className="prop-detail__plans-header">
+                    <h3 className="prop-detail__plans-title">Unit Mix</h3>
+                    <span className="prop-detail__plans-hint">Typical floor · saleable area</span>
+                  </div>
+                  <div className="prop-extra__table-wrap">
+                    <table className="prop-extra__table">
+                      <thead>
+                        <tr>
+                          <th scope="col">Flat No.</th>
+                          <th scope="col">Type</th>
+                          <th scope="col">Facing</th>
+                          <th scope="col">Saleable area</th>
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
+                      </thead>
+                      <tbody>
+                        {selectedProperty.unitMix.map((u) => (
+                          <tr key={u.flat}>
+                            <td>{u.flat}</td>
+                            <td>{u.type}</td>
+                            <td>{u.facing}</td>
+                            <td>{u.size}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
-              </div>
-            )}
+              )}
 
-            {selectedProperty.amenities && selectedProperty.amenities.length > 0 && (
-              <div className="prop-detail__plans prop-extra">
-                <div className="prop-detail__plans-header">
-                  <h3 className="prop-detail__plans-title">Amenities</h3>
+              {selectedProperty.amenities && selectedProperty.amenities.length > 0 && (
+                <div className="prop-detail__plans prop-extra">
+                  <div className="prop-detail__plans-header">
+                    <h3 className="prop-detail__plans-title">Amenities</h3>
+                  </div>
+                  <ul className="prop-extra__amenities">
+                    {selectedProperty.amenities.map((a) => (
+                      <li key={a}>{a}</li>
+                    ))}
+                  </ul>
                 </div>
-                <ul className="prop-extra__amenities">
-                  {selectedProperty.amenities.map((a) => (
-                    <li key={a}>{a}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
+              )}
+            </div>
 
             {selectedProperty.specifications && selectedProperty.specifications.length > 0 && (
               <div className="prop-detail__plans prop-extra">
@@ -656,14 +689,22 @@ export function PropertiesListingSection({
                   <h3 className="prop-detail__plans-title">Specifications</h3>
                 </div>
                 <div className="prop-extra__specs">
-                  {selectedProperty.specifications.map((g) => (
-                    <div key={g.title} className="prop-extra__nearby-group prop-extra__spec-group">
-                      <p className="prop-extra__nearby-title">{g.title}</p>
-                      <ul>
-                        {g.items.map((item) => (
-                          <li key={item}>{item}</li>
-                        ))}
-                      </ul>
+                  {specColumns(selectedProperty.specifications).map((cards) => (
+                    <div key={cards[0].group.title} className="prop-extra__spec-col">
+                      {cards.map(({ group, order }) => (
+                        <div
+                          key={group.title}
+                          className="prop-extra__nearby-group prop-extra__spec-group"
+                          style={{ order }}
+                        >
+                          <p className="prop-extra__nearby-title">{group.title}</p>
+                          <ul>
+                            {group.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
                     </div>
                   ))}
                 </div>
@@ -713,63 +754,68 @@ export function PropertiesListingSection({
               </div>
             )}
 
-            {selectedProperty.floorPlans && selectedProperty.floorPlans.length > 0 ? (
-              <div className="prop-detail__plans">
-                <div className="prop-detail__plans-header">
-                  <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
-                  <span className="prop-detail__plans-hint">Click any plan to view full size</span>
-                </div>
-                <div className="prop-detail__plans-grid">
-                  {selectedProperty.floorPlans.map((plan, idx) => (
-                    <button
-                      key={plan.src}
-                      type="button"
-                      className="prop-detail__plan-card"
-                      onClick={() =>
-                        setLightbox({
-                          items: selectedProperty.floorPlans ?? [],
-                          index: idx,
-                        })
-                      }
-                    >
-                      <div className="prop-detail__plan-img-box">
-                        <img
-                          src={plan.src}
-                          alt={plan.label}
-                          className="prop-detail__plan-img"
-                          loading="lazy"
-                        />
-                        <span className="prop-detail__plan-zoom">Zoom Plan</span>
-                      </div>
-                      <p className="prop-detail__plan-label">{plan.label}</p>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ) : (
-              <div className="prop-detail__plans">
-                <div className="prop-detail__plans-header">
-                  <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
-                  <span className="prop-detail__plans-hint">
-                    {selectedProperty.categorySlug === 'upcoming'
-                      ? 'Floor plans will be shared soon.'
-                      : 'Contact us for the floor plans of this project.'}
-                  </span>
-                </div>
-                <div className="prop-detail__plans-grid">
-                  <div className="prop-detail__plan-card prop-detail__plan-card--empty">
-                    <div className="prop-detail__plan-img-box">
-                      <span className="prop-detail__plan-empty">
-                        {selectedProperty.categorySlug === 'upcoming' ? 'Coming soon' : 'Available on request'}
-                      </span>
-                    </div>
-                    <p className="prop-detail__plan-label">Typical Floor Plan</p>
+            {/* A single plan shares the row with the enquiry form instead of sitting alone in the middle. */}
+            <div
+              className={routeProperty && (selectedProperty.floorPlans?.length ?? 0) <= 1 ? 'prop-extra__pair' : undefined}
+            >
+              {selectedProperty.floorPlans && selectedProperty.floorPlans.length > 0 ? (
+                <div className="prop-detail__plans">
+                  <div className="prop-detail__plans-header">
+                    <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
+                    <span className="prop-detail__plans-hint">Click any plan to view full size</span>
+                  </div>
+                  <div className="prop-detail__plans-grid">
+                    {selectedProperty.floorPlans.map((plan, idx) => (
+                      <button
+                        key={plan.src}
+                        type="button"
+                        className="prop-detail__plan-card"
+                        onClick={() =>
+                          setLightbox({
+                            items: selectedProperty.floorPlans ?? [],
+                            index: idx,
+                          })
+                        }
+                      >
+                        <div className="prop-detail__plan-img-box">
+                          <img
+                            src={plan.src}
+                            alt={plan.label}
+                            className="prop-detail__plan-img"
+                            loading="lazy"
+                          />
+                          <span className="prop-detail__plan-zoom">Zoom Plan</span>
+                        </div>
+                        <p className="prop-detail__plan-label">{plan.label}</p>
+                      </button>
+                    ))}
                   </div>
                 </div>
-              </div>
-            )}
+              ) : (
+                <div className="prop-detail__plans">
+                  <div className="prop-detail__plans-header">
+                    <h3 className="prop-detail__plans-title">Floor Plans &amp; Master Layout</h3>
+                    <span className="prop-detail__plans-hint">
+                      {selectedProperty.categorySlug === 'upcoming'
+                        ? 'Floor plans will be shared soon.'
+                        : 'Contact us for the floor plans of this project.'}
+                    </span>
+                  </div>
+                  <div className="prop-detail__plans-grid">
+                    <div className="prop-detail__plan-card prop-detail__plan-card--empty">
+                      <div className="prop-detail__plan-img-box">
+                        <span className="prop-detail__plan-empty">
+                          {selectedProperty.categorySlug === 'upcoming' ? 'Coming soon' : 'Available on request'}
+                        </span>
+                      </div>
+                      <p className="prop-detail__plan-label">Typical Floor Plan</p>
+                    </div>
+                  </div>
+                </div>
+              )}
 
-            {routeProperty && <ProjectEnquiry projectName={routeProperty.name} />}
+              {routeProperty && <ProjectEnquiry projectName={routeProperty.name} />}
+            </div>
           </div>
         )}
 

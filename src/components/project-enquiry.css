@@ -66,3 +66,24 @@
   .proj-enq { padding: 24px 18px; }
   .proj-enq__btn { justify-self: stretch; }
 }
+
+/* On its own row on a desktop: heading on the left, the fields and button in one line on the right */
+@media (min-width: 1200px) {
+  :not(.prop-extra__pair) > .proj-enq {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    justify-items: stretch;
+    gap: 44px;
+    text-align: left;
+  }
+  :not(.prop-extra__pair) > .proj-enq .proj-enq__form {
+    max-width: none;
+    grid-template-columns: 1fr 1fr auto;
+  }
+  :not(.prop-extra__pair) > .proj-enq .proj-enq__btn {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+  }
+  :not(.prop-extra__pair) > .proj-enq .proj-enq__consent { justify-content: flex-start; }
+  :not(.prop-extra__pair) > .proj-enq .proj-enq__error { text-align: left; }
+}
