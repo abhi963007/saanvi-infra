@@ -1,6 +1,5 @@
 'use client';
 
-import { FaqSection } from '../components/FaqSection';
 import { Footer } from '../components/Footer';
 import { Navbar } from '../components/Navbar';
 import { PartnerLogosSection } from '../components/PartnerLogosSection';
@@ -33,10 +32,8 @@ export function HomePage() {
       <HomeLocationAdvantageSection />
       {/* 6. Associated Brands Section */}
       <PartnerLogosSection pZero={false} />
-      {/* 7. Blogs Section (directly before FAQs) */}
+      {/* 7. Blogs Section (final section above Footer) */}
       <HomeInsightsAndFooterSection showFooter={false} />
-      {/* 8. FAQs Section (final section above Footer) */}
-      <FaqSection variant="home" ptZero={false} />
       <Footer variant="base" wfPageId={PAGE_META.home.wfPage} />
     </>
   );
