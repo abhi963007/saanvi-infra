@@ -6,7 +6,7 @@ import { ArrowRight, Clock, ChevronDown, Maximize2, Phone, ShieldCheck, Users } 
 import { SAANVI_CONTACT } from '../../types/site';
 import './gallery-page.css';
 
-type GalleryCategory = 'All' | 'Elevations & Views' | 'Amenities & Landscapes' | 'Completed Landmarks';
+type GalleryCategory = 'All' | 'Elevations & Views' | 'Amenities & Landscapes';
 type GalleryProject =
   | 'All Projects'
   | 'Saanvi Altius'
@@ -22,6 +22,8 @@ interface GalleryEntry {
   subtitle: string;
   category: Exclude<GalleryCategory, 'All'>;
   project?: Exclude<GalleryProject, 'All Projects'>;
+  /** Project name on the card tag, when it differs from the `project` filter group. */
+  tag?: string;
   src: string;
 }
 
@@ -29,7 +31,6 @@ const CATEGORIES: GalleryCategory[] = [
   'All',
   'Elevations & Views',
   'Amenities & Landscapes',
-  'Completed Landmarks',
 ];
 
 const PROJECTS: GalleryProject[] = [
@@ -141,42 +142,47 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   },
   {
     id: 'g13',
-    title: 'Saanvi Aurelia — Completed Narsingi Landmark',
-    subtitle: 'Delivered · 2 & 3 BHK Luxury Apartments',
-    category: 'Completed Landmarks',
+    title: 'Saanvi Aurelia Homes — Aerial View',
+    subtitle: 'Alkapur Township, Narsingi · 2 & 3 BHK',
+    category: 'Elevations & Views',
     project: 'Completed Homes',
+    tag: 'Saanvi Aurelia',
     src: '/images/saanvi/projects/saanvi-aurelia/saanvi-aurelia-aerial-view.webp',
   },
   {
     id: 'g14',
-    title: 'Saanvi SriNilayam — Kokapet Headquarters & Residences',
-    subtitle: 'Beside Allu Studios, Kokapet · Delivered',
-    category: 'Completed Landmarks',
+    title: 'Saanvi SriNilayam — Front Elevation',
+    subtitle: 'Kokapet, Hyderabad · 3 BHK',
+    category: 'Elevations & Views',
     project: 'Completed Homes',
+    tag: 'Saanvi SriNilayam',
     src: '/images/saanvi/projects/saanvi-sri-nilayam/saanvi-sri-nilayam-elevation-scaled.webp',
   },
   {
     id: 'g15',
-    title: 'Saanvi Athena Homes — Completed Elevation',
-    subtitle: 'Alkapur Township, Manikonda · Delivered Community',
-    category: 'Completed Landmarks',
+    title: 'Saanvi Athena Homes — Front Elevation',
+    subtitle: 'Alkapur Township, Manikonda · 2 & 3 BHK',
+    category: 'Elevations & Views',
     project: 'Completed Homes',
+    tag: 'Saanvi Athena',
     src: '/images/saanvi/projects/saanvi-athena-homes/saanvi-athena-elevation-view.webp',
   },
   {
     id: 'g16',
-    title: 'Saanvi Auroville Homes — Completed Facade',
-    subtitle: 'Alkapur Township · Handed Over',
-    category: 'Completed Landmarks',
+    title: 'Saanvi Auroville Homes — Corner Elevation',
+    subtitle: 'Alkapur Township, Manikonda · 2 & 3 BHK',
+    category: 'Elevations & Views',
     project: 'Completed Homes',
+    tag: 'Saanvi Auroville',
     src: '/images/saanvi/projects/saanvi-auroville-homes/saanvi-auroville-homes-3d-view.webp',
   },
   {
     id: 'g17',
-    title: 'Saanvi Avasa — Completed Residential Tower',
-    subtitle: 'Alkapur Township, Manikonda · Delivered',
-    category: 'Completed Landmarks',
+    title: 'Saanvi Avasa — Side Elevation',
+    subtitle: 'Alkapur Township, Manikonda · 2 & 3 BHK',
+    category: 'Elevations & Views',
     project: 'Completed Homes',
+    tag: 'Saanvi Avasa',
     src: '/images/saanvi/projects/saanvi-avasa/avasa-elevation.webp',
   },
 ];
@@ -430,11 +436,14 @@ export function GalleryShowcaseSection() {
                   onClick={() => setLightboxIndex(idx)}
                 >
                   <img src={item.src} alt={item.title} loading="lazy" className="gal-card__img" />
-                  <span className="render-caption">Artist’s impression</span>
                   <div className="gal-card__scrim" />
                   <div className="gal-card__top">
-                    <span className="gal-card__tag">
-                      {item.project ? `${item.project} · ${item.category}` : item.category}
+                    {/* Stacked, so the label stays below a tag that wraps onto two lines */}
+                    <span className="gal-card__labels">
+                      <span className="gal-card__tag">
+                        {item.project ? `${item.tag ?? item.project} · ${item.category}` : item.category}
+                      </span>
+                      <span className="render-caption">Artist’s impression</span>
                     </span>
                     <span className="gal-card__zoom" aria-hidden="true">
                       <Maximize2 size={15} strokeWidth={1.6} />

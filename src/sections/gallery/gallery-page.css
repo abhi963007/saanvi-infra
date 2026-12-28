@@ -238,14 +238,24 @@
   left: 16px;
   right: 16px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 10px;
   pointer-events: none;
 }
 
+.gal-card__labels {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
 .gal-card__tag {
-  padding: 5px 12px;
+  padding: 11px 12px;
+  line-height: 1.5;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(8px);
@@ -1202,17 +1212,35 @@
   }
 }
 
-/* Keep the "Artist's impression" label clear of the card title */
+/* "Artist's impression" label sits under the tag, clear of the card title */
 .gal-card .render-caption {
-  top: 50px;
-  bottom: auto;
-  left: 16px;
+  position: static;
 }
 
 @media (max-width: 767px) {
   .gal-card .render-caption {
-    top: 34px;
-    left: 8px;
     font-size: 10px;
+    white-space: nowrap;
+  }
+  /* Small 2-col cards have no tag: keep the label on one line, below the zoom icon */
+  .gal-card--span4 .render-caption,
+  .gal-card--span5 .render-caption,
+  .gal-card--span6 .render-caption {
+    margin-top: 26px;
+  }
+  .gal-card.gal-card--span4 .gal-card__title,
+  .gal-card.gal-card--span5 .gal-card__title,
+  .gal-card.gal-card--span6 .gal-card__title {
+    -webkit-line-clamp: 3;
+  }
+  .gal-card .gal-card__labels {
+    gap: 4px;
+  }
+  .gal-card .gal-card__tag {
+    max-width: 100%;
+  }
+  /* Wide cards: let a long project title use a second line instead of cutting it */
+  .gal-card:not(.gal-card--span4):not(.gal-card--span5):not(.gal-card--span6) .gal-card__title {
+    -webkit-line-clamp: 2;
   }
 }
