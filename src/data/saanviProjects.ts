@@ -79,8 +79,6 @@ export interface PropertyItem {
   nearby?: PropertyNearbyGroup[];
   /** Specifications grouped by heading, from the client's spec sheet. */
   specifications?: { title: string; items: string[] }[];
-  /** Common-area loading on super built-up area, as given by the client. */
-  loading?: string;
 }
 
 const s = (path: string): PropertySlide => ({
@@ -91,7 +89,6 @@ const s = (path: string): PropertySlide => ({
 export const PROPERTIES_DATA: PropertyItem[] = [
   {
     slug: 'saanvi-altius',
-    loading: '30% on super built-up area',
     aliases: ['saanvi-altis-lts'],
     categorySlug: 'ongoing',
     badge: 'Ongoing · New Launch',
@@ -194,7 +191,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-avigna-homes',
-    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 10 homes',
@@ -232,7 +228,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-altrix-homes',
-    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 20 homes',
@@ -280,7 +275,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-anvaya-homes',
-    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing',
     rooms: '3 BHK · 15 homes',
@@ -313,7 +307,6 @@ export const PROPERTIES_DATA: PropertyItem[] = [
   },
   {
     slug: 'saanvi-antalya-homes',
-    loading: '30% on super built-up area',
     categorySlug: 'ongoing',
     badge: 'Ongoing · Nearing completion',
     rooms: '3 BHK · 20 homes',

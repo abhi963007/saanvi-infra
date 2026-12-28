@@ -531,12 +531,6 @@ export function PropertiesListingSection({
                       <span className="prop-detail__spec-val">{selectedProperty.carpetArea}</span>
                     </div>
                   )}
-                  {selectedProperty.loading && (
-                    <div>
-                      <span className="prop-detail__spec-label">Common-area loading</span>
-                      <span className="prop-detail__spec-val">{selectedProperty.loading}</span>
-                    </div>
-                  )}
                   <div>
                     <span className="prop-detail__spec-label">Project Scale</span>
                     <span className="prop-detail__spec-val">{selectedProperty.scale || TO_BE_ANNOUNCED}</span>
