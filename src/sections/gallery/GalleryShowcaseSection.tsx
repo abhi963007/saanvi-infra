@@ -430,7 +430,7 @@ export function GalleryShowcaseSection() {
                   onClick={() => setLightboxIndex(idx)}
                 >
                   <img src={item.src} alt={item.title} loading="lazy" className="gal-card__img" />
-                  {item.category !== 'Completed Landmarks' && <span className="render-caption">Artist’s impression</span>}
+                  <span className="render-caption">Artist’s impression</span>
                   <div className="gal-card__scrim" />
                   <div className="gal-card__top">
                     <span className="gal-card__tag">
@@ -562,7 +562,7 @@ export function GalleryShowcaseSection() {
             <div className="gal-lightbox__caption">
               <div>
                 <p className="gal-lightbox__title">{filtered[lightboxIndex].title}</p>
-                <p className="gal-lightbox__sub">{filtered[lightboxIndex].subtitle}</p>
+                <p className="gal-lightbox__sub">{filtered[lightboxIndex].subtitle} · Artist’s impression</p>
               </div>
               <span className="gal-lightbox__counter">
                 {lightboxIndex + 1} / {filtered.length}

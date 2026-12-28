@@ -175,7 +175,7 @@ export function PropertyCard({
                 {property.badge}
               </div>
               <div className="prop-card-slider">
-                {property.categorySlug !== 'completed' && <span className="render-caption">Artist’s impression</span>}
+                <span className="render-caption">Artist’s impression</span>
                 <div
                   className="prop-card-slider__track"
                   style={{ transform: `translate3d(-${safeIdx * 100}%, 0, 0)` }}
@@ -185,7 +185,7 @@ export function PropertyCard({
                       <img
                         loading="lazy"
                         src={slide.src}
-                        alt={`${property.name}, ${property.location} — ${property.categorySlug === 'completed' ? 'project image' : 'artist’s impression'} ${idx + 1} of ${totalSlides}`}
+                        alt={`${property.name}, ${property.location} — artist’s impression ${idx + 1} of ${totalSlides}`}
                         sizes={sizes}
                         srcSet={slide.srcSet}
                         className="property-gallery-image"
@@ -437,7 +437,7 @@ export function PropertiesListingSection({
   const detailGalleryItems = selectedProperty
     ? selectedProperty.slides.map((s, idx) => ({
         src: s.src,
-        label: `${selectedProperty.name} — View ${idx + 1}`,
+        label: `${selectedProperty.name} — View ${idx + 1} · Artist’s impression`,
       }))
     : [];
   const safeSlideIdx = selectedProperty
@@ -478,12 +478,10 @@ export function PropertiesListingSection({
                   >
                     <img
                       src={selectedProperty.slides[safeSlideIdx].src}
-                      alt={`${selectedProperty.name}, ${selectedProperty.location} — ${selectedProperty.categorySlug === 'completed' ? 'project image' : 'artist’s impression'} ${safeSlideIdx + 1} of ${selectedProperty.slides.length}`}
+                      alt={`${selectedProperty.name}, ${selectedProperty.location} — artist’s impression ${safeSlideIdx + 1} of ${selectedProperty.slides.length}`}
                       className="prop-detail__main-img"
                     />
-                    {selectedProperty.categorySlug !== 'completed' && (
-                      <span className="render-caption">Artist’s impression</span>
-                    )}
+                    <span className="render-caption">Artist’s impression</span>
                     <span className="prop-detail__zoom-pill">Click to Zoom</span>
                   </button>
                   <div className="prop-detail__thumbs">

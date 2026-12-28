@@ -88,6 +88,7 @@ export function AboutStorySection() {
                 className={`abt-story__img${img.tall ? ' abt-story__img--tall' : ''}`}
               >
                 <img src={img.src} alt={img.alt} loading="lazy" />
+                <span className="render-caption">Artist’s impression</span>
               </figure>
             ))}
           </div>

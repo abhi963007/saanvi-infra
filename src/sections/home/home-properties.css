@@ -952,6 +952,12 @@
     top: 76px !important;
   }
 
+  /* The bottom of the photo is covered by the text here, so the label sits under the badge */
+  .home-properties-section .property-box:not(.property-box--text-only) .render-caption {
+    top: 46px;
+    bottom: auto;
+  }
+
   /* BHK and sq ft, same as the desktop card, as light chips over the photo */
   .home-properties-section .property-box:not(.property-box--text-only) .property-card-tags {
     min-height: 0 !important;

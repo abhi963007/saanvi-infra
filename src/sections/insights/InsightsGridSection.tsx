@@ -46,6 +46,9 @@ export function BlogCard({
               srcSet={article.srcSet}
               className="parallax-image"
             />
+            {article.image.startsWith('/images/saanvi/projects/') && (
+              <span className="render-caption">Artist’s impression</span>
+            )}
           </div>
           <div className="blog-read-box">
             <img
@@ -177,6 +180,9 @@ export function InsightsGridSection() {
                   alt={selectedArticle.title}
                   className="ins-reader__img"
                 />
+                {selectedArticle.image.startsWith('/images/saanvi/projects/') && (
+                  <span className="render-caption">Artist’s impression</span>
+                )}
               </div>
 
               <div className="ins-reader__content">

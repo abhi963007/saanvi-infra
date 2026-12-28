@@ -2855,6 +2855,10 @@ justify-self: start;
 .thank-you-actions a:last-child { border: 1px solid #183860; color: #183860 !important; }
 
 /* "Artist's impression" label on rendered (not photographed) project images */
+.ins-reader__img-wrap,
+.abt-story__img {
+  position: relative;
+}
 .render-caption {
   position: absolute;
   left: 12px;

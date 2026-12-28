@@ -86,6 +86,9 @@ export function PageBannerSection({
           alt={title}
           loading="eager"
         />
+        {resolvedImage.startsWith('/images/saanvi/projects/') && (
+          <span className="render-caption">Artist’s impression</span>
+        )}
         {resolvedVideo && (
           <video
             key={resolvedVideo}
