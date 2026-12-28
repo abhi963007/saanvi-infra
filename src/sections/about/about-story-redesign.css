@@ -86,6 +86,16 @@
   color: #4a4a48;
 }
 
+/* Firm type and registered address */
+.abt-story__registered {
+  margin: 0;
+  max-width: 62ch;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b6b68;
+}
+
 /* image collage */
 .abt-story__collage {
   display: grid;

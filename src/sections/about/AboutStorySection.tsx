@@ -1,3 +1,4 @@
+import { SAANVI_CONTACT } from '../../types/site';
 import './about-story-redesign.css';
 
 const STATS = [
@@ -78,6 +79,9 @@ export function AboutStorySection() {
               flagship gated community Saanvi Altius in Kokapet, we work alongside leading
               architectural partners with transparent documentation, clean legal titles, and
               hands-on supervision from foundation to possession.
+            </p>
+            <p className="abt-story__registered">
+              {SAANVI_CONTACT.brandName}, {SAANVI_CONTACT.firmType.toLowerCase()}, {SAANVI_CONTACT.registeredAddress}
             </p>
           </div>
 

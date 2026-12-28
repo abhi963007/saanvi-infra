@@ -281,6 +281,15 @@
   text-align: center !important;
 }
 
+.main-footer .footer-registered {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: rgba(15, 39, 68, 0.72);
+  text-align: center;
+}
+
 .main-footer .copyright-link {
   color: #0f2744 !important;
   font-weight: 500 !important;
@@ -650,4 +659,16 @@
 /* White PNG social icons → navy on the cream footer (inline SVGs already follow currentColor) */
 .main-footer img.social-two-icon {
   filter: brightness(0) saturate(100%) invert(11%) sepia(25%) saturate(2776%) hue-rotate(178deg) brightness(93%) contrast(95%);
+}
+
+/* Small laptops: tighter columns, so "Follow us" is not cut off at the right edge */
+@media screen and (min-width: 1200px) and (max-width: 1365px) {
+  .main-footer .footer-grid {
+    grid-template-columns: minmax(260px, 310px) minmax(0, 1fr) !important;
+    column-gap: 40px !important;
+  }
+
+  .main-footer .footer-col-group {
+    padding-left: 22px;
+  }
 }

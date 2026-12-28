@@ -247,6 +247,9 @@ export function Footer({ variant = 'base', wfPageId }: FooterProps) {
               </Link>
               . All Rights Reserved.
             </p>
+            <p className="footer-registered">
+              {SAANVI_CONTACT.brandName}, {SAANVI_CONTACT.firmType.toLowerCase()}, {SAANVI_CONTACT.registeredAddress}
+            </p>
             <nav className="footer-legal-links" aria-label="Legal">
               <Link href="/disclaimer" className="footer-legal-link">
                 Disclaimer

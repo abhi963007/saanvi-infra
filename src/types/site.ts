@@ -143,6 +143,9 @@ export const SAANVI_CONTACT = {
   tagline: 'Trust, It’s What We Build',
   hqAddress:
     'Flat No. 601, Saanvi SriNilayam, Beside Allu Studios, Kokapet, Ranga Reddy, Telangana – 500075',
+  firmType: 'Partnership firm',
+  /** Registered office as per TG-RERA (the head office above is the Kokapet one). */
+  registeredAddress: 'Puppalguda, Gandipet Mandal, Ranga Reddy District, Telangana – 500089',
   phonePrimary: '+91 99084 80222',
   phonePrimaryHref: 'tel:+919908480222',
   phoneSecondary: '+91 90001 11485',
