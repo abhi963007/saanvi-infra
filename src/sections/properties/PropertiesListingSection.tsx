@@ -580,6 +580,12 @@ export function PropertiesListingSection({
                       <span className="prop-detail__spec-val">{selectedProperty.reraCompletion}</span>
                     </div>
                   )}
+                  {selectedProperty.expectedHandover && (
+                    <div>
+                      <span className="prop-detail__spec-label">Expected handover</span>
+                      <span className="prop-detail__spec-val">{selectedProperty.expectedHandover}</span>
+                    </div>
+                  )}
                   <div className="prop-detail__spec--wide">
                     <span className="prop-detail__spec-label">Location</span>
                     <span className="prop-detail__spec-val">{selectedProperty.address || selectedProperty.location}</span>

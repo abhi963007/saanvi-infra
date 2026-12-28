@@ -58,6 +58,8 @@ export interface PropertyItem {
   carpetArea?: string;
   /** RERA completion / possession date, e.g. 'Dec 2027' (to be supplied by the client). */
   reraCompletion?: string;
+  /** Expected handover based on construction progress; always say it is tentative. */
+  expectedHandover?: string;
   overview: string;
   highlights: string[];
   mapUrl?: string;
@@ -104,7 +106,7 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     rera: 'TG-RERA: P02400010511',
     permission: ['006533/HMDS/01961/SWBP/SKP1/2025'],
     address: 'Power Welfare Society, Kokapet, Hyderabad, Telangana 500075',
-    reraCompletion: 'Dec 2030',
+    expectedHandover: 'March 2028 (Tentative)',
     overview:
       'Saanvi Altius is our flagship gated residential community in Kokapet, Hyderabad. Spread across 4,547 sq yds and rising 11 floors, it offers 88 East & West-facing 3 BHK apartments of 2,440 – 2,800 sq ft. Designed by Design G Architects with landscape by Conifer Landscape Architects, it has adult and kids swimming pools, a party lawn, a banquet hall, a gym and indoor games, with quick access to the Financial District and Neopolis.',
     highlights: [
