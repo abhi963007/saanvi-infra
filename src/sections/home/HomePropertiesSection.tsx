@@ -15,20 +15,17 @@ const HOME_FILTERS: { key: HomeFilterKey; label: string }[] = [
   { key: 'completed', label: 'Completed' },
 ];
 
-const LOGO_DIR = '/images/saanvi/project-logos';
-
-/** `logo` = the project's own logo, taken from its brochure. Projects without one keep a text mark. */
+/** All six use the same text mark until the client supplies a logo for every project. */
 const FEATURED_CORRIDOR_MARKS: {
   name: string;
   micro: string;
   href: string;
-  logo?: string;
 }[] = [
-  { name: 'Saanvi Altius', micro: 'Kokapet · Flagship', href: '/property/saanvi-altius', logo: `${LOGO_DIR}/saanvi-altius-logo.png` },
+  { name: 'Saanvi Altius', micro: 'Kokapet · Flagship', href: '/property/saanvi-altius' },
   { name: 'Saanvi Avigna', micro: 'Manchirevula, Narsingi', href: '/property/saanvi-avigna-homes' },
-  { name: 'Saanvi Altrix', micro: 'Manchirevula, Narsingi', href: '/property/saanvi-altrix-homes', logo: `${LOGO_DIR}/saanvi-altrix-logo.png` },
+  { name: 'Saanvi Altrix', micro: 'Manchirevula, Narsingi', href: '/property/saanvi-altrix-homes' },
   { name: 'Saanvi Anvaya', micro: 'Kokapet', href: '/property/saanvi-anvaya-homes' },
-  { name: 'Saanvi Antalya', micro: 'Kokapet, Narsingi', href: '/property/saanvi-antalya-homes', logo: `${LOGO_DIR}/saanvi-antalya-logo.png` },
+  { name: 'Saanvi Antalya', micro: 'Kokapet, Narsingi', href: '/property/saanvi-antalya-homes' },
   { name: 'Saanvi Arena', micro: 'Snehita Hills, Appa Junction', href: '/property/saanvi-arena-homes' },
 ];
 
@@ -227,17 +224,7 @@ export function HomePropertiesSection() {
           {FEATURED_CORRIDOR_MARKS.map((mark) => (
             <Link key={mark.href} href={mark.href} className="home-proj-logo-badge">
               <span className="home-proj-logo-slot">
-                {mark.logo ? (
-                  <img
-                    className="home-proj-logo-img"
-                    src={mark.logo}
-                    alt={mark.name}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : (
-                  <span className="home-proj-logo-title">{mark.name}</span>
-                )}
+                <span className="home-proj-logo-title">{mark.name}</span>
               </span>
               <span className="home-proj-logo-sub">{mark.micro}</span>
             </Link>
