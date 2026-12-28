@@ -540,6 +540,7 @@
   .home-properties-section .property-box:not(.property-box--text-only) .property-card-tags {
     min-height: 0 !important;
     gap: 5px;
+    flex-wrap: wrap; /* a long BHK line must not be cut off */
   }
 
   .home-properties-section .property-box:not(.property-box--text-only) .property-text-card__tag {
@@ -930,8 +931,37 @@
     filter: none !important;
   }
 
+  /* Room for the BHK / sq ft row: slightly taller photo card, shade starts a little higher */
+  .home-properties-section .property-box:not(.property-box--text-only) {
+    height: 420px !important;
+    min-height: 420px !important;
+  }
+
+  .home-properties-section .property-box:not(.property-box--text-only) .property-image-box::after {
+    background: linear-gradient(
+      180deg,
+      rgba(15, 34, 56, 0) 0%,
+      rgba(15, 34, 56, 0.12) 28%,
+      rgba(15, 34, 56, 0.66) 54%,
+      rgba(15, 34, 56, 0.92) 100%
+    );
+  }
+
+  /* Image arrows sit in their own row, above the project-to-project arrows */
+  .home-properties-section .property-box:not(.property-box--text-only) .prop-card-slider__arrow {
+    top: 76px !important;
+  }
+
+  /* BHK and sq ft, same as the desktop card, as light chips over the photo */
   .home-properties-section .property-box:not(.property-box--text-only) .property-card-tags {
-    display: none !important;
+    min-height: 0 !important;
+    gap: 6px;
+    flex-wrap: wrap; /* a long BHK line moves sq ft to the next row instead of cutting it off */
+  }
+
+  .home-properties-section .property-box:not(.property-box--text-only) .property-text-card__tag {
+    padding: 4px 9px;
+    font-size: 11.5px;
   }
 
   .home-properties-section .property-box:not(.property-box--text-only) .property-card-footer {
@@ -1371,7 +1401,7 @@
   }
   .home-projects-slider__arrow {
     position: absolute;
-    top: 42%;
+    top: 28%;
     z-index: 5;
     width: 38px;
     height: 38px;
