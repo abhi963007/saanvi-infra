@@ -716,7 +716,7 @@ export function ContactFormSection() {
               </div>
             </div>
             <p className="contact-office-address">
-              Kokapet, Hyderabad 500075 (40 ft &amp; 60 ft corner plot) — minutes from Financial District &amp; ORR.
+              Saanvi Altius, A5, Power Welfare Society, Narsingi, Hyderabad, Telangana – 500075
             </p>
             <p className="contact-office-status">
               Book private walkthroughs for Altius, Avigna, Altrix, Anvaya &amp; Antalya Homes.
