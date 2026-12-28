@@ -39,11 +39,11 @@ const IMAGES = [
 const VALUES = [
   {
     label: 'Our Vision',
-    text: 'To be a reputed developer known for sustainable, affordable homes built to high construction standards, creating responsible and inclusive communities.',
+    text: 'To create homes where families put down roots, children grow up and memories last for generations.',
   },
   {
     label: 'Our Mission',
-    text: 'To deliver homes on time, with quality construction at fair prices: functional, refined spaces that enrich everyday life.',
+    text: 'To earn trust one home at a time, by designing thoughtfully, building soundly and being transparent at every step.',
   },
 ];
 
