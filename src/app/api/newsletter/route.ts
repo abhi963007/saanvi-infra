@@ -38,7 +38,7 @@ export async function POST(req: Request) {
   };
 
   try {
-    await saveLead('newsletter', entry);
+    await saveLead('newsletter', entry, 'newsletter', req);
   } catch (err) {
     console.error('Lead not saved:', err instanceof Error ? err.message : err);
     return NextResponse.json({ ok: false, error: LEAD_ERROR }, { status: 503 });

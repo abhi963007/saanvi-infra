@@ -1,3 +1,4 @@
+import { sendLeadEmail, type LeadForm } from './leadEmail';
 import { appendSubmission } from './submissionsStore';
 
 type Bucket = 'contacts' | 'newsletter';
@@ -28,11 +29,16 @@ export function field(value: unknown, isMessage = false): string {
 }
 
 /**
- * Saves a lead. Uses the Google Sheet webhook when configured. The local JSON
- * file is only for development: hosted file systems do not keep it.
- * Throws if the lead was not stored, so visitors never see a false success.
+ * Delivers a lead: to the Google Sheet webhook when one is configured, otherwise
+ * by email on the hosted site. The local JSON file is only for development.
+ * Throws if the lead was not delivered, so visitors never see a false success.
  */
-export async function saveLead(bucket: Bucket, entry: Record<string, unknown>): Promise<void> {
+export async function saveLead(
+  bucket: Bucket,
+  entry: Record<string, unknown>,
+  form: LeadForm,
+  req: Request,
+): Promise<void> {
   const url = process.env.LEADS_WEBHOOK_URL;
   if (url) {
     const res = await fetch(url, {
@@ -45,6 +51,9 @@ export async function saveLead(bucket: Bucket, entry: Record<string, unknown>): 
     if (!res.ok || data?.ok !== true) throw new Error(`Lead webhook failed (HTTP ${res.status})`);
     return;
   }
-  if (process.env.VERCEL) throw new Error('LEADS_WEBHOOK_URL is not configured');
+  if (process.env.VERCEL || process.env.FORMSUBMIT_ENDPOINT || process.env.RESEND_ENDPOINT) {
+    await sendLeadEmail(form, entry, req);
+    return;
+  }
   appendSubmission(bucket, entry);
 }

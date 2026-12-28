@@ -60,7 +60,7 @@ export async function POST(req: Request) {
   };
 
   try {
-    await saveLead('contacts', entry);
+    await saveLead('contacts', entry, 'channel-partner', req);
   } catch (err) {
     console.error('Channel partner lead not saved:', err instanceof Error ? err.message : err);
     return NextResponse.json({ ok: false, error: LEAD_ERROR }, { status: 503 });

@@ -59,7 +59,7 @@ export async function POST(req: Request) {
   };
 
   try {
-    await saveLead('contacts', entry);
+    await saveLead('contacts', entry, 'careers', req);
   } catch (err) {
     console.error('Career application not saved:', err instanceof Error ? err.message : err);
     return NextResponse.json({ ok: false, error: LEAD_ERROR }, { status: 503 });

@@ -31,13 +31,14 @@ export async function POST(req: Request) {
     email: '',
     phone,
     interest: `Project page enquiry — ${project}`,
+    project,
     message: source ? `Callback requested from the ${project} page.\n\n[Source: ${source}]` : `Callback requested from the ${project} page.`,
     consent: true,
     createdAt: new Date().toISOString(),
   };
 
   try {
-    await saveLead('contacts', entry);
+    await saveLead('contacts', entry, 'project', req);
   } catch (err) {
     console.error('Enquiry not saved:', err instanceof Error ? err.message : err);
     return NextResponse.json({ ok: false, error: LEAD_ERROR }, { status: 503 });
