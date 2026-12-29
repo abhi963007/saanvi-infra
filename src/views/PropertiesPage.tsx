@@ -19,7 +19,7 @@ const CATEGORY_BANNER_META: Record<string, { title: string; subtitle: string }> 
   upcoming: {
     title: 'Upcoming Projects',
     subtitle:
-      'Next-generation residential enclaves launching across Bandlaguda Jagir & West Hyderabad.',
+      'New residential communities in West Hyderabad, to be announced soon.',
   },
   completed: {
     title: 'Completed Projects',

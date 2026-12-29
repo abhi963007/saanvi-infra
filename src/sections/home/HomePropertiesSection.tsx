@@ -75,6 +75,7 @@ export function HomePropertiesSection() {
     key === 'all'
       ? PROPERTIES_DATA.length
       : PROPERTIES_DATA.filter((p) => p.categorySlug === key).length;
+  const visibleFilters = HOME_FILTERS.filter((f) => countFor(f.key) > 0);
   const activeFilterMeta = HOME_FILTERS.find((f) => f.key === activeFilter) ?? HOME_FILTERS[0];
 
   // phones: swipe left/right to move between project cards
@@ -124,7 +125,7 @@ export function HomePropertiesSection() {
           </button>
           {ddOpen && (
             <ul className="home-proj-dd__menu" role="listbox" aria-label="Filter projects by status">
-              {HOME_FILTERS.map((f) => (
+              {visibleFilters.map((f) => (
                 <li key={f.key} role="option" aria-selected={f.key === activeFilter}>
                   <button
                     type="button"
@@ -145,7 +146,7 @@ export function HomePropertiesSection() {
 
         {/* Ananda-style status filter tabs */}
         <div className="home-proj-filters" role="tablist" aria-label="Filter projects by status">
-          {HOME_FILTERS.map((f) => {
+          {visibleFilters.map((f) => {
             const count =
               f.key === 'all'
                 ? PROPERTIES_DATA.length

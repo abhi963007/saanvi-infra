@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Building2, Check, ChevronDown, MapPin } from 'lucide-react';
+import { ArrowRight, Building2, Check, ChevronDown } from 'lucide-react';
 import { PAGE_META } from '../../types/site';
 import './contact-cards.css';
 import { useRouter } from 'next/navigation';
@@ -14,7 +14,7 @@ const PROPERTY_INTERESTS = [
   'Saanvi Altrix Homes — Manchirevula, Narsingi (3 BHK)',
   'Saanvi Anvaya Homes — Kokapet, Narsingi (3 BHK)',
   'Saanvi Antalya Homes — Kokapet, Narsingi (3 BHK)',
-  'Upcoming Projects — Bandlaguda Enclave',
+  'Upcoming Projects',
 ] as const;
 
 type FieldErrors = Partial<
@@ -701,37 +701,6 @@ export function ContactFormSection() {
             </a>
             <a href="https://maps.app.goo.gl/zmvVKS6ZQY6wjFKK6" target="_blank" rel="noreferrer" className="contact-directory-action">
               <span>Get directions</span>
-              <ArrowIcon />
-            </a>
-          </article>
-
-          <article className="contact-office-card">
-            <div className="contact-office-head">
-              <div className="contact-directory-icon" aria-hidden="true">
-                <MapPin size={20} color="#ffffff" strokeWidth={1.8} />
-              </div>
-              <div>
-                <span className="contact-directory-kicker">Flagship Site Desk</span>
-                <h3 className="contact-office-title">Saanvi Altius Experience Center</h3>
-              </div>
-            </div>
-            <p className="contact-office-address">
-              Saanvi Altius, A5, Power Welfare Society, Narsingi, Hyderabad, Telangana – 500075
-            </p>
-            <p className="contact-office-status">
-              Book private walkthroughs for Altius, Avigna, Altrix, Anvaya &amp; Antalya Homes.
-            </p>
-            <a href="https://maps.app.goo.gl/eqYsFLpKig9PU1Cr6" target="_blank" rel="noreferrer" className="contact-directory-action">
-              <span>Get directions</span>
-              <ArrowIcon />
-            </a>
-            <a
-              href="https://wa.me/919000111485?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Saanvi%20Altius"
-              target="_blank"
-              rel="noreferrer"
-              className="contact-directory-action"
-            >
-              <span>Message Sales Desk on WhatsApp</span>
               <ArrowIcon />
             </a>
           </article>
