@@ -291,11 +291,11 @@ export const PROPERTIES_DATA: PropertyItem[] = [
     permission: ['010260/BP/NRSG/3129/0085/2024'],
     address: 'Power Welfare Society, Narsingi, Hyderabad, Telangana 500075',
     overview:
-      'Saanvi Anvaya Homes is a limited-edition boutique project in Kokapet, Narsingi. It offers 15 East-facing 3 BHK apartments in sizes of 1,881, 2,360 and 2,400 sq ft. Set at the junction of 60 ft and 40 ft wide roads, it includes a tot-lot play zone and has quick access to the Financial District.',
+      'Saanvi Anvaya Homes is a limited-edition boutique project in Kokapet, Narsingi. It offers 15 East-facing 3 BHK apartments in sizes of 1,881, 2,360 and 2,400 sq ft. Set on a prime corner site with road access on two sides, it includes a tot-lot play zone and has quick access to the Financial District.',
     highlights: [
       'TG-RERA: P02400009258',
       '1,881 – 2,400 sq ft 3 BHK',
-      '60 ft & 40 ft Wide Corner Roads',
+      'Prime Corner Site with Two-Side Road Access',
       'All Homes East Facing',
       'Kokapet, Narsingi',
     ],
