@@ -55,7 +55,7 @@ const GALLERY_ENTRIES: GalleryEntry[] = [
   {
     id: 'g2',
     title: 'Saanvi Altius — Illuminated Night Facade',
-    subtitle: '40 ft & 60 ft Roads · TG-RERA: P02400010511',
+    subtitle: '88 Spacious 3 BHK Homes on a Corner Plot · TG-RERA: P02400010511',
     category: 'Elevations & Views',
     project: 'Saanvi Altius',
     src: '/images/saanvi/projects/saanvi-altius/front-view-night.webp',
