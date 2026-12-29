@@ -79,7 +79,7 @@ function loadScript(src: string, crossOrigin?: string): Promise<void> {
 
 function initLenisAndParallax(win: WindowWithScripts) {
   if (typeof win.Lenis === 'function' && !win.__veymontLenis) {
-    const lenis = new win.Lenis({ duration: 1.4 });
+    const lenis = new win.Lenis({ duration: 1 });
     win.__veymontLenis = lenis;
     lenis.on('scroll', () => {
       win.ScrollTrigger?.update();

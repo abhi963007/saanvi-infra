@@ -1,22 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, type CSSProperties } from 'react';
 import './home-why-choose.css';
 
 const IMG = '/images/saanvi/projects/saanvi-altius';
 
-const PILLARS: {
-  num: string;
-  title: string;
-  text: string;
-  image: string;
-  alt: string;
-  cta: string;
-  href: string;
-  /** Show the whole image (no cropping) once the panel is open; a blurred copy fills the extra space. */
-  fullFrame?: boolean;
-}[] = [
+const PILLARS = [
   {
     num: '01',
     title: 'Strategic Location',
@@ -55,45 +45,49 @@ const PILLARS: {
   },
 ];
 
+const clamp = (value: number) => Math.min(1, Math.max(0, value));
+
+/**
+ * The four cards stack with plain CSS sticky, so they move exactly with the
+ * scroll. The script only adds depth, using transforms (no layout work).
+ */
 export function HomeWhyChooseSection() {
-  const stackRef = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(0);
+  const deckRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const deck = deckRef.current;
+    if (!deck || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cards = Array.from(deck.querySelectorAll<HTMLElement>('.home-why-card'));
     let frame = 0;
+
     const update = () => {
       frame = 0;
-      const el = stackRef.current;
-      if (!el) return;
-      const rect = el.getBoundingClientRect();
-      const range = rect.height - window.innerHeight;
-      if (range <= 0) return;
-      const progress = Math.min(1, Math.max(0, -rect.top / range));
-      const next = Math.min(PILLARS.length - 1, Math.floor(progress * PILLARS.length));
-      setActive((prev) => (prev === next ? prev : next));
+      const rects = cards.map((card) => card.getBoundingClientRect());
+      const view = window.innerHeight;
+      cards.forEach((card, i) => {
+        const rect = rects[i];
+        const stuckAt = parseFloat(getComputedStyle(card).top) || 0;
+        // 1 while the card is still below its resting place, 0 once it has arrived
+        const enter = clamp((rect.top - stuckAt) / (view - stuckAt));
+        // how much of this card the next one has covered
+        const next = rects[i + 1];
+        const covered = next ? clamp((rect.bottom - next.top) / rect.height) : 0;
+        card.style.setProperty('--enter', enter.toFixed(3));
+        card.style.setProperty('--covered', covered.toFixed(3));
+      });
     };
-    const onScroll = () => {
+    const queue = () => {
       if (!frame) frame = window.requestAnimationFrame(update);
     };
+
     update();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
     return () => {
-      window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onScroll);
+      window.removeEventListener('scroll', queue);
+      window.removeEventListener('resize', queue);
       if (frame) window.cancelAnimationFrame(frame);
     };
-  }, []);
-
-  const goTo = useCallback((index: number) => {
-    const el = stackRef.current;
-    if (!el) return;
-    const range = el.offsetHeight - window.innerHeight;
-    const top = el.getBoundingClientRect().top + window.scrollY;
-    window.scrollTo({
-      top: top + (range * (index + 0.5)) / PILLARS.length,
-      behavior: 'smooth',
-    });
   }, []);
 
   return (
@@ -101,64 +95,37 @@ export function HomeWhyChooseSection() {
       <h2 id="home-why-heading" className="home-why-sr">
         Why Choose Saanvi Infra Properties
       </h2>
-      <div ref={stackRef} className="home-why-stack">
-        <div className="home-why-sticky">
-          <div className="home-why-row">
-            {PILLARS.map((pillar, index) => {
-              const open = index === active;
-              return (
-                <article
-                  key={pillar.num}
-                  className={`home-why-item${open ? ' is-open' : ''}`}
-                  onClick={open ? undefined : () => goTo(index)}
-                >
-                  {pillar.fullFrame && (
-                    <img
-                      className="home-why-image-bg"
-                      src={pillar.image}
-                      alt=""
-                      aria-hidden="true"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  )}
-                  <img
-                    className={`home-why-image${pillar.fullFrame ? ' home-why-image--full' : ''}`}
-                    src={pillar.image}
-                    alt={pillar.alt}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <div className="home-why-shade" aria-hidden="true" />
-                  <div className="home-why-content">
-                    <p className="home-why-eyebrow">
-                      <span className="home-why-num">{pillar.num}</span>
-                      {index === 0 && (
-                        <span className="home-why-eyebrow-label">Why Choose Us</span>
-                      )}
-                    </p>
-                    <span className="home-why-label" aria-hidden="true">
-                      {pillar.title}
-                    </span>
-                    <div className="home-why-bottom">
-                      <h3 className="home-why-title">{pillar.title}</h3>
-                      <div className="home-why-details">
-                        <p className="home-why-text">{pillar.text}</p>
-                        <Link
-                          href={pillar.href}
-                          className="home-why-btn"
-                          tabIndex={open ? 0 : -1}
-                        >
-                          {pillar.cta}
-                        </Link>
-                      </div>
-                    </div>
+      <div ref={deckRef} className="home-why-deck">
+        {PILLARS.map((pillar, index) => (
+          <article key={pillar.num} className="home-why-card" style={{ '--i': index } as CSSProperties}>
+            <div className="home-why-panel">
+              <img
+                className="home-why-image"
+                src={pillar.image}
+                alt={pillar.alt}
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="home-why-shade" aria-hidden="true" />
+              <div className="home-why-content">
+                <p className="home-why-eyebrow">
+                  <span className="home-why-num">{pillar.num}</span>
+                  {index === 0 && <span className="home-why-eyebrow-label">Why Choose Us</span>}
+                </p>
+                <div className="home-why-bottom">
+                  <h3 className="home-why-title">{pillar.title}</h3>
+                  <div className="home-why-details">
+                    <p className="home-why-text">{pillar.text}</p>
+                    <Link href={pillar.href} className="home-why-btn">
+                      {pillar.cta}
+                    </Link>
                   </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
+                </div>
+              </div>
+              <div className="home-why-dim" aria-hidden="true" />
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );
