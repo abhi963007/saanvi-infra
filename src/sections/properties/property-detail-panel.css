@@ -1277,13 +1277,6 @@ button.prop-detail__back {
   color: #183860;
 }
 
-/* Up to small laptops: RERA and permission numbers take the full row so they are not split. */
-@media screen and (max-width: 1279px) {
-  .prop-detail__spec--ids {
-    grid-column: 1 / -1;
-  }
-}
-
 /* ── Extra project sections: unit mix, amenities, walkthrough, nearby ── */
 .prop-extra__table-wrap {
   overflow-x: auto;
@@ -1490,18 +1483,6 @@ button.prop-detail__back {
   }
 }
 
-@media screen and (min-width: 992px) {
-  .prop-detail__hero-grid--project .prop-detail__specs {
-    grid-template-columns: repeat(4, auto);
-    grid-auto-flow: row dense;
-  }
-  /* Two of the four columns each: enough for a permission number, without a row to itself */
-  .prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--wide,
-  .prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--ids {
-    grid-column: span 2;
-  }
-}
-
 /* Too narrow for the text to sit beside the photos */
 @media screen and (min-width: 992px) and (max-width: 1199px) {
   .prop-detail__hero-grid--project {
@@ -1634,7 +1615,6 @@ button.prop-detail__back {
   .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__specs {
     grid-column: 2;
     grid-row: 3;
-    align-content: space-evenly;
     margin-top: 0;
   }
   .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__chips {
@@ -1642,12 +1622,6 @@ button.prop-detail__back {
   }
   .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__actions {
     grid-row: 5;
-  }
-  .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__specs {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__specs > .prop-detail__spec--ids {
-    grid-column: span 1;
   }
 }
 
@@ -1664,7 +1638,6 @@ button.prop-detail__back {
   .prop-detail__hero-grid--project.prop-detail__hero-grid--detailed .prop-detail__specs {
     grid-column: 2;
     grid-row: 3;
-    align-content: space-evenly;
     margin-top: 0;
   }
   .prop-detail__hero-grid--project.prop-detail__hero-grid--detailed .prop-detail__chips {
@@ -1680,5 +1653,66 @@ button.prop-detail__back {
   .prop-detail__hero-grid--project.prop-detail__hero-grid--long .prop-detail__chips {
     grid-column: 1 / -1;
     grid-row: 6;
+  }
+}
+
+/*
+ * Project specification table: cells wrap and stretch, so a row is never left
+ * with empty space however many details a project has.
+ */
+.prop-detail__hero-grid--project .prop-detail__specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  padding: 0;
+  overflow: hidden;
+  background: rgba(24, 56, 96, 0.1); /* shows through the 1px gaps as dividers */
+}
+.prop-detail__hero-grid--project .prop-detail__specs > div {
+  flex: 1 1 calc(50% - 1px);
+  padding: 13px 18px;
+  background: #faf8f4;
+  overflow-wrap: anywhere;
+}
+.prop-detail__hero-grid--project .prop-detail__specs .prop-detail__spec-label,
+.prop-detail__hero-grid--project .prop-detail__specs .prop-detail__spec-val {
+  display: block;
+  line-height: 1.45;
+}
+@media screen and (max-width: 767px) {
+  .prop-detail__hero-grid--project .prop-detail__specs > div {
+    padding: 10px 12px;
+  }
+  .prop-detail__hero-grid--project .prop-detail__specs .prop-detail__spec-val {
+    font-size: 14px;
+  }
+}
+/* long numbers and the address need the whole width on small screens */
+.prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--ids,
+.prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--wide {
+  flex-basis: 100%;
+}
+@media screen and (min-width: 992px) {
+  .prop-detail__hero-grid--project .prop-detail__specs > div,
+  .prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--ids,
+  .prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--wide {
+    flex-basis: calc(25% - 1px);
+  }
+}
+/* the building permission number (second id cell) needs two columns to stay on one line */
+@media screen and (min-width: 992px) and (max-width: 1599px) {
+  .prop-detail__hero-grid--project .prop-detail__specs > .prop-detail__spec--ids + .prop-detail__spec--ids {
+    flex-basis: calc(50% - 1px);
+  }
+}
+/* large screens put the table beside the gallery: two columns there */
+@media screen and (min-width: 1720px) {
+  .prop-detail__hero-grid--project:not(.prop-detail__hero-grid--detailed) .prop-detail__specs > div {
+    flex-basis: calc(50% - 1px);
+  }
+}
+@media screen and (min-width: 1800px) {
+  .prop-detail__hero-grid--project.prop-detail__hero-grid--detailed .prop-detail__specs > div {
+    flex-basis: calc(50% - 1px);
   }
 }

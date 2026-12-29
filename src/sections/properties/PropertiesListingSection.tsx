@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { Fragment, useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { ZoomableImage } from '../../components/ZoomableImage';
 import { ProjectEnquiry } from '../../components/ProjectEnquiry';
@@ -43,7 +43,17 @@ function SpecLines({ lines }: { lines: string[] }) {
     <span className="prop-detail__spec-val">
       {lines.map((line) => (
         <span key={line} className="prop-detail__spec-line">
-          {line}
+          {/* a long number may only wrap after a slash */}
+          {line.split('/').map((part, i) => (
+            <Fragment key={i}>
+              {i > 0 && (
+                <>
+                  /<wbr />
+                </>
+              )}
+              {part}
+            </Fragment>
+          ))}
         </span>
       ))}
     </span>
