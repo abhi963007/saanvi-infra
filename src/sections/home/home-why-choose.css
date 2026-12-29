@@ -179,6 +179,14 @@
   color: #0f2744;
 }
 
+/* Desktop: heading and description stay on the left, the button sits at the right edge */
+@media screen and (min-width: 992px) {
+  .home-why-details {
+    width: 100%;
+    padding-right: 56px; /* keeps clear of the floating WhatsApp button */
+  }
+}
+
 /* Tablet */
 @media screen and (max-width: 991px) {
   .home-why-deck {
