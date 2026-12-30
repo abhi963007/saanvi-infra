@@ -324,3 +324,12 @@
     font-size: 15.5px;
   }
 }
+
+/* Reviews differ in length: hold the grid at the tallest one so the arrows do not jump */
+.abt-testimonials__grid { min-height: 440px; }
+@media screen and (max-width: 1300px) { .abt-testimonials__grid { min-height: 500px; } }
+@media screen and (max-width: 1150px) { .abt-testimonials__grid { min-height: 550px; } }
+@media screen and (max-width: 1024px) { .abt-testimonials__grid { min-height: 500px; } }
+@media screen and (max-width: 767px) { .abt-testimonials__grid { min-height: 580px; } }
+@media screen and (max-width: 639px) { .abt-testimonials__grid { min-height: 475px; } }
+@media screen and (max-width: 359px) { .abt-testimonials__grid { min-height: 530px; } }
